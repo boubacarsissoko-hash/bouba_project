@@ -89,7 +89,7 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
+        "type": "density_heat_map",
         "variant": "normal",
         "name": "New chart",
         "userEditedName": false,
@@ -113,7 +113,16 @@
         "yMeasure": [],
         "colorMeasure": [],
         "sizeMeasure": [],
-        "geometry": [],
+        "geometry": [
+          {
+            "treatAsAlphanum": false,
+            "isA": "ua",
+            "adminLevel": 0,
+            "multiplier": "Auto",
+            "column": "start_lat",
+            "type": "GEOPOINT"
+          }
+        ],
         "geoLayers": [
           {
             "geometry": [],
@@ -125,7 +134,7 @@
               "paletteMiddleValue": 0.0,
               "heatDensityMapIntensity": 0.5,
               "heatDensityMapRadius": 0.5,
-              "singleColor": "#2678B1",
+              "singleColor": "#1f77b4",
               "transparency": 0.75,
               "colorPalette": "default",
               "customPalette": {
@@ -266,7 +275,7 @@
         },
         "smoothing": true,
         "showLegend": true,
-        "strokeWidth": 2,
+        "strokeWidth": 3,
         "fillOpacity": 0.6,
         "tooltipOptions": {
           "display": true
@@ -299,7 +308,7 @@
           "paletteMiddleValue": 0.0,
           "heatDensityMapIntensity": 0.5,
           "heatDensityMapRadius": 0.5,
-          "singleColor": "#2678B1",
+          "singleColor": "#ffbb78",
           "transparency": 0.75,
           "colorPalette": "default",
           "customPalette": {
