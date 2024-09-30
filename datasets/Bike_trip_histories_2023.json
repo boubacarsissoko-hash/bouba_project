@@ -119,7 +119,7 @@
       {"name":"start_lat","type":"geopoint","meaning":"GeoPoint"},
       {"name":"start_lng","type":"geopoint","meaning":"GeoPoint"},
       {"name":"end_lat","type":"geopoint","meaning":"GeoPoint"},
-      {"name":"end_lng","type":"geopoint"},
+      {"name":"end_lng","type":"geopoint","meaning":"GeoPoint"},
       {"name":"member_casual","type":"string"}
     ],
     "userModified": true
