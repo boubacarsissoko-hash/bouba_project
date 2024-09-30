@@ -262,6 +262,66 @@
         "appliesTo": "SINGLE_COLUMN"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnReorder",
+      "params": {
+        "referenceColumn": "end_hour",
+        "columns": [
+          "start_date"
+        ],
+        "reorderAction": "AFTER_COLUMN",
+        "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnReorder",
+      "params": {
+        "referenceColumn": "end_date",
+        "columns": [
+          "end_hour",
+          "start_date"
+        ],
+        "reorderAction": "BEFORE_COLUMN",
+        "appliesTo": "COLUMNS"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "end_date"
+        ],
+        "keep": false,
+        "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "start_date",
+            "to": "reservation_date"
+          }
+        ]
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -294,6 +354,7 @@
     "end_date": 106,
     "start_station_name": 274,
     "end_lat": 141,
+    "reservation_date": 162,
     "started_at_0": 134,
     "started_at_1": 134,
     "start_station_id": 135,
@@ -307,6 +368,7 @@
     "start_date": 120,
     "ride_id": 127,
     "end_geopoint": 274,
+    "start": 100,
     "Start_geopoint": 274,
     "ended_at_0": 120,
     "ended_at_1": 120,
