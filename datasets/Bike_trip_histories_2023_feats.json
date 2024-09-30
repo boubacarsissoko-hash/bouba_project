@@ -67,23 +67,10 @@
   },
   "schema": {
     "columns": [
-      {"name":"ride_id","type":"string"},
-      {"name":"rideable_type","type":"string"},
-      {"name":"started_at","type":"string"},
-      {"name":"ended_at","type":"string"},
-      {"name":"start_station_name","type":"string"},
-      {"name":"start_station_id","type":"string"},
-      {"name":"end_station_name","type":"string"},
-      {"name":"end_station_id","type":"string"},
       {"name":"start_lat","type":"string"},
       {"name":"start_lng","type":"string"},
       {"name":"end_lat","type":"string"},
-      {"name":"end_lng","type":"string"},
-      {"name":"member_casual","type":"string"},
-      {"name":"char_count_start_station_name","type":"bigint","comment":"character count of start_station_name"},
-      {"name":"word_count_start_station_name","type":"bigint","comment":"word count of start_station_name"},
-      {"name":"char_count_end_station_name","type":"bigint","comment":"character count of end_station_name"},
-      {"name":"word_count_end_station_name","type":"bigint","comment":"word count of end_station_name"}
+      {"name":"end_lng","type":"string"}
     ],
     "userModified": true
   },
