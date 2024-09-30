@@ -237,6 +237,31 @@
         "appliesTo": "SINGLE_COLUMN"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "start_hour-end_hour",
+        "column": "duration_trip"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "duration_trip"
+        ],
+        "keep": false,
+        "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -267,29 +292,30 @@
   "analysisColumnData": {},
   "columnWidthsByName": {
     "end_date": 106,
-    "ride_id": 127,
     "start_station_name": 274,
     "end_lat": 141,
     "started_at_0": 134,
-    "end_geopoint": 274,
     "started_at_1": 134,
-    "Start_geopoint": 274,
     "start_station_id": 135,
-    "ended_at_0": 120,
     "start_lng": 141,
-    "ended_at_1": 120,
+    "duration_trip": 113,
     "rideable_type": 141,
-    "end_station_name": 267,
     "start_hour": 120,
     "start_lat": 141,
-    "started_at": 176,
-    "end_lng": 141,
     "end_station_id": 134,
     "end_hour": 106,
+    "start_date": 120,
+    "ride_id": 127,
+    "end_geopoint": 274,
+    "Start_geopoint": 274,
+    "ended_at_0": 120,
+    "ended_at_1": 120,
+    "end_station_name": 267,
+    "started_at": 176,
+    "end_lng": 141,
     "Bike_type": 113,
     "ended_at": 176,
-    "member_casual": 113,
-    "start_date": 120
+    "member_casual": 113
   },
   "sorting": [],
   "globalSearchQuery": "",
