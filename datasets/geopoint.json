@@ -66,8 +66,24 @@
     }
   },
   "schema": {
-    "columns": [],
-    "userModified": true
+    "columns": [
+      {"name":"ride_id","type":"string"},
+      {"name":"Bike_type","type":"string"},
+      {"name":"start_date","type":"string"},
+      {"name":"start_hour","type":"string"},
+      {"name":"end_date","type":"string"},
+      {"name":"end_hour","type":"string"},
+      {"name":"start_station_name","type":"string"},
+      {"name":"latitude","type":"double"},
+      {"name":"longitude","type":"double"},
+      {"name":"start_station_id","type":"double"},
+      {"name":"Start_geopoint","type":"string"},
+      {"name":"end_station_name","type":"string"},
+      {"name":"end_station_id","type":"double"},
+      {"name":"end_geopoint","type":"string"},
+      {"name":"member_casual","type":"string"}
+    ],
+    "userModified": false
   },
   "dkuProperties": [],
   "metrics": {
