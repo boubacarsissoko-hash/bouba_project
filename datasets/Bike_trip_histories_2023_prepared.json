@@ -77,7 +77,7 @@
       {"name":"Start_geopoint","type":"geopoint","meaning":"GeoPoint"},
       {"name":"end_station_name","type":"string"},
       {"name":"end_station_id","type":"string"},
-      {"name":"end_geopoint","type":"geopoint"},
+      {"name":"end_geopoint","type":"geopoint","meaning":"GeoPoint"},
       {"name":"member_casual","type":"string"}
     ],
     "userModified": true
