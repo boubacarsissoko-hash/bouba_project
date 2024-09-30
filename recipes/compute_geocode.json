@@ -14,7 +14,7 @@
       "column_prefix": "",
       "lat_column": "start_lat",
       "lng_column": "start_lng",
-      "provider": "osm"
+      "provider": "google"
     },
     "containerSelection": {
       "containerMode": "INHERIT"
