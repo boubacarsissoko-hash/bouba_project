@@ -89,7 +89,7 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
+        "type": "geom_map",
         "variant": "normal",
         "name": "New chart",
         "userEditedName": false,
@@ -116,6 +116,72 @@
         "geometry": [],
         "geoLayers": [
           {
+            "geometry": [
+              {
+                "treatAsAlphanum": false,
+                "isA": "ua",
+                "adminLevel": 0,
+                "multiplier": "Auto",
+                "column": "Start_geopoint",
+                "type": "GEOPOINT"
+              }
+            ],
+            "colorOptions": {
+              "ccScaleMode": "NORMAL",
+              "paletteType": "CONTINUOUS",
+              "quantizationMode": "NONE",
+              "numQuantizeSteps": 5,
+              "paletteMiddleValue": 0.0,
+              "heatDensityMapIntensity": 0.5,
+              "heatDensityMapRadius": 0.5,
+              "singleColor": "#ECD941",
+              "transparency": 0.5,
+              "colorPalette": "default",
+              "customPalette": {
+                "id": "__dku_custom__",
+                "name": "Custom Palette",
+                "colors": [],
+                "values": [],
+                "fixedValues": false
+              },
+              "customColors": {}
+            },
+            "uaColor": []
+          },
+          {
+            "geometry": [
+              {
+                "treatAsAlphanum": false,
+                "isA": "ua",
+                "adminLevel": 0,
+                "multiplier": "Auto",
+                "column": "end_geopoint",
+                "type": "GEOPOINT"
+              }
+            ],
+            "colorOptions": {
+              "ccScaleMode": "NORMAL",
+              "paletteType": "CONTINUOUS",
+              "quantizationMode": "NONE",
+              "numQuantizeSteps": 5,
+              "paletteMiddleValue": 0.0,
+              "heatDensityMapIntensity": 0.5,
+              "heatDensityMapRadius": 0.5,
+              "singleColor": "#ff7f0e",
+              "transparency": 0.75,
+              "colorPalette": "default",
+              "customPalette": {
+                "id": "__dku_custom__",
+                "name": "Custom Palette",
+                "colors": [],
+                "values": [],
+                "fixedValues": false
+              },
+              "customColors": {}
+            },
+            "uaColor": []
+          },
+          {
             "geometry": [],
             "colorOptions": {
               "ccScaleMode": "NORMAL",
@@ -125,7 +191,7 @@
               "paletteMiddleValue": 0.0,
               "heatDensityMapIntensity": 0.5,
               "heatDensityMapRadius": 0.5,
-              "singleColor": "#2678B1",
+              "singleColor": "#ffbb78",
               "transparency": 0.75,
               "colorPalette": "default",
               "customPalette": {
