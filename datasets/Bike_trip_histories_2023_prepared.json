@@ -69,10 +69,9 @@
     "columns": [
       {"name":"ride_id","type":"string"},
       {"name":"Bike_type","type":"string"},
-      {"name":"start_date","type":"string"},
       {"name":"start_hour","type":"string"},
-      {"name":"end_date","type":"string"},
       {"name":"end_hour","type":"string"},
+      {"name":"reservation_date","type":"string"},
       {"name":"start_station_name","type":"string"},
       {"name":"start_station_id","type":"double"},
       {"name":"Start_geopoint","type":"string"},
