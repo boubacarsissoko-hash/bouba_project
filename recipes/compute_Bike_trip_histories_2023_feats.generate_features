@@ -1,0 +1,119 @@
+{
+  "relationships": [],
+  "features": [
+    "COUNT",
+    "AVG",
+    "MAX",
+    "MIN",
+    "SUM",
+    "DISTINCT",
+    "DAY_OF_MONTH",
+    "DAY_OF_WEEK",
+    "MONTH_OF_YEAR",
+    "HOUR_OF_DAY",
+    "WEEK_OF_YEAR",
+    "YEAR",
+    "CHARACTER_COUNT",
+    "WORD_COUNT"
+  ],
+  "cutoffTime": {},
+  "engineParams": {
+    "hive": {
+      "skipPrerunValidate": false,
+      "hiveconf": [],
+      "inheritConf": "default",
+      "addDkuUdf": false,
+      "executionEngine": "HIVESERVER2"
+    },
+    "sqlPipelineParams": {
+      "pipelineAllowMerge": true,
+      "pipelineAllowStart": true
+    },
+    "impala": {
+      "forceStreamMode": true
+    },
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    },
+    "lowerCaseSchemaIfEngineRequiresIt": true,
+    "sparkSQL": {
+      "skipPrerunValidate": false,
+      "pipelineAllowMerge": true,
+      "useGlobalMetastore": false,
+      "pipelineAllowStart": true,
+      "readParams": {
+        "mode": "AUTO",
+        "autoModeRepartitionInto": 10,
+        "map": {}
+      },
+      "overwriteOutputSchema": false,
+      "executionEngine": "SPARK_SUBMIT",
+      "sparkConfig": {
+        "inheritConf": "default",
+        "conf": []
+      }
+    }
+  },
+  "virtualInputs": [
+    {
+      "outputColumnsSelectionMode": "MANUAL",
+      "selectedColumns": [
+        {
+          "variableType": "CATEGORY",
+          "name": "ride_id"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "rideable_type"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "started_at"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "ended_at"
+        },
+        {
+          "variableType": "TEXT",
+          "name": "start_station_name"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "start_station_id"
+        },
+        {
+          "variableType": "TEXT",
+          "name": "end_station_name"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "end_station_id"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "start_lat"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "start_lng"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "end_lat"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "end_lng"
+        },
+        {
+          "variableType": "CATEGORY",
+          "name": "member_casual"
+        }
+      ],
+      "timeWindows": [],
+      "originLabel": "Bike_trip_histories_2023",
+      "index": 0
+    }
+  ]
+}
