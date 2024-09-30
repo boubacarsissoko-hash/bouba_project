@@ -6,7 +6,7 @@
       "cache_enabled": true,
       "batch_enabled": true,
       "batch_size_bing": 50,
-      "batch_size_uscensus": 1000,
+      "batch_size_uscensus": 100,
       "column_prefix": "",
       "address_column": "start_station_name",
       "provider": "uscensus"
