@@ -116,7 +116,7 @@
       {"name":"start_station_id","type":"string"},
       {"name":"end_station_name","type":"string"},
       {"name":"end_station_id","type":"string"},
-      {"name":"start_lat","type":"string","meaning":"Latitude"},
+      {"name":"start_lat","type":"geopoint","meaning":"Latitude"},
       {"name":"start_lng","type":"string","meaning":"Longitude"},
       {"name":"end_lat","type":"string"},
       {"name":"end_lng","type":"string"},
