@@ -74,7 +74,7 @@
       {"name":"reservation_date","type":"string"},
       {"name":"start_station_name","type":"string"},
       {"name":"start_station_id","type":"double"},
-      {"name":"Start_geopoint","type":"string"},
+      {"name":"Start_geopoint","type":"geopoint"},
       {"name":"end_station_name","type":"string"},
       {"name":"end_station_id","type":"string"},
       {"name":"end_geopoint","type":"string"},
