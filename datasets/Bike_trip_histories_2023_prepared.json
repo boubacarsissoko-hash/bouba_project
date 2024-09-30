@@ -68,17 +68,17 @@
   "schema": {
     "columns": [
       {"name":"ride_id","type":"string"},
-      {"name":"rideable_type","type":"string"},
-      {"name":"started_at","type":"string"},
-      {"name":"ended_at","type":"string"},
+      {"name":"Bike_type","type":"string"},
+      {"name":"start_date","type":"string"},
+      {"name":"start_hour","type":"string"},
+      {"name":"end_date","type":"string"},
+      {"name":"end_hour","type":"string"},
       {"name":"start_station_name","type":"string"},
       {"name":"start_station_id","type":"double"},
+      {"name":"Start_geopoint","type":"string"},
       {"name":"end_station_name","type":"string"},
       {"name":"end_station_id","type":"string"},
-      {"name":"start_lat","type":"double"},
-      {"name":"start_lng","type":"double"},
-      {"name":"end_lat","type":"double"},
-      {"name":"end_lng","type":"double"},
+      {"name":"end_geopoint","type":"string"},
       {"name":"member_casual","type":"string"}
     ],
     "userModified": true
