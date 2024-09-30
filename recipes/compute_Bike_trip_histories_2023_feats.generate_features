@@ -44,7 +44,12 @@
       "readParams": {
         "mode": "AUTO",
         "autoModeRepartitionInto": 10,
-        "map": {}
+        "map": {
+          "Bike_trip_histories_2023": {
+            "cache": false,
+            "repartition": 10
+          }
+        }
       },
       "overwriteOutputSchema": false,
       "executionEngine": "SPARK_SUBMIT",
@@ -60,38 +65,6 @@
       "selectedColumns": [
         {
           "variableType": "CATEGORY",
-          "name": "ride_id"
-        },
-        {
-          "variableType": "CATEGORY",
-          "name": "rideable_type"
-        },
-        {
-          "variableType": "CATEGORY",
-          "name": "started_at"
-        },
-        {
-          "variableType": "CATEGORY",
-          "name": "ended_at"
-        },
-        {
-          "variableType": "TEXT",
-          "name": "start_station_name"
-        },
-        {
-          "variableType": "CATEGORY",
-          "name": "start_station_id"
-        },
-        {
-          "variableType": "TEXT",
-          "name": "end_station_name"
-        },
-        {
-          "variableType": "CATEGORY",
-          "name": "end_station_id"
-        },
-        {
-          "variableType": "CATEGORY",
           "name": "start_lat"
         },
         {
@@ -105,10 +78,6 @@
         {
           "variableType": "CATEGORY",
           "name": "end_lng"
-        },
-        {
-          "variableType": "CATEGORY",
-          "name": "member_casual"
         }
       ],
       "timeWindows": [],
