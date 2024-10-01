@@ -51,13 +51,8 @@
     },
     {
       "preview": false,
-      "designTimeReport": {
-        "report": {
-          "createdColumnCount": 2
-        }
-      },
       "metaType": "PROCESSOR",
-      "disabled": false,
+      "disabled": true,
       "type": "ColumnSplitter",
       "params": {
         "inCol": "started_at",
@@ -73,7 +68,7 @@
     {
       "preview": false,
       "metaType": "PROCESSOR",
-      "disabled": false,
+      "disabled": true,
       "type": "ColumnRenamer",
       "params": {
         "renamings": [
@@ -91,13 +86,8 @@
     },
     {
       "preview": false,
-      "designTimeReport": {
-        "report": {
-          "createdColumnCount": 2
-        }
-      },
       "metaType": "PROCESSOR",
-      "disabled": false,
+      "disabled": true,
       "type": "ColumnSplitter",
       "params": {
         "inCol": "ended_at",
@@ -114,7 +104,7 @@
     {
       "preview": false,
       "metaType": "PROCESSOR",
-      "disabled": false,
+      "disabled": true,
       "type": "ColumnRenamer",
       "params": {
         "renamings": [
@@ -133,7 +123,7 @@
     {
       "preview": false,
       "metaType": "PROCESSOR",
-      "disabled": false,
+      "disabled": true,
       "type": "ColumnsSelector",
       "params": {
         "columns": [
@@ -269,6 +259,59 @@
         "lon_column": "end_lng"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateParser",
+      "params": {
+        "outCol": "started_at_parsed",
+        "formats": [
+          "yyyy-MM-dd HH:mm:ss.SSS"
+        ],
+        "columns": [
+          "started_at"
+        ],
+        "timezone_id": "UTC",
+        "appliesTo": "SINGLE_COLUMN",
+        "lang": "auto"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateParser",
+      "params": {
+        "outCol": "ended_at_parsed",
+        "formats": [
+          "yyyy-MM-dd HH:mm:ss.SSS"
+        ],
+        "columns": [
+          "ended_at"
+        ],
+        "timezone_id": "UTC",
+        "appliesTo": "SINGLE_COLUMN",
+        "lang": "auto"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateDifference",
+      "params": {
+        "output": "since_ended_at_parsed_days",
+        "input2": "started_at_parsed",
+        "outputUnit": "MINUTES",
+        "input1": "ended_at_parsed",
+        "compareTo": "COLUMN",
+        "reverse": true
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -300,6 +343,7 @@
   "columnWidthsByName": {
     "end_date": 106,
     "start_station_name": 274,
+    "since_ended_at_parsed_days": 210,
     "end_lat": 141,
     "reservation_date": 162,
     "started_at_0": 134,
@@ -307,6 +351,7 @@
     "start_station_id": 135,
     "start_lng": 141,
     "duration_trip": 113,
+    "ended_at_parsed": 183,
     "rideable_type": 141,
     "start_geopoint": 300,
     "start_hour": 120,
@@ -320,6 +365,7 @@
     "Start_geopoint": 274,
     "ended_at_0": 120,
     "ended_at_1": 120,
+    "started_at_parsed": 183,
     "end_station_name": 267,
     "started_at": 176,
     "end_lng": 141,
