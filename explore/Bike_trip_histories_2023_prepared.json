@@ -89,16 +89,90 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "geom_map",
+        "type": "radar",
         "variant": "normal",
         "name": "Bike renting in new york",
         "userEditedName": true,
         "displayWithEChartsByDefault": true,
-        "genericDimension0": [],
+        "genericDimension0": [
+          {
+            "column": "Bike_type",
+            "type": "ALPHANUM",
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 20,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count distinct of member_casual, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count distinct of member_casual, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Count distinct of member_casual, descending"
+            },
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT"
+          }
+        ],
         "genericDimension1": [],
         "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [],
+        "genericMeasures": [
+          {
+            "column": "member_casual",
+            "function": "COUNTD",
+            "type": "ALPHANUM",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "colorRules": []
+          }
+        ],
         "xDimension": [],
         "yDimension": [],
         "uaXDimension": [],
@@ -113,41 +187,17 @@
         "yMeasure": [],
         "colorMeasure": [],
         "sizeMeasure": [],
-        "geometry": [],
-        "geoLayers": [
+        "geometry": [
           {
-            "geometry": [
-              {
-                "treatAsAlphanum": false,
-                "isA": "ua",
-                "adminLevel": 0,
-                "multiplier": "Auto",
-                "column": "start_geopoint",
-                "type": "GEOPOINT"
-              }
-            ],
-            "colorOptions": {
-              "ccScaleMode": "NORMAL",
-              "paletteType": "CONTINUOUS",
-              "quantizationMode": "NONE",
-              "numQuantizeSteps": 5,
-              "paletteMiddleValue": 0.0,
-              "heatDensityMapIntensity": 0.5,
-              "heatDensityMapRadius": 0.5,
-              "singleColor": "#ECD941",
-              "transparency": 0.5,
-              "colorPalette": "default",
-              "customPalette": {
-                "id": "__dku_custom__",
-                "name": "Custom Palette",
-                "colors": [],
-                "values": [],
-                "fixedValues": false
-              },
-              "customColors": {}
-            },
-            "uaColor": []
-          },
+            "treatAsAlphanum": false,
+            "isA": "ua",
+            "adminLevel": 2,
+            "multiplier": "Auto",
+            "column": "start_geopoint",
+            "type": "GEOPOINT"
+          }
+        ],
+        "geoLayers": [
           {
             "geometry": [],
             "colorOptions": {
@@ -158,7 +208,7 @@
               "paletteMiddleValue": 0.0,
               "heatDensityMapIntensity": 0.5,
               "heatDensityMapRadius": 0.5,
-              "singleColor": "#ff7f0e",
+              "singleColor": "#1f77b4",
               "transparency": 0.75,
               "colorPalette": "default",
               "customPalette": {
@@ -288,7 +338,8 @@
           "axisTitleFormatting": {
             "fontSize": 15,
             "fontColor": "#333",
-            "hasBackground": false
+            "hasBackground": false,
+            "backgroundColor": "#D9D9D9BF"
           },
           "ticksConfig": {
             "mode": "INTERVAL"
@@ -486,7 +537,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAWVJREFUeF7t27FtwmAYBuHfHemRqKlIlRmImDsKM9AAI6AwQDoYAiSs43FvS3f3vaWn4UkbmNJ04IbA8SMQWOC4gTieBQscNxDHs2CB4wbieBYscNxAHM+CBY4biONZsMBxA3E8CxY4biCOZ8ECxw3E8SxY4LiBOJ4FCxw3EMezYIHjBuJ4Fizwawxcz9+35ebXAT6of7YC/47b23IxPqb1/v9Bxrd+fbaBL6fd1+rz5/DWdZ4AP9vAT2DziTH8m1S/AguOFxZY4LiBOJ4FCxw3EMezYIHjBuJ4Fixw3EAcz4IFjhuI41mwwHEDcTwLFjhuII5nwQLHDcTxLFjguIE4ngULHDcQx7NggeMG4ngWLHDcQBzPggWOG4jjWbDAcQNxPAsWOG4gjmfBAscNxPEsWOC4gTieBQscNxDHs2CB4wbieBYscNxAHM+CBY4biONZsMBxA3E8CxY4biCOZ8ECxw3E8e5HQQ1RufGzFgAAAABJRU5ErkJggg\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAACgCAYAAAAy2+FlAAAAAXNSR0IArs4c6QAABX5JREFUeF7t1bFqnnUYxuH3TQOSLAVbdOjQz+DeRVyq6GiyFI/AboIduhS+gIOOuhXcxIKHEEikawePQzrYSbDS0naykdRNj+C57ytH8P6f6/vlXhd/LuACYy+wjv1yH+4CLrAI2I/ABQZfQMCD8Xy6CwjYb8AFBl9AwIPxfLoLCNhvwAUGX0DAg/F8ugsI2G/ABQZfQMCD8Xy6CwjYb8AFBl9AwIPxfLoLCNhvwAUGX0DAg/F8ugsI2G/ABQZfQMCD8Xy6CwjYb8AFBl9AwIPxfLoLCDj0N7A5frhZltef/vu8nUePvzt8HPrU6mcJOJR/c/zL7WV5vfng3UufvP3Wzl8/fvXZ56FPrX6WgEP5N9uzkxvXLt969fLZsr+7Lif3jlgHWkMNRL140mZ7ev/mwdW7L54/Xa7srcuDO4esA62hBqK+Cfj49NsvPrz+zZ9/PHnzwh++FHAitYATVQUcqvr/Zwk4lNoCh8L+51kCDnUWcCisgDtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YAXc4WyBQ50FHAprgTtgBdzhbIFDnQUcCmuBO2AF3OFsgUOdBRwKa4E7YDfb0/s3D67effH86XJlb10e3Dn0zzqQHmog6sWTNtuzkxvXLt969fLZsr+7Lif3jlgHWkMNRL140nvbs5/O1/P339nbub6/u/7+6Oujj0OfWv0sAYfyH2wffnS+/H374nnrcunn374//DX0qdXPEnA1v8dPv4CApwv6/uoLCLia3+OnX0DA0wV9f/UFBFzN7/HTLyDg6YK+v/oCAq7m9/jpFxDwdEHfX30BAVfze/z0Cwh4uqDvr76AgKv5PX76BQQ8XdD3V19AwNX8Hj/9AgKeLuj7qy8g4Gp+j59+AQFPF/T91RcQcDW/x0+/gICnC/r+6gv8A3NXYs7+el3IAAAAAElFTkSuQmCC",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -1092,6 +1143,8 @@
             "computeModeDim": 0,
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
+            "prefix": "",
+            "suffix": "",
             "showValue": true,
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
@@ -1331,6 +1384,7 @@
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "computeMode": "NORMAL",
         "xAxisMode": "NORMAL",
         "yAxisMode": "NORMAL",
         "pieOptions": {
