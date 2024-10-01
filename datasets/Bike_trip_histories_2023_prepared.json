@@ -73,7 +73,7 @@
       {"name":"started_at_parsed","type":"date"},
       {"name":"ended_at","type":"string"},
       {"name":"ended_at_parsed","type":"date"},
-      {"name":"since_ended_at_parsed_days","type":"bigint"},
+      {"name":"duration","type":"bigint"},
       {"name":"start_station_name","type":"string"},
       {"name":"start_station_id","type":"double"},
       {"name":"end_station_name","type":"string"},
@@ -83,8 +83,6 @@
       {"name":"end_lat","type":"double"},
       {"name":"end_lng","type":"double"},
       {"name":"member_casual","type":"string"},
-      {"name":"reservation_date","type":"string"},
-      {"name":"end_hour","type":"string"},
       {"name":"start_geopoint","type":"string"},
       {"name":"end_geopoint","type":"string"}
     ],
