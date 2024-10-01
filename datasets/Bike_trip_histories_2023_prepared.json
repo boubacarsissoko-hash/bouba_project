@@ -74,11 +74,15 @@
       {"name":"reservation_date","type":"string"},
       {"name":"start_station_name","type":"string"},
       {"name":"start_station_id","type":"double"},
-      {"name":"Start_geopoint","type":"string"},
       {"name":"end_station_name","type":"string"},
       {"name":"end_station_id","type":"string"},
-      {"name":"end_geopoint","type":"string"},
-      {"name":"member_casual","type":"string"}
+      {"name":"start_lat","type":"double"},
+      {"name":"start_lng","type":"double"},
+      {"name":"end_lat","type":"double"},
+      {"name":"end_lng","type":"double"},
+      {"name":"member_casual","type":"string"},
+      {"name":"start_geopoint","type":"string"},
+      {"name":"end_geopoint","type":"string"}
     ],
     "userModified": true
   },
