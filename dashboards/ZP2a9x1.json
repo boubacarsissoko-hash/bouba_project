@@ -9,8 +9,8 @@
             "box": {
               "top": 0,
               "left": 0,
-              "width": 2,
-              "height": 2
+              "width": 5,
+              "height": 4
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
@@ -44,9 +44,9 @@
             "tileType": "INSIGHT",
             "box": {
               "top": 0,
-              "left": 2,
-              "width": 2,
-              "height": 2
+              "left": 5,
+              "width": 6,
+              "height": 4
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
