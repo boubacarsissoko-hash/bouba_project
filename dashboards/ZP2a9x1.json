@@ -80,7 +80,7 @@
       },
       "title": "Biking station in new york",
       "show": true,
-      "showTitle": false,
+      "showTitle": true,
       "titleAlign": "CENTER",
       "titleFontColor": "#444444",
       "titleFontSize": 28,
