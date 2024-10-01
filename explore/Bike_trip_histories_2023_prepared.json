@@ -861,6 +861,7 @@
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "computeMode": "NORMAL",
         "xAxisMode": "NORMAL",
         "yAxisMode": "NORMAL",
         "pieOptions": {
@@ -999,6 +1000,476 @@
           "displayPointer": false
         },
         "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAk9JREFUeF7tnDFKQ0EQhvc9ryGk8gAWniJgZWVtZxlEj2DwBh7AwlZSeInUtsk9kohoEAt9y7788+PwWc/OzH7fzhBIsCv8pSbQpb4dlysITv4IEIzg5ASSX48JRnByAsmvxwQjODmB5NdjghGcnEDy6zHBCE5OIPn1mGAE1xOY3C2u6qMFkZvNcvVwvhRk/rcpDzrBk9vFdSm7CxuN7XaG4J/0EWx7jTGFERzD2VYFwTb0MYURHMPZVgXBNvQxhREcw9lWBcE29DGFERzD2VYFwTb0MYURHMPZVgXBNvQxhREcw9lWBcE29DGFERzD2VYFwTb0MYURHMPZVgXBNvQxhRFcwfn45uWk7/vTilBZyHo+fW5JjuAKah+Cj/rusSJUErIr3et6Pr1vSY7gCmoI/oKU9Ud3CEZwxR5oD2FF79mJfjbLBDPB7eNZcZIJZoJ/fSZ8iq6YIFY0K7rimbSHsKJZ0azo9vkphRXNih7zfgbPsqJZ0azowTH5I4AVzYoe834Gz7KiWdGs6MExYUUPI+LrwmFGLRGsaFY0K7plcvZn+BT9/Sn6cgzI0We3mzfFv1H6FNyfje5vRILVfPrUcvyg3ya1NMAZLQEEa/nasyPYrkDbAIK1fO3ZEWxXoG0AwVq+9uwItivQNoBgLV97dgTbFWgbQLCWrz07gu0KtA0gWMvXnh3BdgXaBhCs5WvPjmC7Am0DCNbytWdHsF2BtgEEa/nasyPYrkDbAIK1fO3ZEWxXoG0AwVq+9uwItivQNoBgLV97dgTbFWgbeAf4rcZgHU8l8gAAAABJRU5ErkJggg\u003d\u003d",
+        "useLiveProcessingIfAvailable": true,
+        "legendPlacement": "OUTER_RIGHT",
+        "legendFormatting": {
+          "fontSize": 11,
+          "fontColor": "#333",
+          "hasBackground": false
+        },
+        "pivotTableOptions": {
+          "displayEmptyValues": false,
+          "measureDisplayMode": "ROWS",
+          "displayTotals": {
+            "subTotals": {
+              "rows": true,
+              "columns": true
+            },
+            "grandTotal": {
+              "row": true,
+              "column": true
+            }
+          },
+          "tableFormatting": {
+            "rowHeaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "columnHeaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            }
+          },
+          "areRowsExpandedByDefault": true,
+          "areColumnExpandedByDefault": true,
+          "rowIdByCustomExpandedStatus": {},
+          "columnIdByCustomExpandedStatus": {},
+          "columnIdByCustomWidth": {}
+        },
+        "gridlinesOptions": {
+          "vertical": {
+            "show": false,
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
+            }
+          },
+          "horizontal": {
+            "show": true,
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
+            "lineFormatting": {
+              "type": "FILLED",
+              "color": "#d9d9d9",
+              "size": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "copySelectionFromScript": true,
+      "engineType": "LINO",
+      "def": {
+        "type": "gauge",
+        "variant": "normal",
+        "name": "Avg of duration_time",
+        "userEditedName": false,
+        "displayWithEChartsByDefault": true,
+        "genericDimension0": [],
+        "genericDimension1": [],
+        "facetDimension": [],
+        "animationDimension": [],
+        "genericMeasures": [
+          {
+            "column": "duration_time",
+            "function": "AVG",
+            "type": "NUMERICAL",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "colorRules": []
+          }
+        ],
+        "xDimension": [],
+        "yDimension": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
+        "uaDimensionPair": [],
+        "uaSize": [],
+        "uaColor": [],
+        "uaShape": [],
+        "uaTooltip": [],
+        "groupDimension": [],
+        "xMeasure": [],
+        "yMeasure": [],
+        "colorMeasure": [],
+        "sizeMeasure": [],
+        "geometry": [],
+        "geoLayers": [
+          {
+            "geometry": [],
+            "colorOptions": {
+              "ccScaleMode": "NORMAL",
+              "paletteType": "CONTINUOUS",
+              "quantizationMode": "NONE",
+              "numQuantizeSteps": 5,
+              "paletteMiddleValue": 0.0,
+              "heatDensityMapIntensity": 0.5,
+              "heatDensityMapRadius": 0.5,
+              "singleColor": "#2678B1",
+              "transparency": 0.75,
+              "colorPalette": "default",
+              "customPalette": {
+                "id": "__dku_custom__",
+                "name": "Custom Palette",
+                "colors": [],
+                "values": [],
+                "fixedValues": false
+              },
+              "customColors": {}
+            },
+            "uaColor": []
+          }
+        ],
+        "tooltipMeasures": [],
+        "boxplotBreakdownDim": [],
+        "boxplotValue": [],
+        "filters": [],
+        "xAxisFormatting": {
+          "displayAxis": true,
+          "showAxisTitle": true,
+          "axisTitleFormatting": {
+            "fontSize": 15,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "axisValuesFormatting": {
+            "numberFormatting": {
+              "multiplier": "Auto",
+              "digitGrouping": "DEFAULT",
+              "prefix": "",
+              "suffix": ""
+            },
+            "axisTicksFormatting": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            }
+          },
+          "ticksConfig": {
+            "mode": "INTERVAL"
+          },
+          "customExtent": {
+            "editMode": "AUTO",
+            "manualExtent": [
+              null,
+              null
+            ]
+          },
+          "isLogScale": false,
+          "includeZero": true
+        },
+        "yAxesFormatting": [
+          {
+            "id": "y_left_0",
+            "displayAxis": true,
+            "showAxisTitle": true,
+            "axisTitleFormatting": {
+              "fontSize": 15,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "axisValuesFormatting": {
+              "numberFormatting": {
+                "multiplier": "Auto",
+                "digitGrouping": "DEFAULT",
+                "prefix": "",
+                "suffix": ""
+              },
+              "axisTicksFormatting": {
+                "fontSize": 12,
+                "fontColor": "#333",
+                "hasBackground": false
+              }
+            },
+            "ticksConfig": {
+              "mode": "INTERVAL"
+            },
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "isLogScale": false,
+            "includeZero": true
+          },
+          {
+            "id": "y_right_0",
+            "displayAxis": true,
+            "showAxisTitle": true,
+            "axisTitleFormatting": {
+              "fontSize": 15,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "axisValuesFormatting": {
+              "numberFormatting": {
+                "multiplier": "Auto",
+                "digitGrouping": "DEFAULT",
+                "prefix": "",
+                "suffix": ""
+              },
+              "axisTicksFormatting": {
+                "fontSize": 12,
+                "fontColor": "#333",
+                "hasBackground": false
+              }
+            },
+            "ticksConfig": {
+              "mode": "INTERVAL"
+            },
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "isLogScale": false,
+            "includeZero": true
+          }
+        ],
+        "radialAxisFormatting": {
+          "showAxisTitle": false,
+          "axisTitleFormatting": {
+            "fontSize": 15,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "ticksConfig": {
+            "mode": "INTERVAL"
+          },
+          "customExtent": {},
+          "isLogScale": false,
+          "includeZero": true
+        },
+        "smoothing": true,
+        "showLegend": true,
+        "strokeWidth": 2,
+        "fillOpacity": 0.6,
+        "tooltipOptions": {
+          "display": true
+        },
+        "hexbinRadius": 20,
+        "hexbinNumber": 20,
+        "hexbinRadiusMode": "NUM_HEXAGONS",
+        "valuesInChartDisplayOptions": {
+          "displayValues": false,
+          "displayPieLabelsOrValues": true,
+          "displayMode": "LABELS",
+          "overlappingStrategy": "AUTO",
+          "textFormatting": {
+            "fontSize": 11,
+            "fontColor": "AUTO",
+            "hasBackground": false,
+            "backgroundColor": "#D9D9D9BF"
+          }
+        },
+        "chartHeight": 200,
+        "singleXAxis": true,
+        "multiTooltips": false,
+        "animationFrameDuration": 3000,
+        "animationRepeat": true,
+        "colorOptions": {
+          "ccScaleMode": "NORMAL",
+          "paletteType": "CONTINUOUS",
+          "quantizationMode": "NONE",
+          "numQuantizeSteps": 5,
+          "paletteMiddleValue": 0.0,
+          "heatDensityMapIntensity": 0.5,
+          "heatDensityMapRadius": 0.5,
+          "singleColor": "#1f77b4",
+          "transparency": 0.75,
+          "colorPalette": "default",
+          "customPalette": {
+            "id": "__dku_custom__",
+            "name": "Custom Palette",
+            "colors": [],
+            "values": [],
+            "fixedValues": false
+          },
+          "customColors": {}
+        },
+        "bubblesOptions": {
+          "defaultRadius": 5.0,
+          "singleShape": "FILLED_CIRCLE"
+        },
+        "xAxisMode": "NORMAL",
+        "yAxisMode": "NORMAL",
+        "pieOptions": {
+          "donutHoleSize": 54.0
+        },
+        "scatterZoomOptions": {
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0
+          ],
+          "chartWidth": 0.0,
+          "enabled": true,
+          "persisted": true
+        },
+        "linesZoomOptions": {
+          "displayBrush": true,
+          "enabled": true,
+          "persisted": true
+        },
+        "scatterOptions": {
+          "equalScales": false,
+          "identityLine": false,
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
+          "regression": {
+            "show": false,
+            "displayFormula": false,
+            "type": "LINEAR",
+            "labelPosition": "INSIDE_END",
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            },
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false,
+              "backgroundColor": "#D9D9D9BF"
+            }
+          },
+          "numberOfRecords": 1000000.0
+        },
+        "scatterMPOptions": {
+          "connectPoints": {
+            "enabled": false,
+            "lineFormatting": {
+              "color": "#000",
+              "size": 1
+            }
+          },
+          "optimizeRendering": false,
+          "pairColorOptions": {
+            "singleColor": "#659a88",
+            "transparency": 0.75,
+            "colorPalette": "default",
+            "customPalette": {
+              "id": "__dku_custom__",
+              "name": "Custom Palette",
+              "colors": [],
+              "values": [],
+              "fixedValues": false
+            },
+            "customColors": {}
+          },
+          "numberOfRecords": 1000000.0
+        },
+        "mapOptions": {
+          "tilesLayer": "cartodb-positron",
+          "lockSquareGrid": false
+        },
+        "mapGridOptions": {
+          "gridLonDeg": 0.5,
+          "gridLatDeg": 0.5
+        },
+        "radarOptions": {
+          "filled": false,
+          "polygonsSource": "MEASURES",
+          "lineStyle": {
+            "width": 2.0,
+            "type": "SOLID"
+          }
+        },
+        "sankeyOptions": {
+          "curveness": 0.5,
+          "linkColorVariant": "GRADIENT",
+          "nodeLabelFormatting": {
+            "fontSize": 11,
+            "fontColor": "AUTO",
+            "hasBackground": false,
+            "backgroundColor": "#D9D9D9BF"
+          }
+        },
+        "gaugeOptions": {
+          "min": {
+            "sourceType": "Constant",
+            "constantValue": 0.0,
+            "defaultConstantValue": 0.0,
+            "ignoreExistingFilters": false
+          },
+          "max": {
+            "sourceType": "Constant",
+            "constantValue": 88.408,
+            "defaultConstantValue": 88.4082,
+            "ignoreExistingFilters": false
+          },
+          "ranges": [],
+          "axis": {
+            "ticksConfig": {
+              "mode": "INTERVAL"
+            },
+            "axisValuesFormatting": {
+              "numberFormatting": {
+                "multiplier": "Auto",
+                "digitGrouping": "DEFAULT",
+                "prefix": "",
+                "suffix": ""
+              },
+              "axisTicksFormatting": {
+                "fontSize": 12,
+                "fontColor": "#333",
+                "hasBackground": false
+              }
+            },
+            "thickness": 30,
+            "customRanges": false
+          },
+          "displayPointer": false
+        },
+        "thumbnailData": "data:image/png;base64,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\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
