@@ -165,83 +165,6 @@
       "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
-      "type": "ColumnsConcat",
-      "params": {
-        "outputColumn": "Start_geopoint",
-        "columns": [
-          "start_lat",
-          "start_lng"
-        ],
-        "join": ","
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnsConcat",
-      "params": {
-        "outputColumn": "end_geopoint",
-        "columns": [
-          "end_lat",
-          "end_lng"
-        ],
-        "join": ","
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnsSelector",
-      "params": {
-        "columns": [
-          "end_lng",
-          "end_lat",
-          "start_lng",
-          "start_lat"
-        ],
-        "keep": false,
-        "appliesTo": "COLUMNS"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnReorder",
-      "params": {
-        "referenceColumn": "Start_geopoint",
-        "columns": [
-          "end_geopoint"
-        ],
-        "reorderAction": "BEFORE_COLUMN",
-        "appliesTo": "SINGLE_COLUMN"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnReorder",
-      "params": {
-        "referenceColumn": "end_station_name",
-        "columns": [
-          "Start_geopoint"
-        ],
-        "reorderAction": "BEFORE_COLUMN",
-        "appliesTo": "SINGLE_COLUMN"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
       "type": "CreateColumnWithGREL",
       "params": {
         "expression": "start_hour-end_hour",
@@ -322,6 +245,30 @@
         ]
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "GeoPointCreator",
+      "params": {
+        "out_column": "start_geopoint",
+        "lat_column": "start_lat",
+        "lon_column": "start_lng"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "GeoPointCreator",
+      "params": {
+        "out_column": "end_geopoint",
+        "lat_column": "end_lat",
+        "lon_column": "end_lng"
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -361,6 +308,7 @@
     "start_lng": 141,
     "duration_trip": 113,
     "rideable_type": 141,
+    "start_geopoint": 300,
     "start_hour": 120,
     "start_lat": 141,
     "end_station_id": 134,
