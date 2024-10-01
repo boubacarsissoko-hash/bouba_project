@@ -154,25 +154,11 @@
     {
       "preview": false,
       "metaType": "PROCESSOR",
-      "disabled": false,
+      "disabled": true,
       "type": "CreateColumnWithGREL",
       "params": {
         "expression": "start_hour-end_hour",
         "column": "duration_trip"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnsSelector",
-      "params": {
-        "columns": [
-          "duration_trip"
-        ],
-        "keep": false,
-        "appliesTo": "SINGLE_COLUMN"
       },
       "alwaysShowComment": false
     },
@@ -304,7 +290,7 @@
       "disabled": false,
       "type": "DateDifference",
       "params": {
-        "output": "duration",
+        "output": "duration_time",
         "input2": "started_at_parsed",
         "outputUnit": "MINUTES",
         "input1": "ended_at_parsed",
@@ -370,6 +356,7 @@
     "end_station_name": 267,
     "started_at": 176,
     "end_lng": 141,
+    "duration_time": 113,
     "Bike_type": 113,
     "ended_at": 176,
     "member_casual": 113
