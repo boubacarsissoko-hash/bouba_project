@@ -27,7 +27,7 @@
             "autoLoad": true,
             "borderOptions": {
               "color": "#D9D9D9",
-              "radius": 0,
+              "radius": 10,
               "size": 1
             },
             "titleOptions": {
@@ -63,7 +63,7 @@
             "autoLoad": true,
             "borderOptions": {
               "color": "#D9D9D9",
-              "radius": 0,
+              "radius": 10,
               "size": 1
             },
             "titleOptions": {
@@ -99,7 +99,7 @@
             "autoLoad": true,
             "borderOptions": {
               "color": "#D9D9D9",
-              "radius": 0,
+              "radius": 10,
               "size": 1
             },
             "titleOptions": {
@@ -135,7 +135,7 @@
             "autoLoad": true,
             "borderOptions": {
               "color": "#D9D9D9",
-              "radius": 0,
+              "radius": 10,
               "size": 1
             },
             "titleOptions": {
@@ -154,10 +154,10 @@
       "show": true,
       "showTitle": true,
       "titleAlign": "CENTER",
-      "titleFontColor": "#444444",
+      "titleFontColor": "#f7f7f7",
       "titleFontSize": 28,
       "enableCrossFilters": true,
-      "backgroundColor": "#ffffff",
+      "backgroundColor": "#752d2d",
       "showFilterPanel": true,
       "filtersParams": {
         "panelPosition": "TOP",
