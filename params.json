@@ -169,6 +169,7 @@
   "name": "Bike",
   "projectStatus": "Sandbox",
   "imgPattern": 2,
+  "showInitials": false,
   "metrics": {
     "probes": [],
     "engineConfig": {
@@ -250,23 +251,51 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Set a project image (click on the color next to the project title)",
             "createdOn": 1727694567493,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Import your [first dataset](projects/BIKE/datasets/new/)",
             "createdOn": 1727694567493,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Organize your work by replacing this with a real todo",
             "createdOn": 1727694567493,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "Data prep",
+            "createdOn": 1728045813826,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": true,
+            "text": "dashboarding ",
+            "createdOn": 1728045823106,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "New variable",
+            "createdOn": 1728045846790,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "ML",
+            "createdOn": 1728045878898,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           }
