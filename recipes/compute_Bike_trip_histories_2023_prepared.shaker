@@ -51,88 +51,106 @@
     },
     {
       "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnSplitter",
-      "params": {
-        "inCol": "started_at",
-        "keepEmptyChunks": false,
-        "limit": 0,
-        "separator": " ",
-        "outColPrefix": "started_at_",
-        "limitOutput": false,
-        "target": "COLUMNS"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnRenamer",
-      "params": {
-        "renamings": [
-          {
-            "from": "started_at_0",
-            "to": "start_date"
+      "name": "Split",
+      "metaType": "GROUP",
+      "disabled": false,
+      "steps": [
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnSplitter",
+          "params": {
+            "inCol": "started_at",
+            "keepEmptyChunks": false,
+            "limit": 0,
+            "separator": " ",
+            "outColPrefix": "started_at_",
+            "limitOutput": false,
+            "target": "COLUMNS"
           },
-          {
-            "from": "started_at_1",
-            "to": "start_hour"
-          }
-        ]
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnSplitter",
-      "params": {
-        "inCol": "ended_at",
-        "startFrom": "beginning",
-        "keepEmptyChunks": false,
-        "limit": 2,
-        "separator": " ",
-        "outColPrefix": "ended_at_",
-        "limitOutput": true,
-        "target": "COLUMNS"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnRenamer",
-      "params": {
-        "renamings": [
-          {
-            "from": "ended_at_0",
-            "to": "end_date"
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnRenamer",
+          "params": {
+            "renamings": [
+              {
+                "from": "started_at_0",
+                "to": "start_date"
+              },
+              {
+                "from": "started_at_1",
+                "to": "start_hour"
+              }
+            ]
           },
-          {
-            "from": "ended_at_1",
-            "to": "end_hour"
-          }
-        ]
-      },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnSplitter",
+          "params": {
+            "inCol": "ended_at",
+            "startFrom": "beginning",
+            "keepEmptyChunks": false,
+            "limit": 2,
+            "separator": " ",
+            "outColPrefix": "ended_at_",
+            "limitOutput": true,
+            "target": "COLUMNS"
+          },
+          "alwaysShowComment": false
+        }
+      ],
       "alwaysShowComment": false
     },
     {
       "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnsSelector",
-      "params": {
-        "columns": [
-          "ended_at",
-          "started_at"
-        ],
-        "keep": false,
-        "appliesTo": "COLUMNS"
-      },
+      "name": "Rename",
+      "metaType": "GROUP",
+      "disabled": false,
+      "steps": [
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnRenamer",
+          "params": {
+            "renamings": [
+              {
+                "from": "ended_at_0",
+                "to": "end_date"
+              },
+              {
+                "from": "ended_at_1",
+                "to": "end_hour"
+              }
+            ]
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnsSelector",
+          "params": {
+            "columns": [
+              "ended_at",
+              "started_at"
+            ],
+            "keep": false,
+            "appliesTo": "COLUMNS"
+          },
+          "alwaysShowComment": false
+        }
+      ],
       "alwaysShowComment": false
     },
     {
@@ -153,73 +171,82 @@
     },
     {
       "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "CreateColumnWithGREL",
-      "params": {
-        "expression": "start_hour-end_hour",
-        "column": "duration_trip"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnReorder",
-      "params": {
-        "referenceColumn": "end_hour",
-        "columns": [
-          "start_date"
-        ],
-        "reorderAction": "AFTER_COLUMN",
-        "appliesTo": "SINGLE_COLUMN"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnReorder",
-      "params": {
-        "referenceColumn": "end_date",
-        "columns": [
-          "end_hour",
-          "start_date"
-        ],
-        "reorderAction": "BEFORE_COLUMN",
-        "appliesTo": "COLUMNS"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnsSelector",
-      "params": {
-        "columns": [
-          "end_date"
-        ],
-        "keep": false,
-        "appliesTo": "SINGLE_COLUMN"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": true,
-      "type": "ColumnRenamer",
-      "params": {
-        "renamings": [
-          {
-            "from": "start_date",
-            "to": "reservation_date"
-          }
-        ]
-      },
+      "name": "Columun movement",
+      "metaType": "GROUP",
+      "disabled": false,
+      "steps": [
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "CreateColumnWithGREL",
+          "params": {
+            "expression": "start_hour-end_hour",
+            "column": "duration_trip"
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnReorder",
+          "params": {
+            "referenceColumn": "end_hour",
+            "columns": [
+              "start_date"
+            ],
+            "reorderAction": "AFTER_COLUMN",
+            "appliesTo": "SINGLE_COLUMN"
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnReorder",
+          "params": {
+            "referenceColumn": "end_date",
+            "columns": [
+              "end_hour",
+              "start_date"
+            ],
+            "reorderAction": "BEFORE_COLUMN",
+            "appliesTo": "COLUMNS"
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnsSelector",
+          "params": {
+            "columns": [
+              "end_date"
+            ],
+            "keep": false,
+            "appliesTo": "SINGLE_COLUMN"
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": true,
+          "type": "ColumnRenamer",
+          "params": {
+            "renamings": [
+              {
+                "from": "start_date",
+                "to": "reservation_date"
+              }
+            ]
+          },
+          "alwaysShowComment": false
+        }
+      ],
       "alwaysShowComment": false
     },
     {
