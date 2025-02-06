@@ -2,7 +2,12 @@
   "type": "CustomCode_georouting-compute-route",
   "neverRecomputeExistingPartitions": false,
   "params": {
-    "customConfig": {},
+    "customConfig": {
+      "transport_mode": "bicycle",
+      "distance_unit": "meters",
+      "get_itinerary": false,
+      "use_cache": false
+    },
     "containerSelection": {
       "containerMode": "INHERIT"
     }
