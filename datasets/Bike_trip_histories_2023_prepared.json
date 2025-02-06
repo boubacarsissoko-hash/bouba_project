@@ -69,9 +69,7 @@
     "columns": [
       {"name":"ride_id","type":"string"},
       {"name":"Bike_type","type":"string"},
-      {"name":"started_at","type":"string"},
       {"name":"started_at_parsed","type":"date"},
-      {"name":"ended_at","type":"string"},
       {"name":"ended_at_parsed","type":"date"},
       {"name":"duration_time","type":"bigint"},
       {"name":"start_station_name","type":"string"},
