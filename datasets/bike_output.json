@@ -63,6 +63,8 @@
       {"name":"ride_id","type":"string","maxLength":16777216},
       {"name":"Bike_type","type":"string","maxLength":16777216},
       {"name":"started_at_parsed","type":"date"},
+      {"name":"Started_at_hour","type":"bigint"},
+      {"name":"Day_period","type":"string","maxLength":16777216},
       {"name":"ended_at_parsed","type":"date"},
       {"name":"duration_time","type":"bigint"},
       {"name":"start_station_name","type":"string","maxLength":16777216},
