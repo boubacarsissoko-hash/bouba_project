@@ -3,10 +3,10 @@
     "mode": "ALL"
   },
   "explorationSampling": {
-    "_refreshTrigger": 0,
+    "_refreshTrigger": 1738836215826,
     "selection": {
       "latestPartitionsN": 1,
-      "maxRecords": 10000,
+      "maxRecords": 1000,
       "maxRecordsForDisplay": -1,
       "ordering": {
         "rules": [],
