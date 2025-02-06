@@ -59,7 +59,25 @@
     "numPartitions": -1
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"ride_id","type":"string","maxLength":16777216},
+      {"name":"Bike_type","type":"string","maxLength":16777216},
+      {"name":"started_at_parsed","type":"date"},
+      {"name":"ended_at_parsed","type":"date"},
+      {"name":"duration_time","type":"bigint"},
+      {"name":"start_station_name","type":"string","maxLength":16777216},
+      {"name":"start_station_id","type":"double"},
+      {"name":"end_station_name","type":"string","maxLength":16777216},
+      {"name":"end_station_id","type":"string","maxLength":16777216},
+      {"name":"start_lat","type":"double"},
+      {"name":"start_lng","type":"double"},
+      {"name":"end_lat","type":"double"},
+      {"name":"end_lng","type":"double"},
+      {"name":"member_casual","type":"string","maxLength":16777216},
+      {"name":"start_geopoint","type":"string","maxLength":16777216},
+      {"name":"end_geopoint","type":"string","maxLength":16777216},
+      {"name":"Distance","type":"double"}
+    ],
     "userModified": true
   },
   "dkuProperties": [],
