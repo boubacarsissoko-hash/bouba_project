@@ -2686,14 +2686,102 @@
       "def": {
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "New chart",
+        "name": "Count by Bike_type",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
-        "genericDimension0": [],
+        "genericDimension0": [
+          {
+            "column": "Bike_type",
+            "type": "ALPHANUM",
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 20,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count of records, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count of records, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Count of records, descending"
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
         "genericDimension1": [],
         "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [],
+        "genericMeasures": [
+          {
+            "function": "COUNT",
+            "type": "NUMERICAL",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "hideTrailingZeros": true,
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "valuesInChartDisplayOptions": {
+              "displayValues": true,
+              "textFormatting": {
+                "fontSize": 11,
+                "fontColor": "AUTO",
+                "hasBackground": false,
+                "backgroundColor": "#D9D9D9BF"
+              }
+            },
+            "colorRules": []
+          }
+        ],
         "xDimension": [],
         "yDimension": [],
         "uaXDimension": [],
@@ -2738,6 +2826,7 @@
         "tooltipMeasures": [],
         "boxplotBreakdownDim": [],
         "boxplotValue": [],
+        "filters": [],
         "xAxisFormatting": {
           "displayAxis": true,
           "showAxisTitle": true,
@@ -3002,8 +3091,8 @@
           "lockSquareGrid": false
         },
         "mapGridOptions": {
-          "gridLonDeg": 0.6,
-          "gridLatDeg": 0.6
+          "gridLonDeg": 0.5,
+          "gridLatDeg": 0.5
         },
         "radarOptions": {
           "filled": false,
@@ -3065,6 +3154,7 @@
           },
           "displayPointer": false
         },
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAApVJREFUeF7tnMEuc1EUhe+9WqRDjEjD1MgbeAEJ6cTQO9AwvlNi0HdpjTsX8Q7CRKJNCRpEmVDctOyec3bsnHzGe+9/37XWXlk55E8TfqJGII366/i4BIIjFwEEQ3DkCET+eVwwBEeOQOSfxwVDcOQIRP55XDAER45A5J8X/IIX682FbCpd/y/criqPrSTffg797y8ftFYHWVYNPVc0b/DSvTzaOhPVFoqCE7y011wrldOGyzIhem6fXmq9Rq0XYtb3GdX9k90se9sMPVc2Lz2/ONyoy2p/VkGwEDUI/gCKCxYqZqIyLngIFxaNRU90O5/FWDQW7SQcWRMWjUWPUQopWnZCCRaNRQul4lKGRWPRWLTL5Xz1YNFYtJ+Cfu3GorFoLNrvwLBoLNpPQVi0DD/eonmLlimlUIVFY9FOwpE1kaJJ0aRo2a2Mq8KisWg/BZGiZfiRoknRMqWQokfjxB/dOennjyZSNCmaFO13WaRoUrSfgkjRMvxI0aRomVJI0aRoJ6U4NZGiSdGkaKfTGTaRoknRfgoiRcvwI0WTomVKIUWTop2U4tREiiZFk6KdTocUXYSNXxf6CWl0NxaNRWPRfpfFQwcPHX4K4qFDhh8PHTx0yJTCQwcPHU5KcWoiRZOiSdFOp8NDBw8dfsKRdRuy6CRvl+Y6/Yps8fBV3fnT+yTPB6Enr+Tt2btOfzr0XMm88szN6/XxzoOktlgT/H+6c1mCHj0EIFgPWxOTIdgEDXpLQLAetiYmQ7AJGvSWgGA9bE1MhmATNOgtAcF62JqYDMEmaNBbAoL1sDUxGYJN0KC3BATrYWtiMgSboEFvCQjWw9bEZAg2QYPeEhCsh62JyRBsgga9JSBYD1sTkyHYBA16S7wDD3W/b8WpaIoAAAAASUVORK5CYII\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -3118,8 +3208,10 @@
             }
           },
           "horizontal": {
-            "show": false,
-            "displayAxis": {},
+            "show": true,
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
             "lineFormatting": {
               "type": "FILLED",
               "color": "#d9d9d9",
