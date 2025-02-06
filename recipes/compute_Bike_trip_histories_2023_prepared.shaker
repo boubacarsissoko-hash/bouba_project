@@ -388,7 +388,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "RoundProcessor",
@@ -400,6 +400,106 @@
         ],
         "precision": 0,
         "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateComponentsExtractor",
+      "params": {
+        "outHourColumn": "hour",
+        "column": "started_at_parsed",
+        "timezone_id": "UTC",
+        "outDayColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "VisualIfRule",
+      "params": {
+        "legacyPositioning": false,
+        "visualIfDesc": {
+          "elseIfThens": [
+            {
+              "filter": {
+                "uiData": {
+                  "mode": "\u0026\u0026",
+                  "conditions": [
+                    {
+                      "input": "hour",
+                      "col": "ride_id",
+                      "num": 12.0,
+                      "operator": "\u003c\u003d [number]",
+                      "num2": 0.0
+                    }
+                  ]
+                },
+                "distinct": true,
+                "enabled": true
+              },
+              "actions": [
+                {
+                  "outputColumnName": "Day_period",
+                  "column": "ride_id",
+                  "formula": "",
+                  "value": "Morning",
+                  "operator": "ASSIGN_VALUE"
+                }
+              ]
+            }
+          ],
+          "elseActions": [],
+          "ifThen": {
+            "filter": {
+              "uiData": {
+                "mode": "\u0026\u0026",
+                "conditions": [
+                  {
+                    "date": "2025-02-06",
+                    "input": "hour",
+                    "col": "Bike_type",
+                    "num": 12.0,
+                    "time": "00:00",
+                    "items": [],
+                    "operator": "\u003e\u003d [number]",
+                    "num2": 0.0
+                  }
+                ]
+              },
+              "distinct": true,
+              "enabled": true
+            },
+            "actions": [
+              {
+                "outputColumnName": "Day_period",
+                "column": "ride_id",
+                "formula": "",
+                "value": "Afternoon",
+                "operator": "ASSIGN_VALUE"
+              }
+            ]
+          }
+        }
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "hour",
+            "to": "Started_at_hour"
+          }
+        ]
       },
       "alwaysShowComment": false
     }
@@ -432,6 +532,7 @@
   "analysisColumnData": {},
   "columnWidthsByName": {
     "end_date": 106,
+    "23": 100,
     "start_station_name": 274,
     "since_ended_at_parsed_days": 210,
     "end_lat": 141,
@@ -440,10 +541,13 @@
     "started_at_1": 134,
     "start_station_id": 135,
     "duration": 100,
+    "Ended_at_hour": 113,
     "start_lng": 141,
     "duration_trip": 113,
     "ended_at_parsed": 183,
+    "hour": 100,
     "rideable_type": 141,
+    "Day_period": 100,
     "start_geopoint": 300,
     "start_hour": 120,
     "start_lat": 141,
@@ -456,6 +560,7 @@
     "start": 100,
     "Start_geopoint": 274,
     "ended_at_0": 120,
+    "Started_at_hour": 128,
     "ended_at_1": 120,
     "started_at_parsed": 183,
     "end_station_name": 267,
