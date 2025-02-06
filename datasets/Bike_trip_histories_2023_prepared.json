@@ -84,7 +84,8 @@
       {"name":"end_lng","type":"double"},
       {"name":"member_casual","type":"string"},
       {"name":"start_geopoint","type":"string"},
-      {"name":"end_geopoint","type":"string"}
+      {"name":"end_geopoint","type":"string"},
+      {"name":"Distance","type":"double"}
     ],
     "userModified": true
   },
