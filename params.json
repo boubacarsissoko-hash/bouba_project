@@ -297,7 +297,7 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "New variable",
             "createdOn": 1728045846790,
             "createdBy": "boubacar.sissoko@dataiku.com",
