@@ -44,7 +44,7 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 14,
+              "top": 24,
               "left": 0,
               "width": 9,
               "height": 10
@@ -81,10 +81,10 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 13,
-              "left": 27,
-              "width": 6,
-              "height": 6
+              "top": 12,
+              "left": 0,
+              "width": 33,
+              "height": 12
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
@@ -118,10 +118,10 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 14,
+              "top": 24,
               "left": 9,
-              "width": 6,
-              "height": 6
+              "width": 8,
+              "height": 10
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
