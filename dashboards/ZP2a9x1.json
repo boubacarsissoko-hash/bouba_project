@@ -1,188 +1,230 @@
 {
-  "checklists": {
-    "checklists": []
-  },
+  "pages": [
+    {
+      "id": "jLCC4L3",
+      "grid": {
+        "tiles": [
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": 0,
+              "left": 0,
+              "width": 15,
+              "height": 12
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "showXAxis": true,
+              "showYAxis": true,
+              "showLegend": false,
+              "showBrush": false,
+              "inheritLegendPlacement": true,
+              "legendPlacement": "OUTER_RIGHT",
+              "showTooltips": true,
+              "autoPlayAnimation": true
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 10,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "YES",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "insightId": "yITy4vc",
+            "insightType": "chart",
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          },
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": 0,
+              "left": 15,
+              "width": 18,
+              "height": 12
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "showXAxis": true,
+              "showYAxis": true,
+              "showLegend": false,
+              "showBrush": false,
+              "inheritLegendPlacement": true,
+              "legendPlacement": "OUTER_RIGHT",
+              "showTooltips": true,
+              "autoPlayAnimation": true
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 10,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "YES",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "insightId": "gPneCWM",
+            "insightType": "chart",
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          },
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": 12,
+              "left": 15,
+              "width": 18,
+              "height": 9
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "showXAxis": true,
+              "showYAxis": true,
+              "showLegend": false,
+              "showBrush": false,
+              "inheritLegendPlacement": true,
+              "legendPlacement": "OUTER_RIGHT",
+              "showTooltips": true,
+              "autoPlayAnimation": true
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 10,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "YES",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "insightId": "mpcBTBQ",
+            "insightType": "chart",
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          },
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": 12,
+              "left": 0,
+              "width": 15,
+              "height": 9
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "showXAxis": true,
+              "showYAxis": true,
+              "showLegend": false,
+              "showBrush": false,
+              "inheritLegendPlacement": true,
+              "legendPlacement": "OUTER_RIGHT",
+              "showTooltips": true,
+              "autoPlayAnimation": true
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 10,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "YES",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "insightId": "QgCyiXD",
+            "insightType": "chart",
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          },
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": -1,
+              "left": -1,
+              "width": 6,
+              "height": 6
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "showXAxis": true,
+              "showYAxis": true,
+              "showLegend": false,
+              "showBrush": false,
+              "inheritLegendPlacement": true,
+              "legendPlacement": "OUTER_RIGHT",
+              "showTooltips": true,
+              "autoPlayAnimation": true
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 0,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "YES",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "insightId": "0rHIK5Y",
+            "insightType": "chart",
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          }
+        ]
+      },
+      "title": "Biking station in new york",
+      "show": true,
+      "showTitle": true,
+      "titleAlign": "CENTER",
+      "titleFontColor": "#f7f7f7",
+      "titleFontSize": 28,
+      "enableCrossFilters": true,
+      "backgroundColor": "#752d2d",
+      "showFilterPanel": true,
+      "filtersParams": {
+        "panelPosition": "TOP",
+        "engineType": "LINO"
+      }
+    }
+  ],
+  "owner": "boubacar.sissoko@dataiku.com",
+  "listed": true,
+  "name": "Biking in NYC",
+  "showGrid": false,
   "columnNumber": 36,
+  "showNavigationArrows": false,
+  "reloadWhenEventReceived": false,
+  "tileSpacing": 8,
   "creationTag": {
-    "extendedProperties": {},
+    "versionNumber": 0,
     "lastModifiedBy": {
       "login": "boubacar.sissoko@dataiku.com"
     },
     "lastModifiedOn": 1727694567497,
-    "versionNumber": 0
+    "extendedProperties": {}
   },
+  "tags": [],
   "customFields": {},
-  "listed": true,
-  "name": "Biking in NYC",
-  "owner": "boubacar.sissoko@dataiku.com",
-  "pages": [
-    {
-      "backgroundColor": "#752d2d",
-      "enableCrossFilters": true,
-      "filtersParams": {
-        "engineType": "LINO",
-        "panelPosition": "TOP"
-      },
-      "grid": {
-        "tiles": [
-          {
-            "autoLoad": true,
-            "backgroundOpacity": 1.0,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 10,
-              "size": 1
-            },
-            "box": {
-              "height": 12,
-              "left": 0,
-              "top": 0,
-              "width": 15
-            },
-            "clickAction": "DO_NOTHING",
-            "displayMode": "INSIGHT",
-            "insightId": "yITy4vc",
-            "insightType": "chart",
-            "resizeImageMode": "FIT_SIZE",
-            "tileParams": {
-              "autoPlayAnimation": true,
-              "inheritLegendPlacement": true,
-              "legendPlacement": "OUTER_RIGHT",
-              "showBrush": false,
-              "showLegend": false,
-              "showTooltips": true,
-              "showXAxis": true,
-              "showYAxis": true
-            },
-            "tileType": "INSIGHT",
-            "titleOptions": {
-              "fontColor": "#000",
-              "fontSize": 13,
-              "showTitle": "YES"
-            }
-          },
-          {
-            "autoLoad": true,
-            "backgroundOpacity": 1.0,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 10,
-              "size": 1
-            },
-            "box": {
-              "height": 12,
-              "left": 15,
-              "top": 0,
-              "width": 18
-            },
-            "clickAction": "DO_NOTHING",
-            "displayMode": "INSIGHT",
-            "insightId": "gPneCWM",
-            "insightType": "chart",
-            "resizeImageMode": "FIT_SIZE",
-            "tileParams": {
-              "autoPlayAnimation": true,
-              "inheritLegendPlacement": true,
-              "legendPlacement": "OUTER_RIGHT",
-              "showBrush": false,
-              "showLegend": false,
-              "showTooltips": true,
-              "showXAxis": true,
-              "showYAxis": true
-            },
-            "tileType": "INSIGHT",
-            "titleOptions": {
-              "fontColor": "#000",
-              "fontSize": 13,
-              "showTitle": "YES"
-            }
-          },
-          {
-            "autoLoad": true,
-            "backgroundOpacity": 1.0,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 10,
-              "size": 1
-            },
-            "box": {
-              "height": 9,
-              "left": 15,
-              "top": 12,
-              "width": 18
-            },
-            "clickAction": "DO_NOTHING",
-            "displayMode": "INSIGHT",
-            "insightId": "mpcBTBQ",
-            "insightType": "chart",
-            "resizeImageMode": "FIT_SIZE",
-            "tileParams": {
-              "autoPlayAnimation": true,
-              "inheritLegendPlacement": true,
-              "legendPlacement": "OUTER_RIGHT",
-              "showBrush": false,
-              "showLegend": false,
-              "showTooltips": true,
-              "showXAxis": true,
-              "showYAxis": true
-            },
-            "tileType": "INSIGHT",
-            "titleOptions": {
-              "fontColor": "#000",
-              "fontSize": 13,
-              "showTitle": "YES"
-            }
-          },
-          {
-            "autoLoad": true,
-            "backgroundOpacity": 1.0,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 10,
-              "size": 1
-            },
-            "box": {
-              "height": 9,
-              "left": 0,
-              "top": 12,
-              "width": 15
-            },
-            "clickAction": "DO_NOTHING",
-            "displayMode": "INSIGHT",
-            "insightId": "QgCyiXD",
-            "insightType": "chart",
-            "resizeImageMode": "FIT_SIZE",
-            "tileParams": {
-              "autoPlayAnimation": true,
-              "inheritLegendPlacement": true,
-              "legendPlacement": "OUTER_RIGHT",
-              "showBrush": false,
-              "showLegend": false,
-              "showTooltips": true,
-              "showXAxis": true,
-              "showYAxis": true
-            },
-            "tileType": "INSIGHT",
-            "titleOptions": {
-              "fontColor": "#000",
-              "fontSize": 13,
-              "showTitle": "YES"
-            }
-          }
-        ]
-      },
-      "id": "jLCC4L3",
-      "show": true,
-      "showFilterPanel": true,
-      "showTitle": true,
-      "title": "Biking station in new york",
-      "titleAlign": "CENTER",
-      "titleFontColor": "#f7f7f7",
-      "titleFontSize": 28
-    }
-  ],
-  "reloadWhenEventReceived": false,
-  "showGrid": false,
-  "showNavigationArrows": false,
-  "tags": []
+  "checklists": {
+    "checklists": []
+  }
 }
