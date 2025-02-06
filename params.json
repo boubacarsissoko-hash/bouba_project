@@ -10,6 +10,15 @@
         "modes": [
           "READ"
         ]
+      },
+      {
+        "objectRef": {
+          "objectId": "bike_trip_route",
+          "objectType": "DATASET"
+        },
+        "modes": [
+          "READ"
+        ]
       }
     ]
   },
@@ -25,6 +34,7 @@
     {
       "group": "space_administrators",
       "admin": true,
+      "editPermissions": false,
       "readProjectContent": false,
       "writeProjectContent": false,
       "exportDatasetsData": false,
@@ -49,7 +59,8 @@
     "flowDisplaySettings": {
       "zonesGraphRenderingAlgorithm": "DOT_OLDRANK",
       "zonesGraphConnectZones": true,
-      "zonesGraphForJobs": true
+      "zonesGraphForJobs": true,
+      "zonesManualPositioning": false
     },
     "gitCommitMode": "AUTO",
     "disableAutomaticTriggers": false,
