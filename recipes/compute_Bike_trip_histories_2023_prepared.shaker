@@ -285,7 +285,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "DateDifference",
@@ -296,6 +296,36 @@
         "input1": "ended_at_parsed",
         "compareTo": "COLUMN",
         "reverse": true
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "GeoDistanceProcessor",
+      "params": {
+        "output": "Distance",
+        "input2": "end_geopoint",
+        "outputUnit": "KILOMETERS",
+        "input1": "start_geopoint",
+        "compareTo": "COLUMN"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "RoundProcessor",
+      "params": {
+        "mode": "ROUND",
+        "places": 2,
+        "columns": [
+          "Distance"
+        ],
+        "precision": 0,
+        "appliesTo": "SINGLE_COLUMN"
       },
       "alwaysShowComment": false
     }
@@ -345,6 +375,7 @@
     "start_lat": 141,
     "end_station_id": 134,
     "end_hour": 106,
+    "Distance": 148,
     "start_date": 120,
     "ride_id": 127,
     "end_geopoint": 274,
