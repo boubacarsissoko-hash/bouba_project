@@ -2686,17 +2686,20 @@
       "def": {
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "Count by Bike_type",
+        "name": "Count by duration_time",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "Bike_type",
-            "type": "ALPHANUM",
+            "column": "duration_time",
+            "type": "NUMERICAL",
             "numParams": {
+              "mode": "FIXED_NB",
+              "nbBins": 10,
+              "binSize": 100,
               "emptyBinsMode": "ZEROS"
             },
-            "maxValues": 20,
+            "maxValues": 100,
             "generateOthersCategory": true,
             "forceLastPositionOthers": false,
             "oneTickPerBin": "AUTO",
@@ -2721,9 +2724,9 @@
               }
             ],
             "sort": {
-              "type": "AGGREGATION",
-              "measureIdx": 0,
-              "label": "Count of records, descending"
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
             },
             "multiplier": "Auto",
             "hideTrailingZeros": true,
@@ -3154,7 +3157,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAApVJREFUeF7tnMEuc1EUhe+9WqRDjEjD1MgbeAEJ6cTQO9AwvlNi0HdpjTsX8Q7CRKJNCRpEmVDctOyec3bsnHzGe+9/37XWXlk55E8TfqJGII366/i4BIIjFwEEQ3DkCET+eVwwBEeOQOSfxwVDcOQIRP55XDAER45A5J8X/IIX682FbCpd/y/criqPrSTffg797y8ftFYHWVYNPVc0b/DSvTzaOhPVFoqCE7y011wrldOGyzIhem6fXmq9Rq0XYtb3GdX9k90se9sMPVc2Lz2/ONyoy2p/VkGwEDUI/gCKCxYqZqIyLngIFxaNRU90O5/FWDQW7SQcWRMWjUWPUQopWnZCCRaNRQul4lKGRWPRWLTL5Xz1YNFYtJ+Cfu3GorFoLNrvwLBoLNpPQVi0DD/eonmLlimlUIVFY9FOwpE1kaJJ0aRo2a2Mq8KisWg/BZGiZfiRoknRMqWQokfjxB/dOennjyZSNCmaFO13WaRoUrSfgkjRMvxI0aRomVJI0aRoJ6U4NZGiSdGkaKfTGTaRoknRfgoiRcvwI0WTomVKIUWTop2U4tREiiZFk6KdTocUXYSNXxf6CWl0NxaNRWPRfpfFQwcPHX4K4qFDhh8PHTx0yJTCQwcPHU5KcWoiRZOiSdFOp8NDBw8dfsKRdRuy6CRvl+Y6/Yps8fBV3fnT+yTPB6Enr+Tt2btOfzr0XMm88szN6/XxzoOktlgT/H+6c1mCHj0EIFgPWxOTIdgEDXpLQLAetiYmQ7AJGvSWgGA9bE1MhmATNOgtAcF62JqYDMEmaNBbAoL1sDUxGYJN0KC3BATrYWtiMgSboEFvCQjWw9bEZAg2QYPeEhCsh62JyRBsgga9JSBYD1sTkyHYBA16S7wDD3W/b8WpaIoAAAAASUVORK5CYII\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAmRJREFUeF7t071KA1EUxPGbLAZBrBWx8AW08ikES/tUCtYWlinFTqwMgjY2doJo66NYhLxBCr+yQixs3GKEA2cu/2335GTu/Pb2Ck/VDfSqPh2HKwBX/hEADHDlDVR+PG4wwJU3UPnxuMEAV95A5cfjBgP828D66fPWYP553NXJvF+eJmf7L5V3ZnU86QZvnjzsNE1z0XXCr7a9npzv31k1UHlYgAH+bYAb7Pc1cIP9zKTEAEt1+Q0D7GcmJQZYqstvGGA/MykxwFJdfsMA+5lJiQGW6vIbBtjPTEoMsFSX3zDAfmZSYoCluvyGAfYzkxIDLNXlNwywn5mUGGCpLr9hgP3MpMQAS3X5DQPsZyYlBliqy28YYD8zKTHAUl1+wwD7mUmJAZbq8hsG2M9MSgywVJffMMB+ZlJigKW6/IYB9jOTEgMs1eU3DLCfmZQYYKkuv2GA/cykxABLdfkNA+xnJiUGWKrLbxhgPzMpMcBSXX7DAPuZSYkBluryGwbYz0xKLAGXUdvfmD4ud/3DtEw/yvjoY/H+8GqpvA+azjS3w7dSeu3i/fCmc2cZbH+V8e7PTuUZ3Q/K66z/509W19pyufemrAubPbhvyspsqXP/1vC9jHrzxft/nEkDDjsli6MaADiq2SR7AU4CERUD4Khmk+wFOAlEVAyAo5pNshfgJBBRMQCOajbJXoCTQETFADiq2SR7AU4CERUD4Khmk+wFOAlEVAyAo5pNshfgJBBRMQCOajbJXoCTQETFADiq2SR7AU4CERUD4Khmk+wFOAlEVAyAo5pNshfgJBBRMQCOajbJ3m8ic4pgdR5B1AAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
