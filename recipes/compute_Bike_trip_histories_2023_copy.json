@@ -3,6 +3,7 @@
   "neverRecomputeExistingPartitions": false,
   "params": {
     "schemaMode": "STRICT_SYNC",
+    "engineType": "DSS",
     "forcePipelineableForTests": false,
     "engineParams": {
       "maxThreads": 4,
