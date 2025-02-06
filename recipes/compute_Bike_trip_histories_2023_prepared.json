@@ -2,7 +2,7 @@
   "type": "shaker",
   "neverRecomputeExistingPartitions": false,
   "params": {
-    "engineType": "DSS",
+    "engineType": "SPARK",
     "engineParams": {
       "spark": {
         "readParams": {
@@ -10,6 +10,9 @@
           "autoModeRepartitionInto": 10,
           "map": {
             "Bike_trip_histories_2023": {
+              "repartition": 10
+            },
+            "Bike_trip_histories_2023_copy": {
               "repartition": 10
             }
           }
