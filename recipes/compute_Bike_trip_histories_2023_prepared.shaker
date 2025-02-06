@@ -347,7 +347,7 @@
       "type": "RoundProcessor",
       "params": {
         "mode": "ROUND",
-        "places": 2,
+        "places": 3,
         "columns": [
           "Distance"
         ],
