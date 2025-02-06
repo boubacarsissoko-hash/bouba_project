@@ -6,7 +6,7 @@
     "_refreshTrigger": 1738836215826,
     "selection": {
       "latestPartitionsN": 1,
-      "maxRecords": 1000,
+      "maxRecords": 500,
       "maxRecordsForDisplay": -1,
       "ordering": {
         "rules": [],
