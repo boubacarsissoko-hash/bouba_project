@@ -4412,18 +4412,18 @@
         "_refreshTrigger": 0
       },
       "def": {
-        "type": "lines",
+        "type": "grouped_columns",
         "variant": "normal",
-        "name": "Count by Distance",
+        "name": "Avg of Distance by time",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "Distance",
+            "column": "time",
             "type": "NUMERICAL",
             "numParams": {
               "mode": "FIXED_NB",
-              "nbBins": 30,
+              "nbBins": 10,
               "binSize": 100,
               "emptyBinsMode": "ZEROS"
             },
@@ -4442,12 +4442,12 @@
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Count of records, descending"
+                "label": "Average of Distance, descending"
               },
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Count of records, ascending",
+                "label": "Average of Distance, ascending",
                 "sortAscending": true
               }
             ],
@@ -4468,7 +4468,8 @@
         "animationDimension": [],
         "genericMeasures": [
           {
-            "function": "COUNT",
+            "column": "Distance",
+            "function": "AVG",
             "type": "NUMERICAL",
             "displayed": true,
             "isA": "measure",
@@ -4886,7 +4887,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA0ZJREFUeF7tnMFVGzEQhiXTR0IHcQs5Qw/QAoc8KCG8HGgh7gGf04LTAaEPrLzRs3iLs4uQotH+nv05wXo1nplv/pGsxfKOP6Yz4E1Hx+AcARsvAgImYOMZMB4eFUzAxjNgPDwqmICNZ8B4eFQwARvPgPHwqhV8/m27ltw8/bjYGc/RSYdXDfjz7eOv4Nzu+f7y5qQzYNz5KsCi3v0qXEluVnu/oYpxq6QO8N32Oob04nYCmio2Cvjp+8VPadV/7i+/4oa4bM+qFPzp9vEhqVZ+Z5vGLaIqwEPVpvmYbRoTcjHgMaBs05hwxatywIcFlsy/KSy2aeOA2aYNAZ5S63DhhRvu8jwrbtFT8y3bNGbxFAF+rxXHvekztx7OzZghL8urMsAjC6yULs7DmIXTDLCExzaNB7kIcA5g7nW88O17VAQ4t6HBNo1XME0BS3i5IsBLgW2PigCLQnPPftmmsQqmCPBHXGeb/kiW+t1DwP1yPcs7NQfMj0uzcJx8UwLG4tHcGxXAnIebc6o2qAKYbbqaR/OBaoCp4uasqgyqAeamRxWP5oNUAXPTozmvYoOqgNmmi3k0H6AKmIut5ryKDaoDpoqLmTQdoA44Lbb83t/kHlQ0jYzGYga6AKaK56u2LoA5Fy8AsKg4rMIDv4nYF3Y3BUtY53fb630IX/hFtX6QuwJ+bdXe/+b/T/eB3B1watXe+w0h60PuDji26sN8TMhGAaew4l4127Uq5VkUPIxIFl4hhCuqWYfz7IDT6pqQDQNOoQ3VLNe4CPt/6BAKPg5DQMs1qtoo4Kk5mqouBw6p4LEwhqqOT0m83xB4HvjJAJ5q47L16Z1bJ+Bv7ntx8STcJT+mPFnA/wA/HCFxfD0VQLouJ+SO1b18Hn9XD4diyWum/I5cAaajm5Pl3P1DD8wALknrccLi2DMXz7/O/UjBpHukKIZ/58Zqvz52pOQiAWsnGsk+ASPRUPCFgBWSimSSgJFoKPhCwApJRTJJwEg0FHwhYIWkIpkkYCQaCr4QsEJSkUwSMBINBV8IWCGpSCYJGImGgi8ErJBUJJMEjERDwRcCVkgqkkkCRqKh4AsBKyQVySQBI9FQ8IWAFZKKZJKAkWgo+PIXmBGCYJrilD4AAAAASUVORK5CYII\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA1NJREFUeF7tnD1s00AUx9/ZLltHRuKoAx0rMTLBAmkTBlSQUDaGTHwsFTgwlI0mFYiBpSyonZgYyEcFYmFjYEQMIIYkghEmVNFI8SG35UMWd/Fwiu49/TNFytP5//4/v/Pl7GdF+Ih2QInODskRAAs/CQAYgIU7IDw9VDAAC3dAeHqoYAAW7oDw9FDBACzcAUbpxUn/mk3uZBw++/Ko8v3fGFQwL8APifQpk+TJOFoFYEZA81LjpA/AjPlNlQ7AUy3yLyC+1TFOuZlaHRzbH7UrH7LvAOwfv6mK4mZvjTTVTIGaousAPNVGfwMA2F82TpQBsBMb/R0EgP1l40QZADux0d9BANhfNk6UAbATG/0dBID9ZWNUFje7F22ydRr8GG1WXx9sXuB/MD/CcdKtE6mGcfNCq/sAzI/rH8UAzBBeudk9k6Z0zixdfRxt1nYO94xRwewQZ4C1VvfM0y5tAzA7rH8FAzBjeEWkA3ARlxjHADBjeEWkA3ARlzyLWbjTP5lqWrDJGrSqL7PfAdgzeEXkZIAnqX5iXBmTejVqV1sAXMRND2MA2EMoLiUBsEs3PRwLgD2E4lISALt0c0ZjLd5+Mf8zmLtsO9ywtfI0+x2AZwTF5WEOAKuwYxnz/bBduwnALl2f4VgALLy7EIABGFP0DGfUwocqJX3jdVVROh62L1zKBkMFM63gDLAiPf//M0J/A2Ai1g3gACy8fRSAGQIuJ73ztotwtBe8+fx4ZT+LAWCGgEtJf0uRXjRBntsLKgDMuAEcgIV3NgAwAGOK9u0dHSeau5an/4lCUp8GreXB0cIJ12BuzWelpLeuiM6aFk5KhVcBmHHzGQAL700CYIaAy0nvim1DQgfhcLix/Pbwuoopml13YSnpNhSpuhFyEN4FYMbdhUeAKxbAD3KAlyyLrLXcIuu4ZSer/nsnK056z82ziNa5u0nblhnna+6RnQ1TrCb1Lvfg+w1jrKZOrn101RyrtnId/qfNGqL13KsMy6bYyThq4HXChe9AywjEC8FlcDRmAcAALNwB4emhggFYuAPC00MFA7BwB4SnhwoGYOEOCE8PFQzAwh0Qnh4qGICFOyA8PVQwAAt3QHh6qGAAFu6A8PRQwQAs3AHh6aGChQP+BSv1RbrC2ccfAAAAAElFTkSuQmCC",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
