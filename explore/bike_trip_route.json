@@ -3818,15 +3818,38 @@
     {
       "copySelectionFromScript": true,
       "engineType": "LINO",
+      "refreshableSelection": {
+        "selection": {
+          "useMemTable": false,
+          "filter": {
+            "distinct": false,
+            "enabled": false
+          },
+          "partitionSelectionMethod": "ALL",
+          "latestPartitionsN": 1,
+          "ordering": {
+            "enabled": false,
+            "rules": []
+          },
+          "samplingMethod": "FULL",
+          "maxRecords": -1,
+          "targetRatio": 0.02,
+          "ascending": true,
+          "withinFirstN": -1,
+          "maxReadUncompressedBytes": -1
+        },
+        "autoRefreshSample": false,
+        "_refreshTrigger": 0
+      },
       "def": {
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "Avg of distance by Bike_type",
+        "name": "Avg of Distance by member_casual",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "Bike_type",
+            "column": "member_casual",
             "type": "ALPHANUM",
             "numParams": {
               "emptyBinsMode": "ZEROS"
@@ -3846,22 +3869,20 @@
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Average of distance, descending"
+                "label": "Average of Distance, descending"
               },
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Average of distance, ascending",
+                "label": "Average of Distance, ascending",
                 "sortAscending": true
               }
             ],
             "sort": {
               "type": "AGGREGATION",
               "measureIdx": 0,
-              "label": "Average of distance, descending"
+              "label": "Average of Distance, descending"
             },
-            "prefix": "",
-            "suffix": "",
             "multiplier": "Auto",
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
@@ -3874,7 +3895,7 @@
         "animationDimension": [],
         "genericMeasures": [
           {
-            "column": "distance",
+            "column": "Distance",
             "function": "AVG",
             "type": "NUMERICAL",
             "displayed": true,
@@ -3888,8 +3909,6 @@
             "useParenthesesForNegativeValues": false,
             "shouldFormatInPercentage": false,
             "hideTrailingZeros": true,
-            "prefix": "",
-            "suffix": "",
             "showValue": true,
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
@@ -4295,7 +4314,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAApNJREFUeF7tnL9KA0EQxveM/7AQtLGJla8g+BLmDUQECys7ja2t4hPY+ARiEwVLW59BLDQgVmKhjSZna5Ak391NvJ3llzaze7Pfb+Zj2BzJAp+kFciSPh2HCwBOvAgADODEFUj8eHQwgBNXIPHj0cEATlyBxI83kQ5ePbxa62VT03Vo1+u/d1/Ptj/qeHaMz5wM4HbncioLy3UcuJfnR93T1n0dz47xmQCOkYphTgA2FDPGrQAcIxXDnABsKGaMWwE4RiqGOQHYUMwYtwJwjFQMcwKwoZgxbgXgGKkY5gRgQzFj3ArAMVIxzAnAhmLGuBWAY6RimBOARTGbB9cbWaO/LoYbh2UPzyebt2U2BbCoWrPd2W1kYUsMNw3L8/zu6bR1XGZTAIuqAfiXUKsJ/uAPYACLXlA8DIv+pdmkXtmhg+ng4q0prqCD6eChpcIULXYRFo1Fi6VSPAyLxqKx6OJ9M7gCi8aiq9bQ0PVYNBaNRVdtLywai65aQ1i0oiBXlYMqcdGhVE0IAYvGosVSKR7GFM0UzRRdvG+46BiqGW90VC2nwfVYNBaNRVftKaZopuiqNcRFh6IgFx1cdCh18icGi8aiSxWOsogpmimaKVrplFExWDQWXbWGmKIVBZmimaKVOmGKHqUSd9GlagiLVmTDov/Bopf3bxbzhZmJvC0yDvLb2+NnON/7GhdX+Pudi/mlleZc4XUGC2Z7L99l/8W+FggGZ2YLUQEAi0J5DQOwV3Ji3gAWhfIaBmCv5MS8ASwK5TUMwF7JiXkDWBTKaxiAvZIT8wawKJTXMAB7JSfmDWBRKK9hAPZKTswbwKJQXsMA7JWcmDeARaG8hgHYKzkxbwCLQnkNA7BXcmLeABaF8hr2A/Mktm91N3G3AAAAAElFTkSuQmCC",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAo5JREFUeF7tnL9KA0EQhy+5JhoQi0AKJcHKp/ANIlaxFFv7PIFlFGyttDalaGHlY1hrRAiCnf/hziYWEeMsuzvOsXzWM3Ozv2/mx7qCtYyfpBWoJX06DpcBOPEhADCAE1cg8eOxwQBOXIHEj8cGAzhxBRI/XtwN3j1trLRb61aa1cvicTzcerD6fhW/GxVwd3C+luX1E6uDFmV5Nh5uHlt9v4rfBXAVqUTsCcARxaxiKQBXkUrEngAcUcwqlgKwC5X+KF/tLmy4hGrE5PXa5HbYu/GpDWAH1dqDq2Yj/7xwCFUJKYvs+u6gt+9THMAOqgF4KlKqvwcDGMAOPuAfgkVPtdN6yWKD2WD/9XTIZIPZ4Lljwi3aYYOwaCzaYUz8Q7BoLBqL9t+fLMOiseiQ+RFzsWgsGosW1+SPACwaiw6ZHzEXi8aisWhxTbBoWSL+XChr5BOBRWPRWLTP5nzncIvmFh0yP2IuFo1FY9HimnCLliXiFi1r5BOBRWPRWLTP5nCL/qEaFh0yRvNzsWgsGosO2S0eOnjoCJkfMReLxqKxaHFNeOiQJeIWLWvkE4FFY9FYtM/m8NDBQ0fI3DjnYtFYNBbtvC6/BPLQwUNHyPyIuVg0Fo1Fi2vCQ4csEQ8dskY+EVg0Fv0/Fp31R3mntbjkM6UxcorGy9v90fZrjFqzNcpaZ+9yOX5dt4rvzaePyeHOs1v0bFTUf8Li0wA5ugoAWFdf8+oANkeg2wCAdfU1rw5gcwS6DQBYV1/z6gA2R6DbAIB19TWvDmBzBLoNAFhXX/PqADZHoNsAgHX1Na8OYHMEug0AWFdf8+oANkeg2wCAdfU1rw5gcwS6DQBYV1/z6gA2R6DbAIB19TWv/gXlVPtvhVNsewAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
