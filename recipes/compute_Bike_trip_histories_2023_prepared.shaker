@@ -502,6 +502,161 @@
         ]
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "FilterOnDate",
+      "params": {
+        "booleanMode": "AND",
+        "columns": [
+          "ended_at_parsed"
+        ],
+        "part": "YEAR",
+        "values": [],
+        "timezone_id": "UTC",
+        "action": "KEEP_ROW",
+        "appliesTo": "SINGLE_COLUMN",
+        "filterType": "RANGE",
+        "option": {
+          "next": 0,
+          "last": 0,
+          "containsCurrentDatePart": true,
+          "isUntilNow": false
+        }
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateComponentsExtractor",
+      "params": {
+        "column": "started_at_parsed",
+        "outDayOfWeekColumn": "weekday_rank",
+        "timezone_id": "UTC",
+        "outDayColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "FindReplace",
+      "params": {
+        "output": "weekdays",
+        "mapping": [
+          {
+            "from": "1",
+            "to": "Monday"
+          },
+          {
+            "from": "2",
+            "to": "Tuesday"
+          },
+          {
+            "from": "3",
+            "to": "Wednesday"
+          },
+          {
+            "from": "4",
+            "to": "Thursaday"
+          },
+          {
+            "from": "5",
+            "to": "Friday"
+          },
+          {
+            "from": "6",
+            "to": "Saturday"
+          },
+          {
+            "from": "7",
+            "to": "Sunday"
+          }
+        ],
+        "normalization": "EXACT",
+        "columns": [
+          "weekday_rank"
+        ],
+        "appliesTo": "SINGLE_COLUMN",
+        "stopAfterFirstMatch": false,
+        "matching": "FULL_STRING"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "VisualIfRule",
+      "params": {
+        "legacyPositioning": false,
+        "visualIfDesc": {
+          "elseIfThens": [
+            {
+              "filter": {
+                "uiData": {
+                  "mode": "\u0026\u0026",
+                  "conditions": [
+                    {
+                      "input": "weekday_rank",
+                      "col": "ride_id",
+                      "num": 6.0,
+                      "operator": "\u003e\u003c [number]",
+                      "num2": 7.0
+                    }
+                  ]
+                },
+                "distinct": true,
+                "enabled": true
+              },
+              "actions": [
+                {
+                  "outputColumnName": "Day_type",
+                  "column": "ride_id",
+                  "formula": "",
+                  "value": "Weekend",
+                  "operator": "ASSIGN_VALUE"
+                }
+              ]
+            }
+          ],
+          "elseActions": [],
+          "ifThen": {
+            "filter": {
+              "uiData": {
+                "mode": "\u0026\u0026",
+                "conditions": [
+                  {
+                    "input": "weekday_rank",
+                    "col": "Bike_type",
+                    "num": 1.0,
+                    "items": [],
+                    "operator": "\u003e\u003c [number]",
+                    "num2": 5.0
+                  }
+                ]
+              },
+              "distinct": true,
+              "enabled": true
+            },
+            "actions": [
+              {
+                "outputColumnName": "Day_type",
+                "column": "ride_id",
+                "formula": "",
+                "value": "Working Days",
+                "operator": "ASSIGN_VALUE"
+              }
+            ]
+          }
+        }
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -537,8 +692,10 @@
     "since_ended_at_parsed_days": 210,
     "end_lat": 141,
     "reservation_date": 162,
+    "started_at_parsed_year": 180,
     "started_at_0": 134,
     "started_at_1": 134,
+    "weekday": 100,
     "start_station_id": 135,
     "duration": 100,
     "Ended_at_hour": 113,
@@ -551,15 +708,20 @@
     "start_geopoint": 300,
     "start_hour": 120,
     "start_lat": 141,
+    "started_at_parsed_day": 173,
     "end_station_id": 134,
     "end_hour": 106,
+    "weekday_rank": 105,
     "Distance": 148,
     "start_date": 120,
     "ride_id": 127,
     "end_geopoint": 274,
+    "Day_type": 100,
+    "weekdays": 100,
     "start": 100,
     "Start_geopoint": 274,
     "ended_at_0": 120,
+    "started_at_parsed_month": 188,
     "Started_at_hour": 128,
     "ended_at_1": 120,
     "started_at_parsed": 183,
