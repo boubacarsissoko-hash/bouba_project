@@ -400,43 +400,6 @@
               "top": 0,
               "left": 0,
               "width": 36,
-              "height": 18
-            },
-            "clickAction": "DO_NOTHING",
-            "tileParams": {
-              "viewKind": "EXPLORE",
-              "showName": true,
-              "showDescription": true,
-              "showCustomFields": true,
-              "showStorageType": false,
-              "showMeaning": false,
-              "showProgressBar": false
-            },
-            "backgroundOpacity": 1.0,
-            "autoLoad": true,
-            "locked": false,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 0,
-              "size": 1
-            },
-            "titleOptions": {
-              "showTitle": "YES",
-              "title": "Predictions",
-              "fontColor": "#000",
-              "fontSize": 13
-            },
-            "insightId": "irG6CRi",
-            "insightType": "dataset_table",
-            "displayMode": "INSIGHT",
-            "resizeImageMode": "FIT_SIZE"
-          },
-          {
-            "tileType": "INSIGHT",
-            "box": {
-              "top": 18,
-              "left": 0,
-              "width": 36,
               "height": 15
             },
             "clickAction": "OPEN_INSIGHT",
