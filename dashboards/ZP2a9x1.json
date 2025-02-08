@@ -303,10 +303,10 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 45,
-              "left": 11,
-              "width": 6,
-              "height": 6
+              "top": 34,
+              "left": 23,
+              "width": 10,
+              "height": 11
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
