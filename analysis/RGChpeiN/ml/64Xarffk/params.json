@@ -1417,7 +1417,7 @@
           "heatDensityMapRadius": 0.5,
           "singleColor": "#2678B1",
           "transparency": 0.9,
-          "colorPalette": "ryg1",
+          "colorPalette": "default",
           "customPalette": {
             "id": "__dku_custom__",
             "name": "Custom Palette",
