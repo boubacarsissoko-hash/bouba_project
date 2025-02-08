@@ -425,8 +425,8 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": -1,
-              "left": -1,
+              "top": 15,
+              "left": 0,
               "width": 30,
               "height": 15
             },
