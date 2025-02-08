@@ -1506,8 +1506,8 @@
             "sourceType": "Constant",
             "percentile": 0.0,
             "isCustomPercentile": false,
-            "constantValue": 0.0,
-            "defaultConstantValue": 0.0,
+            "constantValue": 8.0,
+            "defaultConstantValue": 8.0,
             "ignoreExistingFilters": false
           },
           "ranges": [],
