@@ -1108,7 +1108,7 @@
       "def": {
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "Count distinct of Bike_type by cluster_id",
+        "name": "Count distinct of ride_id by cluster_id",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
@@ -1136,12 +1136,12 @@
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Count distinct of Bike_type, descending"
+                "label": "Count distinct of ride_id, descending"
               },
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Count distinct of Bike_type, ascending",
+                "label": "Count distinct of ride_id, ascending",
                 "sortAscending": true
               }
             ],
@@ -1162,7 +1162,7 @@
         "animationDimension": [],
         "genericMeasures": [
           {
-            "column": "Bike_type",
+            "column": "ride_id",
             "function": "COUNTD",
             "type": "ALPHANUM",
             "displayed": true,
