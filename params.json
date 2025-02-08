@@ -342,7 +342,7 @@
       },
       {
         "id": "c4691d",
-        "title": "Varaible Creation",
+        "title": "Variable Creation",
         "createdOn": 0,
         "items": [
           {
@@ -363,6 +363,83 @@
             "done": false,
             "text": "Durée des Trajets : Calculez la durée de chaque trajet à partir des heures de début et de fin.",
             "createdOn": 1739023529787,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          }
+        ]
+      },
+      {
+        "id": "17782d",
+        "title": "Initial visualizations Mapping the most frequent routes",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": false,
+            "text": "Carte de Chaleur : Utilisez des cartes de chaleur pour visualiser les zones avec la plus haute concentration de trajets.",
+            "createdOn": 1739023676670,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Trajets Individuels : Tracez les trajets individuels sur une carte pour observer les itinéraires les plus populaires.",
+            "createdOn": 1739023685553,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Histogramme des Temps de Trajets par Type de Vélo :\n\nTypes de Vélo : Produisez des histogrammes pour comparer les temps de trajet des vélos manuels et électriques.\n\nAnalyse des Périodes de Pointe : Identifiez les périodes de haute et basse utilisation pour chaque type de vélo",
+            "createdOn": 1739023738803,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          }
+        ]
+      },
+      {
+        "id": "484411",
+        "title": "Modélisation Prédictive Créer un Modèle de Régression :",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": false,
+            "text": "Variables d\u0027Entrée : Choisissez des variables comme le type de vélo, le jour de la semaine, et l\u0027heure de la journée.",
+            "createdOn": 1739023816936,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Modèle : Utilisez la régression linéaire ou d\u0027autres techniques de régression disponibles dans Dataiku pour prédire le temps de trajet.",
+            "createdOn": 1739023849153,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Évaluation : Vérifiez la performance du modèle en utilisant des métriques telles que RMSE (Root Mean Squared Error).",
+            "createdOn": 1739023862540,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          }
+        ]
+      },
+      {
+        "id": "51dafa",
+        "title": "Utiliser des Techniques de Clustering",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": false,
+            "text": "Clusters de Demande : Appliquez des algorithmes de clustering (comme K-means) pour identifier les zones de forte et faible demande.",
+            "createdOn": 1739023939537,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Interprétation des Clusters : Analysez les clusters pour comprendre les caractéristiques distinctives des zones de haute et basse demande.",
+            "createdOn": 1739023964069,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           }
