@@ -1,0 +1,104 @@
+{
+  "type": "eda",
+  "params": {
+    "card": {
+      "type": "correlation_matrix",
+      "heatmapParams": {
+        "showValues": true,
+        "showColors": true,
+        "showAbsValues": false,
+        "threshold": 0.0,
+        "filterVariablesWithoutValues": false
+      },
+      "metric": "SPEARMAN",
+      "columns": [
+        {
+          "name": "start_lat",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "end_lat",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "start_station_id",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "end_station_id",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "Distance_in_km",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "Speed",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "prediction",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "weekday_rank",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "start_lng",
+          "type": "CONTINUOUS"
+        },
+        {
+          "name": "end_lng",
+          "type": "CONTINUOUS"
+        }
+      ],
+      "id": "LHzx5HB"
+    },
+    "dataSpec": {
+      "inputDatasetSmartName": "bike_trip_route_prepared_scored_clustered",
+      "datasetSelection": {
+        "useMemTable": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "maxRecords": 100000,
+        "targetRatio": 0.02,
+        "ascending": false,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1,
+        "seed": 1337
+      },
+      "autoRefreshSample": true,
+      "refreshTrigger": 0,
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      }
+    },
+    "isSampleWholeDataset": true
+  },
+  "owner": "boubacar.sissoko@dataiku.com",
+  "listed": true,
+  "name": "Correlation matrix on 10 variables  (Spearman)",
+  "dashboardCreationId": "ZP2a9x1",
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1739034167401
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
