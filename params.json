@@ -318,22 +318,22 @@
         "createdOn": 0,
         "items": [
           {
-            "done": false,
+            "done": true,
             "text": "Préparation des Données Nettoyer et Prétraiter les Données :\n",
             "createdOn": 1739022971689,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Conversion des Coordonnées GPS : Utilisez les coordonnées GPS pour déterminer les zones spécifiques (quartiers, rues, etc.).",
             "createdOn": 1739022993240,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
-            "text": "Standardisation des Formats de Date et Heure : Convertissez les dates et les heures dans un format uniforme pour faciliter l\u0027analyse.",
+            "done": true,
+            "text": "Standardisation des Formats de Date et Heure : Convertissez les dates et les heures dans un format uniforme pour faciliter l\u0027analyse. (parse)",
             "createdOn": 1739023026822,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
@@ -346,21 +346,21 @@
         "createdOn": 0,
         "items": [
           {
-            "done": false,
+            "done": true,
             "text": "Périodes de la Journée : Créez des variables indiquant les périodes de la journée (matin, après-midi, soir, nuit).",
             "createdOn": 1739023152821,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Jours de la Semaine : Ajoutez des indicateurs pour les différents jours de la semaine (week-end vs. jours ouvrables).",
             "createdOn": 1739023519238,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Durée des Trajets : Calculez la durée de chaque trajet à partir des heures de début et de fin.",
             "createdOn": 1739023529787,
             "createdBy": "boubacar.sissoko@dataiku.com",
@@ -374,14 +374,14 @@
         "createdOn": 0,
         "items": [
           {
-            "done": false,
+            "done": true,
             "text": "Carte de Chaleur : Utilisez des cartes de chaleur pour visualiser les zones avec la plus haute concentration de trajets.",
             "createdOn": 1739023676670,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Trajets Individuels : Tracez les trajets individuels sur une carte pour observer les itinéraires les plus populaires.",
             "createdOn": 1739023685553,
             "createdBy": "boubacar.sissoko@dataiku.com",
