@@ -311,6 +311,48 @@
             "stateChangedOn": 0
           }
         ]
+      },
+      {
+        "id": "9802b6",
+        "title": "Data preparation",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": false,
+            "text": "Préparation des Données Nettoyer et Prétraiter les Données :\n",
+            "createdOn": 1739022971689,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Conversion des Coordonnées GPS : Utilisez les coordonnées GPS pour déterminer les zones spécifiques (quartiers, rues, etc.).",
+            "createdOn": 1739022993240,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Standardisation des Formats de Date et Heure : Convertissez les dates et les heures dans un format uniforme pour faciliter l\u0027analyse.",
+            "createdOn": 1739023026822,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          }
+        ]
+      },
+      {
+        "id": "c4691d",
+        "title": "Creation de variable",
+        "createdOn": 0,
+        "items": [
+          {
+            "done": false,
+            "text": "Jours de la Semaine : Ajoutez des indicateurs pour les différents jours de la semaine (week-end vs. jours ouvrables).",
+            "createdOn": 1739023152821,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          }
+        ]
       }
     ]
   }
