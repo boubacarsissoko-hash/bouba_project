@@ -1108,7 +1108,7 @@
       "def": {
         "type": "gauge",
         "variant": "normal",
-        "name": "Count distinct of cluster_labels by cluster_id",
+        "name": "Count distinct of cluster_labels",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [],
