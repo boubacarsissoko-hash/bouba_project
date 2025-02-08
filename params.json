@@ -402,7 +402,7 @@
         "createdOn": 0,
         "items": [
           {
-            "done": false,
+            "done": true,
             "text": "Variables d\u0027Entrée : Choisissez des variables comme le type de vélo, le jour de la semaine, et l\u0027heure de la journée.",
             "createdOn": 1739023816936,
             "createdBy": "boubacar.sissoko@dataiku.com",
