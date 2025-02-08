@@ -436,7 +436,7 @@
             "box": {
               "top": 18,
               "left": 0,
-              "width": 30,
+              "width": 36,
               "height": 15
             },
             "clickAction": "OPEN_INSIGHT",
