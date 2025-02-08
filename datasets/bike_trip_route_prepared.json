@@ -69,7 +69,6 @@
       {"name":"Started_at_hour","type":"bigint"},
       {"name":"Day_period","type":"string","maxLength":16777216},
       {"name":"ended_at_parsed","type":"date"},
-      {"name":"duration_time","type":"bigint"},
       {"name":"start_station_name","type":"string","maxLength":16777216},
       {"name":"start_station_id","type":"double"},
       {"name":"end_station_name","type":"string","maxLength":16777216},
@@ -81,13 +80,13 @@
       {"name":"member_casual","type":"string","maxLength":16777216},
       {"name":"start_geopoint","type":"string","maxLength":16777216},
       {"name":"end_geopoint","type":"string","maxLength":16777216},
-      {"name":"Distance","type":"double"},
-      {"name":"time","type":"bigint","comment":"Time in minutes"},
-      {"name":"distance","type":"double","comment":"Distance in meters"},
+      {"name":"Distance_in_km","type":"double"},
+      {"name":"Time_in_min","type":"bigint"},
       {"name":"itinerary","type":"string","maxLength":16777216},
       {"name":"output_error_message","type":"string","maxLength":16777216},
       {"name":"output_error_type","type":"string","maxLength":16777216},
-      {"name":"output_error_raw","type":"string","maxLength":16777216}
+      {"name":"output_error_raw","type":"string","maxLength":16777216},
+      {"name":"speed","type":"string","maxLength":16777216}
     ],
     "userModified": true
   },
