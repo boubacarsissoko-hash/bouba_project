@@ -427,7 +427,7 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Modèle : Utilisez la régression linéaire ou d\u0027autres techniques de régression disponibles dans Dataiku pour prédire le temps de trajet.",
             "createdOn": 1739023849153,
             "createdBy": "boubacar.sissoko@dataiku.com",
