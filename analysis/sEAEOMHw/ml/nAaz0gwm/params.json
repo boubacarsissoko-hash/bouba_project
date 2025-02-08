@@ -2797,9 +2797,9 @@
           "poisson_link": "log",
           "negative_binomial_link": "log",
           "tweedie_link": "log",
-          "alpha": 1.0,
-          "power": 1.0,
-          "var_power": 1.0,
+          "alpha": 1,
+          "power": 1,
+          "var_power": 1,
           "offset_mode": "BASIC"
         },
         "supportsSampleWeights": false,
