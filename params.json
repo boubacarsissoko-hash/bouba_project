@@ -44,7 +44,7 @@
     "objects": []
   },
   "projectType": "REGULAR",
-  "projectAppType": "REGULAR",
+  "projectAppType": "APP_TEMPLATE",
   "hasSetupSection": false,
   "owner": "boubacar.sissoko@dataiku.com",
   "permissionsVersion": "V2",
