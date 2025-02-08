@@ -347,8 +347,22 @@
         "items": [
           {
             "done": false,
-            "text": "Jours de la Semaine : Ajoutez des indicateurs pour les différents jours de la semaine (week-end vs. jours ouvrables).",
+            "text": "Périodes de la Journée : Créez des variables indiquant les périodes de la journée (matin, après-midi, soir, nuit).",
             "createdOn": 1739023152821,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Jours de la Semaine : Ajoutez des indicateurs pour les différents jours de la semaine (week-end vs. jours ouvrables).",
+            "createdOn": 1739023519238,
+            "createdBy": "boubacar.sissoko@dataiku.com",
+            "stateChangedOn": 0
+          },
+          {
+            "done": false,
+            "text": "Durée des Trajets : Calculez la durée de chaque trajet à partir des heures de début et de fin.",
+            "createdOn": 1739023529787,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           }
