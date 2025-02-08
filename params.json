@@ -388,7 +388,7 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Histogramme des Temps de Trajets par Type de Vélo :\n\nTypes de Vélo : Produisez des histogrammes pour comparer les temps de trajet des vélos manuels et électriques.\n\nAnalyse des Périodes de Pointe : Identifiez les périodes de haute et basse utilisation pour chaque type de vélo",
             "createdOn": 1739023738803,
             "createdBy": "boubacar.sissoko@dataiku.com",
