@@ -29,8 +29,88 @@
   },
   "explorationFilters": [],
   "columnUseScientificNotationByName": {},
-  "exploreUIParams": {},
-  "steps": [],
+  "origin": "PREPARE_RECIPE",
+  "exploreUIParams": {
+    "autoRefresh": true
+  },
+  "steps": [
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "distance_in_km/time_in_min",
+        "column": "speed"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "duration_time",
+            "to": "Time_in_min"
+          },
+          {
+            "from": "Distance",
+            "to": "Distance_in_km"
+          }
+        ]
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "RoundProcessor",
+      "params": {
+        "mode": "ROUND",
+        "places": 3,
+        "columns": [
+          "Distance_in_km"
+        ],
+        "precision": 0,
+        "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "time",
+          "distance"
+        ],
+        "keep": false,
+        "appliesTo": "COLUMNS"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnReorder",
+      "params": {
+        "referenceColumn": "Distance_in_km",
+        "columns": [
+          "Time_in_min"
+        ],
+        "reorderAction": "AFTER_COLUMN",
+        "appliesTo": "SINGLE_COLUMN"
+      },
+      "alwaysShowComment": false
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
@@ -57,7 +137,39 @@
     "autoRefreshSample": false
   },
   "analysisColumnData": {},
-  "columnWidthsByName": {},
+  "columnWidthsByName": {
+    "Distance_in_km": 134,
+    "start_station_name": 246,
+    "end_lat": 141,
+    "distance": 134,
+    "output_error_type": 143,
+    "itinerary": 300,
+    "speed": 141,
+    "start_station_id": 135,
+    "ended_at_parsed": 183,
+    "start_lng": 141,
+    "Day_period": 120,
+    "start_geopoint": 300,
+    "start_lat": 141,
+    "output_error_message": 165,
+    "end_station_id": 134,
+    "weekday_rank": 105,
+    "Distance": 134,
+    "ride_id": 127,
+    "end_geopoint": 300,
+    "Day_type": 106,
+    "weekdays": 106,
+    "output_error_raw": 135,
+    "Started_at_hour": 128,
+    "Time_in_min": 157,
+    "started_at_parsed": 183,
+    "end_station_name": 246,
+    "end_lng": 141,
+    "duration_time": 113,
+    "time": 100,
+    "Bike_type": 113,
+    "member_casual": 113
+  },
   "sorting": [],
   "globalSearchQuery": "",
   "coloring": {
