@@ -83,10 +83,7 @@
       {"name":"Distance_in_km","type":"double"},
       {"name":"Time_in_min","type":"bigint"},
       {"name":"Speed","type":"double"},
-      {"name":"itinerary","type":"string","maxLength":16777216},
-      {"name":"output_error_message","type":"string","maxLength":16777216},
-      {"name":"output_error_type","type":"string","maxLength":16777216},
-      {"name":"output_error_raw","type":"string","maxLength":16777216}
+      {"name":"itinerary","type":"string","maxLength":16777216}
     ],
     "userModified": true
   },
