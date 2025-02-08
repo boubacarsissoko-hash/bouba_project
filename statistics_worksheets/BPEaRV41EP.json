@@ -31,7 +31,3644 @@
     "type": "worksheet_root",
     "confidenceLevel": 0.95,
     "showConfidenceInterval": false,
-    "cards": [],
+    "cards": [
+      {
+        "type": "univariate_header",
+        "showHistogram": true,
+        "showQuantile": true,
+        "showFrequencyTable": true,
+        "showSummary": true,
+        "showBoxPlot": true,
+        "showCumulativeDistributionFunction": false,
+        "xColumns": [
+          {
+            "name": "Bike_type",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Day_period",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Day_type",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Distance_in_km",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "Speed",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "Started_at_hour",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Time_in_min",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "cluster_labels",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "end_geopoint",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "end_lat",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_lng",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_station_id",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_station_name",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "ended_at_parsed",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "itinerary",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "member_casual",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "prediction",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "ride_id",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "start_geopoint",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "start_lat",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_lng",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_station_id",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_station_name",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "started_at_parsed",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "weekday_rank",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "weekdays",
+            "type": "CATEGORICAL"
+          }
+        ],
+        "cards": [
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Bike_type",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "28YrTBN"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "3gHJAUM"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "uUojedX"
+              }
+            ],
+            "id": "LAHY8qT"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Day_period",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "n0r8Eug"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Yu7NseX"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "wd6RyAF"
+              }
+            ],
+            "id": "RZc33ho"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Day_type",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "tvWpr0m"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "TVNjoGx"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "3cteKEL"
+              }
+            ],
+            "id": "3ekX8Kt"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Distance_in_km",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "C9cXWaH"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "bmprRe9"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "bBOx1jk"
+              }
+            ],
+            "id": "QvxfqFt"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Speed",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "0PAVXws"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "M5QkKfm"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "qutgZaI"
+              }
+            ],
+            "id": "7uRTIi0"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Started_at_hour",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Started_at_hour",
+                  "type": "CATEGORICAL"
+                },
+                "id": "6hGJrdT"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Started_at_hour",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Apk8KLp"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Started_at_hour",
+                  "type": "CATEGORICAL"
+                },
+                "id": "EKGdlUx"
+              }
+            ],
+            "id": "I5HCvtA"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Time_in_min",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "Time_in_min",
+                  "type": "CONTINUOUS"
+                },
+                "id": "JhLw0jG"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Time_in_min",
+                  "type": "CONTINUOUS"
+                },
+                "id": "mpnTnCt"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "Time_in_min",
+                  "type": "CONTINUOUS"
+                },
+                "id": "4jM7N6w"
+              }
+            ],
+            "id": "k4c0V5D"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "cluster_labels",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "nu0DC6t"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "gTDkmtp"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "DGoLBoH"
+              }
+            ],
+            "id": "XHtNIWi"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_geopoint",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "end_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "CWniW1E"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "jmoduqK"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "end_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "2umi7CN"
+              }
+            ],
+            "id": "zZFlsE5"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_lat",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "dGtdfBV"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "0eygWaP"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "osICKOF"
+              }
+            ],
+            "id": "4eIIRxO"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_lng",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "r0kYtE6"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "b36CurS"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "H7fY5tk"
+              }
+            ],
+            "id": "NqxXge5"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_station_id",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "GlyhSvL"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "0dKwck1"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "nUetgDt"
+              }
+            ],
+            "id": "4Bv57ph"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_station_name",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "end_station_name",
+                  "type": "CATEGORICAL"
+                },
+                "id": "SCC0wzM"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_station_name",
+                  "type": "CATEGORICAL"
+                },
+                "id": "HuCZ28c"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "end_station_name",
+                  "type": "CATEGORICAL"
+                },
+                "id": "2Wbf0Wh"
+              }
+            ],
+            "id": "cTiQKKi"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "ended_at_parsed",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "ended_at_parsed",
+                  "type": "CATEGORICAL"
+                },
+                "id": "ZMjAgb8"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "ended_at_parsed",
+                  "type": "CATEGORICAL"
+                },
+                "id": "qTOolMz"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "ended_at_parsed",
+                  "type": "CATEGORICAL"
+                },
+                "id": "S3sROYi"
+              }
+            ],
+            "id": "Tk1vEjp"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "itinerary",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "itinerary",
+                  "type": "CATEGORICAL"
+                },
+                "id": "6gmhnZ0"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "itinerary",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Z9rEOpH"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "itinerary",
+                  "type": "CATEGORICAL"
+                },
+                "id": "5J5fAPS"
+              }
+            ],
+            "id": "RMsJJpD"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "member_casual",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "ZnU7TzK"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "fa4zFJp"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "ieh2fgb"
+              }
+            ],
+            "id": "EIuQEnw"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "prediction",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "FkING4o"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "hbmyGbZ"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "fYUCP1l"
+              }
+            ],
+            "id": "CoayZ4E"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "ride_id",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "ride_id",
+                  "type": "CATEGORICAL"
+                },
+                "id": "H2DEUJ0"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "ride_id",
+                  "type": "CATEGORICAL"
+                },
+                "id": "UH5FDa9"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "ride_id",
+                  "type": "CATEGORICAL"
+                },
+                "id": "oCxaaWa"
+              }
+            ],
+            "id": "gH6Cula"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_geopoint",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "start_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "SVpGaV5"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "xG4PYDv"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "start_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "kRJMGK3"
+              }
+            ],
+            "id": "WwbNdo7"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_lat",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Q5HuAwL"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Hz0Sp0G"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "VSUWJbJ"
+              }
+            ],
+            "id": "TL94GLc"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_lng",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "5r7rjqM"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "eHIB4sc"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Eom7ysr"
+              }
+            ],
+            "id": "8JOOxnO"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_station_id",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "PVTPfPb"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "wtNYG0a"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "GqiRsGl"
+              }
+            ],
+            "id": "hRFg4ou"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_station_name",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "start_station_name",
+                  "type": "CATEGORICAL"
+                },
+                "id": "EnmlPUF"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_station_name",
+                  "type": "CATEGORICAL"
+                },
+                "id": "96jVVbp"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "start_station_name",
+                  "type": "CATEGORICAL"
+                },
+                "id": "j9LSnu7"
+              }
+            ],
+            "id": "HmNRfJE"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "started_at_parsed",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "started_at_parsed",
+                  "type": "CATEGORICAL"
+                },
+                "id": "n9pYIDS"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "started_at_parsed",
+                  "type": "CATEGORICAL"
+                },
+                "id": "KEmRMXV"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "started_at_parsed",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Fypxiin"
+              }
+            ],
+            "id": "WQhxOYm"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "weekday_rank",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CATEGORICAL"
+                },
+                "id": "W0NDXOX"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CATEGORICAL"
+                },
+                "id": "yH2FfDN"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CATEGORICAL"
+                },
+                "id": "5ZjHcdS"
+              }
+            ],
+            "id": "vbunwfc"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "weekdays",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "weekdays",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Lp2Txnq"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "weekdays",
+                  "type": "CATEGORICAL"
+                },
+                "id": "SfmcExs"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "weekdays",
+                  "type": "CATEGORICAL"
+                },
+                "id": "wzaAuhd"
+              }
+            ],
+            "id": "XHFxINh"
+          }
+        ],
+        "id": "8ql0yO7"
+      },
+      {
+        "type": "univariate_header",
+        "showHistogram": true,
+        "showQuantile": true,
+        "showFrequencyTable": true,
+        "showSummary": true,
+        "showBoxPlot": true,
+        "showCumulativeDistributionFunction": true,
+        "xColumns": [
+          {
+            "name": "Distance_in_km",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "Speed",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_lat",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_lng",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_station_id",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "prediction",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_lat",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_lng",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_station_id",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "weekday_rank",
+            "type": "CONTINUOUS"
+          }
+        ],
+        "cards": [
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Distance_in_km",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "0dI6Fss"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "DhIg9ft"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "S1DNj1K"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "Distance_in_km",
+                  "type": "CONTINUOUS"
+                },
+                "id": "SeSGQuO"
+              }
+            ],
+            "id": "XS1CF9Q"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Speed",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "TdGn585"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "wBT1mz6"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "UC7HumY"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "Speed",
+                  "type": "CONTINUOUS"
+                },
+                "id": "EcJvRI2"
+              }
+            ],
+            "id": "MKKjbkF"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_lat",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "mCMk4cO"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "WAjI4PS"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "H2mQ1pV"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "end_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "qiq6PNd"
+              }
+            ],
+            "id": "mtUY6pu"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_lng",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "GQYue80"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "UQ40zP9"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "DQ7qTD5"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "end_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "IfcQLqT"
+              }
+            ],
+            "id": "HAYIDMw"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_station_id",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Wp32MvA"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "u4WdLzf"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "twvZkEN"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "end_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "feDNkDY"
+              }
+            ],
+            "id": "gXLYtGt"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "prediction",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "6FemArt"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "7HllJnH"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "FIsnZHR"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "prediction",
+                  "type": "CONTINUOUS"
+                },
+                "id": "g9A1InW"
+              }
+            ],
+            "id": "BKTAreY"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_lat",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "bxrfAJX"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Wdzl72g"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "OxmA7OZ"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "start_lat",
+                  "type": "CONTINUOUS"
+                },
+                "id": "IGvveho"
+              }
+            ],
+            "id": "TNN7iCo"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_lng",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "xHc7zFa"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Syp478q"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "4L0itcX"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "start_lng",
+                  "type": "CONTINUOUS"
+                },
+                "id": "mLkRZgU"
+              }
+            ],
+            "id": "q9BmFbL"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_station_id",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "1vVAzO6"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "Oqoy16s"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "rsRNIF1"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "start_station_id",
+                  "type": "CONTINUOUS"
+                },
+                "id": "s481P7i"
+              }
+            ],
+            "id": "w773YPD"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "weekday_rank",
+              "type": "CONTINUOUS"
+            },
+            "cards": [
+              {
+                "type": "numerical_histogram",
+                "showBoxPlot": true,
+                "showHistogram": true,
+                "binningMode": "AUTO",
+                "nbBins": 25,
+                "customBinningBoundaries": [],
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CONTINUOUS"
+                },
+                "id": "7KxsgFF"
+              },
+              {
+                "type": "cdf_plot",
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CONTINUOUS"
+                },
+                "id": "nbqDTpp"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CONTINUOUS"
+                },
+                "id": "OP3KQbw"
+              },
+              {
+                "type": "quantile_table",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CONTINUOUS"
+                },
+                "id": "bAIkz1C"
+              }
+            ],
+            "id": "h38xc7z"
+          }
+        ],
+        "id": "DefvJrK"
+      },
+      {
+        "type": "correlation_matrix",
+        "heatmapParams": {
+          "showValues": true,
+          "showColors": true,
+          "showAbsValues": false,
+          "threshold": 0.0,
+          "filterVariablesWithoutValues": false
+        },
+        "metric": "SPEARMAN",
+        "columns": [
+          {
+            "name": "start_lat",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_lat",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_station_id",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_station_id",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "Distance_in_km",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "Speed",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "prediction",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "weekday_rank",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "start_lng",
+            "type": "CONTINUOUS"
+          },
+          {
+            "name": "end_lng",
+            "type": "CONTINUOUS"
+          }
+        ],
+        "id": "LHzx5HB"
+      },
+      {
+        "type": "univariate_header",
+        "showHistogram": true,
+        "showQuantile": true,
+        "showFrequencyTable": true,
+        "showSummary": true,
+        "showBoxPlot": true,
+        "showCumulativeDistributionFunction": false,
+        "xColumns": [
+          {
+            "name": "Bike_type",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Day_period",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Day_type",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Started_at_hour",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "cluster_labels",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "end_geopoint",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "member_casual",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "start_geopoint",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "weekday_rank",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "weekdays",
+            "type": "CATEGORICAL"
+          }
+        ],
+        "cards": [
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Bike_type",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Fo7nAxF"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "IRZylUn"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "BRNlRLN"
+              }
+            ],
+            "id": "ljO76oK"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Day_period",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "oLdNL5D"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "Fm8XIm9"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "DcvNHGq"
+              }
+            ],
+            "id": "mLFxfT3"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Day_type",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "5q572cE"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "E3lC85P"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "pjpX8lF"
+              }
+            ],
+            "id": "cr0xhsa"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Started_at_hour",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Started_at_hour",
+                  "type": "CATEGORICAL"
+                },
+                "id": "QoPSjdy"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Started_at_hour",
+                  "type": "CATEGORICAL"
+                },
+                "id": "GHVRwzK"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Started_at_hour",
+                  "type": "CATEGORICAL"
+                },
+                "id": "CJHoso9"
+              }
+            ],
+            "id": "ZPk6jJa"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "cluster_labels",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "g0v1mzK"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "4xLFJQs"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "YqPEZbi"
+              }
+            ],
+            "id": "18KF7Qb"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "end_geopoint",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "end_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "lxjX0Qa"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "end_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "D1tykEZ"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "end_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "0RUAFgb"
+              }
+            ],
+            "id": "9L8DpTd"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "member_casual",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "KeswfqW"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "rHNdBza"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "h3sOTwU"
+              }
+            ],
+            "id": "LNZ2d4s"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "start_geopoint",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "start_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "RL39wfh"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "start_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "2q5X2zl"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "start_geopoint",
+                  "type": "CATEGORICAL"
+                },
+                "id": "4XkVnn1"
+              }
+            ],
+            "id": "GZBEtn2"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "weekday_rank",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CATEGORICAL"
+                },
+                "id": "TmLLvHJ"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CATEGORICAL"
+                },
+                "id": "ELTo8QT"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "weekday_rank",
+                  "type": "CATEGORICAL"
+                },
+                "id": "JR4R9VF"
+              }
+            ],
+            "id": "34TfYJI"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "weekdays",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "weekdays",
+                  "type": "CATEGORICAL"
+                },
+                "id": "COENXyQ"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "weekdays",
+                  "type": "CATEGORICAL"
+                },
+                "id": "fEQQ03G"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "weekdays",
+                  "type": "CATEGORICAL"
+                },
+                "id": "QQvF4FO"
+              }
+            ],
+            "id": "c5QNwTO"
+          }
+        ],
+        "id": "IA0Z1Xb"
+      },
+      {
+        "type": "univariate_header",
+        "showHistogram": true,
+        "showQuantile": true,
+        "showFrequencyTable": true,
+        "showSummary": true,
+        "showBoxPlot": true,
+        "showCumulativeDistributionFunction": false,
+        "xColumns": [
+          {
+            "name": "Bike_type",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Day_period",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "Day_type",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "cluster_labels",
+            "type": "CATEGORICAL"
+          },
+          {
+            "name": "member_casual",
+            "type": "CATEGORICAL"
+          }
+        ],
+        "cards": [
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Bike_type",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "CaMxlpz"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "amFj1MK"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Bike_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "NhNQYWx"
+              }
+            ],
+            "id": "5czKuE7"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Day_period",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "44jmf85"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "QVA9krT"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Day_period",
+                  "type": "CATEGORICAL"
+                },
+                "id": "TaIXdMt"
+              }
+            ],
+            "id": "kBNi6eS"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "Day_type",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "E2C2LIE"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "JfluVYQ"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "Day_type",
+                  "type": "CATEGORICAL"
+                },
+                "id": "AG4jXJ7"
+              }
+            ],
+            "id": "NWgPwwz"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "cluster_labels",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "fIQt8pO"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "1AegiXL"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "cluster_labels",
+                  "type": "CATEGORICAL"
+                },
+                "id": "R8n1ZGN"
+              }
+            ],
+            "id": "xHCn8zK"
+          },
+          {
+            "type": "column_card",
+            "column": {
+              "name": "member_casual",
+              "type": "CATEGORICAL"
+            },
+            "cards": [
+              {
+                "type": "categorical_histogram",
+                "maxValues": 10,
+                "groupOthers": false,
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "cEDymQX"
+              },
+              {
+                "type": "univariate_summary",
+                "confidenceLevel": 0.95,
+                "showConfidenceInterval": false,
+                "compute": {
+                  "totalCount": true,
+                  "mean": true,
+                  "sum": false,
+                  "median": true,
+                  "std": true,
+                  "variance": false,
+                  "skewness": false,
+                  "kurtosis": false,
+                  "sem": false,
+                  "completeCount": true,
+                  "nbEmpty": true,
+                  "zeroCount": false,
+                  "zeroRatio": false,
+                  "nonZeroRatio": false,
+                  "iqr": false,
+                  "distinctCount": true,
+                  "nbNonEmpty": false,
+                  "min": true,
+                  "max": true,
+                  "range": false,
+                  "mode": true
+                },
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "op8Tq7a"
+              },
+              {
+                "type": "univariate_frequency_table",
+                "maxValues": 10,
+                "column": {
+                  "name": "member_casual",
+                  "type": "CATEGORICAL"
+                },
+                "id": "kbvXbtK"
+              }
+            ],
+            "id": "aD246NO"
+          }
+        ],
+        "id": "S8t8j12"
+      }
+    ],
     "id": "pAm82Bt"
   },
   "name": "Worksheet",
