@@ -31,11 +31,11 @@
       "max_feature_prop": {
         "randomMode": "RANGE",
         "values": [
-          1.0
+          1
         ],
         "limit": {
           "min": 1.0E-23,
-          "max": 1.0
+          "max": 1
         },
         "range": {
           "scaling": "LINEAR",
@@ -102,9 +102,9 @@
     "metrics": {
       "costMatrixWeights": {
         "fpGain": -0.3,
-        "tpGain": 1.0,
-        "fnGain": 0.0,
-        "tnGain": 0.0
+        "tpGain": 1,
+        "fnGain": 0,
+        "tnGain": 0
       },
       "liftPoint": 0.4,
       "evaluationMetric": "R2",
@@ -114,7 +114,7 @@
       "customMetrics": []
     },
     "autoOptimizeThreshold": true,
-    "forcedClassifierThreshold": 0.0,
+    "forcedClassifierThreshold": 0,
     "grid_search_params": {
       "grouped": false,
       "bayesianOptimizer": "SCIKIT_OPTIMIZE",
@@ -143,7 +143,7 @@
   "generatingModelId": "A-BIKE-sEAEOMHw-nAaz0gwm-s2-pp1-m1",
   "preprocessing": {
     "reduce": {
-      "kept_variance": 0.0,
+      "kept_variance": 0,
       "enabled": false
     },
     "target_remapping": [],
@@ -154,7 +154,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -170,7 +170,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "ride_id": {
         "nb_bins_hashing": 1048576,
@@ -185,7 +185,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -214,7 +214,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -230,7 +230,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "start_station_name": {
         "minRowsRatio": 0.001,
@@ -266,7 +266,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -282,7 +282,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "end_geopoint": {
         "nb_bins_hashing": 1048576,
@@ -297,7 +297,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -332,7 +332,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -367,7 +367,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -402,7 +402,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -430,7 +430,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -446,7 +446,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "Started_at_hour": {
         "rescaling": "AVGSTD",
@@ -454,7 +454,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -470,13 +470,13 @@
           "recordedMeaning": "LongMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "Time_in_min": {
         "role": "TARGET",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -490,13 +490,13 @@
           "recordedMeaning": "LongMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "ended_at_parsed": {
         "role": "REJECT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -511,7 +511,7 @@
           "recordedMeaning": "Date",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "start_lng": {
         "rescaling": "AVGSTD",
@@ -519,7 +519,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -535,13 +535,13 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "started_at_parsed": {
         "role": "REJECT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -556,7 +556,7 @@
           "recordedMeaning": "Date",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "Day_period": {
         "nb_bins_hashing": 1048576,
@@ -571,7 +571,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -606,7 +606,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -662,7 +662,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -678,7 +678,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "end_lng": {
         "rescaling": "AVGSTD",
@@ -686,7 +686,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -702,7 +702,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "end_station_id": {
         "rescaling": "AVGSTD",
@@ -710,7 +710,7 @@
         "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -726,7 +726,7 @@
           "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "Bike_type": {
         "nb_bins_hashing": 1048576,
@@ -741,7 +741,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -769,7 +769,7 @@
         "role": "REJECT",
         "sendToInput": "main",
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
+        "binarize_constant_threshold": 0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
@@ -785,7 +785,7 @@
           "recordedMeaning": "LongMeaning",
           "userModified": false
         },
-        "impute_constant_value": 0.0
+        "impute_constant_value": 0
       },
       "member_casual": {
         "nb_bins_hashing": 1048576,
@@ -800,7 +800,7 @@
         "type": "CATEGORY",
         "impact_kfold": true,
         "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
+        "frequency_default_value": 0,
         "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
@@ -846,7 +846,7 @@
         "behavior": "DISABLED"
       }
     },
-    "preprocessingFitSampleRatio": 1.0,
+    "preprocessingFitSampleRatio": 1,
     "preprocessingFitSampleSeed": 1337,
     "feature_selection_params": {
       "pca_params": {
@@ -858,17 +858,17 @@
       },
       "method": "NONE",
       "correlation_params": {
-        "min_abs_correlation": 0.0,
-        "max_abs_correlation": 1.0,
+        "min_abs_correlation": 0,
+        "max_abs_correlation": 1,
         "n_features": 25
       },
       "lasso_params": {
         "alpha": [
           0.01,
           0.1,
-          1.0,
-          10.0,
-          100.0
+          1,
+          10,
+          100
         ],
         "cross_validate": true
       },
