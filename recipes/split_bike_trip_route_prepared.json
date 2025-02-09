@@ -25,6 +25,10 @@
         {
           "ref": "bike_trip_route_splited",
           "appendMode": false
+        },
+        {
+          "ref": "Data_scored",
+          "appendMode": false
         }
       ]
     }
