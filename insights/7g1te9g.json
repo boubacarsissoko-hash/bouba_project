@@ -26,16 +26,108 @@
       "_refreshTrigger": 0
     },
     "def": {
-      "type": "geom_map",
+      "type": "lines",
       "variant": "normal",
-      "name": "Count distinct of cluster_labels by cluster_labels",
+      "name": "Count by ended_at_parsed",
       "userEditedName": false,
       "displayWithEChartsByDefault": true,
-      "genericDimension0": [],
+      "genericDimension0": [
+        {
+          "column": "ended_at_parsed",
+          "type": "DATE",
+          "numParams": {
+            "emptyBinsMode": "AVERAGE"
+          },
+          "dateParams": {
+            "mode": "AUTOMATIC"
+          },
+          "maxValues": 0,
+          "generateOthersCategory": true,
+          "forceLastPositionOthers": false,
+          "oneTickPerBin": "AUTO",
+          "filters": [],
+          "isA": "dimension",
+          "possibleSorts": [
+            {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Count of started_at_parsed, descending"
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Count of started_at_parsed, ascending",
+              "sortAscending": true
+            }
+          ],
+          "sort": {
+            "type": "NATURAL",
+            "label": "Natural ordering",
+            "sortAscending": true
+          },
+          "multiplier": "Auto",
+          "hideTrailingZeros": true,
+          "digitGrouping": "DEFAULT",
+          "useParenthesesForNegativeValues": false,
+          "shouldFormatInPercentage": false
+        }
+      ],
       "genericDimension1": [],
       "facetDimension": [],
       "animationDimension": [],
-      "genericMeasures": [],
+      "genericMeasures": [
+        {
+          "column": "started_at_parsed",
+          "function": "COUNT",
+          "type": "DATE",
+          "displayed": true,
+          "isA": "measure",
+          "displayAxis": "axis1",
+          "displayType": "column",
+          "computeMode": "NORMAL",
+          "computeModeDim": 0,
+          "multiplier": "Auto",
+          "digitGrouping": "DEFAULT",
+          "useParenthesesForNegativeValues": false,
+          "shouldFormatInPercentage": false,
+          "hideTrailingZeros": true,
+          "showValue": true,
+          "showDisplayLabel": true,
+          "labelPosition": "BOTTOM",
+          "labelFontSize": 16,
+          "percentile": 50.0,
+          "isCustomPercentile": false,
+          "kpiTextAlign": "CENTER",
+          "kpiValueFontSizeMode": "RESPONSIVE",
+          "kpiValueFontSize": 32,
+          "responsiveTextAreaFill": 100,
+          "valueTextFormatting": {
+            "fontSize": 11,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "labelTextFormatting": {
+            "fontSize": 11,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "valuesInChartDisplayOptions": {
+            "displayValues": true,
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "AUTO",
+              "hasBackground": false,
+              "backgroundColor": "#D9D9D9BF"
+            }
+          },
+          "colorRules": []
+        }
+      ],
       "xDimension": [],
       "yDimension": [],
       "uaXDimension": [],
@@ -53,52 +145,6 @@
       "geometry": [],
       "geoLayers": [
         {
-          "geometry": [
-            {
-              "treatAsAlphanum": false,
-              "isA": "ua",
-              "adminLevel": 0,
-              "multiplier": "Auto",
-              "useParenthesesForNegativeValues": false,
-              "shouldFormatInPercentage": false,
-              "column": "itinerary",
-              "type": "GEOMETRY"
-            }
-          ],
-          "colorOptions": {
-            "ccScaleMode": "NORMAL",
-            "paletteType": "CONTINUOUS",
-            "quantizationMode": "NONE",
-            "numQuantizeSteps": 5,
-            "paletteMiddleValue": 0.0,
-            "heatDensityMapIntensity": 0.5,
-            "heatDensityMapRadius": 0.5,
-            "singleColor": "#2678B1",
-            "transparency": 0.9,
-            "colorPalette": "default",
-            "customPalette": {
-              "id": "__dku_custom__",
-              "name": "Custom Palette",
-              "colors": [],
-              "values": [],
-              "fixedValues": false
-            },
-            "customColors": {}
-          },
-          "uaColor": [
-            {
-              "treatAsAlphanum": false,
-              "isA": "ua",
-              "adminLevel": 0,
-              "multiplier": "Auto",
-              "useParenthesesForNegativeValues": false,
-              "shouldFormatInPercentage": false,
-              "column": "cluster_labels",
-              "type": "ALPHANUM"
-            }
-          ]
-        },
-        {
           "geometry": [],
           "colorOptions": {
             "ccScaleMode": "NORMAL",
@@ -108,7 +154,7 @@
             "paletteMiddleValue": 0.0,
             "heatDensityMapIntensity": 0.5,
             "heatDensityMapRadius": 0.5,
-            "singleColor": "#ff7f0e",
+            "singleColor": "#1f77b4",
             "transparency": 0.75,
             "colorPalette": "default",
             "customPalette": {
@@ -292,8 +338,8 @@
         "paletteMiddleValue": 0.0,
         "heatDensityMapIntensity": 0.5,
         "heatDensityMapRadius": 0.5,
-        "singleColor": "#2678B1",
-        "transparency": 0.9,
+        "singleColor": "#aec7e8",
+        "transparency": 0.75,
         "colorPalette": "default",
         "customPalette": {
           "id": "__dku_custom__",
@@ -328,6 +374,10 @@
         "persisted": true
       },
       "linesZoomOptions": {
+        "displayInterval": [
+          1.6725312E12,
+          1.703904138009E12
+        ],
         "displayBrush": true,
         "enabled": true,
         "persisted": true
@@ -455,7 +505,6 @@
         },
         "displayPointer": false
       },
-      "thumbnailData": "data:image/png;base64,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",
       "useLiveProcessingIfAvailable": true,
       "legendPlacement": "OUTER_RIGHT",
       "legendFormatting": {
@@ -526,7 +575,7 @@
   },
   "owner": "boubacar.sissoko@dataiku.com",
   "listed": false,
-  "name": "Count distinct of cluster_labels by cluster_labels on bike_trip_route_prepared_scored_clustered",
+  "name": "Count by ended_at_parsed on bike_trip_route_prepared_scored_clustered",
   "dashboardCreationId": "ZP2a9x1",
   "creationTag": {
     "versionNumber": 0,
