@@ -3076,9 +3076,10 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
+        "type": "webapp",
         "variant": "normal",
-        "name": "New chart",
+        "webAppType": "webapp_graph-analytics_graph-chart",
+        "name": "Graph chart",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [],
@@ -3130,6 +3131,7 @@
         "tooltipMeasures": [],
         "boxplotBreakdownDim": [],
         "boxplotValue": [],
+        "filters": [],
         "xAxisFormatting": {
           "displayAxis": true,
           "showAxisTitle": true,
@@ -3394,8 +3396,8 @@
           "lockSquareGrid": false
         },
         "mapGridOptions": {
-          "gridLonDeg": 0.6,
-          "gridLatDeg": 0.6
+          "gridLonDeg": 0.5,
+          "gridLatDeg": 0.5
         },
         "radarOptions": {
           "filled": false,
@@ -3457,12 +3459,22 @@
           },
           "displayPointer": false
         },
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA0ZJREFUeF7tnMFVGzEQhiXTR0IHcQs5Qw/QAoc8KCG8HGgh7gGf04LTAaEPrLzRs3iLs4uQotH+nv05wXo1nplv/pGsxfKOP6Yz4E1Hx+AcARsvAgImYOMZMB4eFUzAxjNgPDwqmICNZ8B4eFQwARvPgPHwqhV8/m27ltw8/bjYGc/RSYdXDfjz7eOv4Nzu+f7y5qQzYNz5KsCi3v0qXEluVnu/oYpxq6QO8N32Oob04nYCmio2Cvjp+8VPadV/7i+/4oa4bM+qFPzp9vEhqVZ+Z5vGLaIqwEPVpvmYbRoTcjHgMaBs05hwxatywIcFlsy/KSy2aeOA2aYNAZ5S63DhhRvu8jwrbtFT8y3bNGbxFAF+rxXHvekztx7OzZghL8urMsAjC6yULs7DmIXTDLCExzaNB7kIcA5g7nW88O17VAQ4t6HBNo1XME0BS3i5IsBLgW2PigCLQnPPftmmsQqmCPBHXGeb/kiW+t1DwP1yPcs7NQfMj0uzcJx8UwLG4tHcGxXAnIebc6o2qAKYbbqaR/OBaoCp4uasqgyqAeamRxWP5oNUAXPTozmvYoOqgNmmi3k0H6AKmIut5ryKDaoDpoqLmTQdoA44Lbb83t/kHlQ0jYzGYga6AKaK56u2LoA5Fy8AsKg4rMIDv4nYF3Y3BUtY53fb630IX/hFtX6QuwJ+bdXe/+b/T/eB3B1watXe+w0h60PuDji26sN8TMhGAaew4l4127Uq5VkUPIxIFl4hhCuqWYfz7IDT6pqQDQNOoQ3VLNe4CPt/6BAKPg5DQMs1qtoo4Kk5mqouBw6p4LEwhqqOT0m83xB4HvjJAJ5q47L16Z1bJ+Bv7ntx8STcJT+mPFnA/wA/HCFxfD0VQLouJ+SO1b18Hn9XD4diyWum/I5cAaajm5Pl3P1DD8wALknrccLi2DMXz7/O/UjBpHukKIZ/58Zqvz52pOQiAWsnGsk+ASPRUPCFgBWSimSSgJFoKPhCwApJRTJJwEg0FHwhYIWkIpkkYCQaCr4QsEJSkUwSMBINBV8IWCGpSCYJGImGgi8ErJBUJJMEjERDwRcCVkgqkkkCRqKh4AsBKyQVySQBI9FQ8IWAFZKKZJKAkWgo+PIXmBGCYJrilD4AAAAASUVORK5CYII\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
           "fontSize": 11,
           "fontColor": "#333",
           "hasBackground": false
+        },
+        "webAppConfig": {
+          "max_nodes": 50,
+          "directed_edges": true,
+          "advanced_parameters": false,
+          "numerical_colors": false,
+          "dataset": "bike_trip_route_prepared_scored_clustered",
+          "source": "member_casual",
+          "target": "Distance_in_km"
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
@@ -3510,8 +3522,10 @@
             }
           },
           "horizontal": {
-            "show": false,
-            "displayAxis": {},
+            "show": true,
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
             "lineFormatting": {
               "type": "FILLED",
               "color": "#d9d9d9",
