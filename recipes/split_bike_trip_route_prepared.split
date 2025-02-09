@@ -3,14 +3,14 @@
   "centileSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
-  "defaultOutputIndex": 1,
   "preFilter": {
     "distinct": false,
     "enabled": false
   },
+  "defaultOutputIndex": -1,
   "seed": 1337,
   "randomColumns": [],
   "centileOrders": [],
@@ -18,22 +18,24 @@
   "randomSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
   "randomColumnsSplits": [
     {
       "outputIndex": 0,
-      "share": 50.0
+      "share": 50
     }
   ],
   "computedColumns": [],
   "writeComputedColumnsInOutput": false,
+  "mode": "RANDOM",
   "centileTDigest": false,
   "valueSplits": [
     {
       "outputIndex": 0,
-      "caseSensitive": false
+      "caseSensitive": false,
+      "value": ""
     }
   ],
   "rangeSplits": [
@@ -91,7 +93,131 @@
       "filter": {
         "uiData": {
           "mode": "\u0026\u0026",
-          "conditions": []
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "rules",
+          "conditions": [
+            {
+              "input": "ride_id",
+              "col": "Bike_type",
+              "$showList": false,
+              "num": 0,
+              "items": [],
+              "operator": "contains"
+            }
+          ]
+        },
+        "$status": {
+          "schema": {
+            "columns": [
+              {
+                "name": "ride_id",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "Bike_type",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "started_at_parsed",
+                "type": "date"
+              },
+              {
+                "name": "weekday_rank",
+                "type": "bigint"
+              },
+              {
+                "name": "Day_type",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "weekdays",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "Started_at_hour",
+                "type": "bigint"
+              },
+              {
+                "name": "Day_period",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "ended_at_parsed",
+                "type": "date"
+              },
+              {
+                "name": "start_station_name",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "start_station_id",
+                "type": "double"
+              },
+              {
+                "name": "end_station_name",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "end_station_id",
+                "type": "double"
+              },
+              {
+                "name": "start_lat",
+                "type": "double"
+              },
+              {
+                "name": "start_lng",
+                "type": "double"
+              },
+              {
+                "name": "end_lat",
+                "type": "double"
+              },
+              {
+                "name": "end_lng",
+                "type": "double"
+              },
+              {
+                "name": "member_casual",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "start_geopoint",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "end_geopoint",
+                "type": "string",
+                "maxLength": 16777216
+              },
+              {
+                "name": "Distance_in_km",
+                "type": "double"
+              },
+              {
+                "name": "Time_in_min",
+                "type": "bigint"
+              },
+              {
+                "name": "Speed",
+                "type": "double"
+              },
+              {
+                "name": "itinerary",
+                "type": "string",
+                "maxLength": 16777216
+              }
+            ]
+          }
         },
         "distinct": false,
         "enabled": true
