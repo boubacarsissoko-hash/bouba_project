@@ -147,6 +147,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Average of meters and minutes travelled",
               "fontColor": "#000",
               "fontSize": 13
             },
@@ -184,6 +185,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Week usage",
               "fontColor": "#000",
               "fontSize": 13
             },
