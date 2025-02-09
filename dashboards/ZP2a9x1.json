@@ -33,6 +33,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Bike Trip route",
               "fontColor": "#000",
               "fontSize": 13
             },
@@ -107,6 +108,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Density point bikes",
               "fontColor": "#000",
               "fontSize": 13
             },
@@ -366,6 +368,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Clustering Bike Trip Route",
               "fontColor": "#000",
               "fontSize": 13
             },
