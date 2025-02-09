@@ -4103,7 +4103,7 @@
       }
     ]
   },
-  "name": "Predict Distance_in_km",
+  "name": "Predict member_casual",
   "backendType": "PY_MEMORY",
   "maxConcurrentModelTraining": 2,
   "gpuConfig": {
