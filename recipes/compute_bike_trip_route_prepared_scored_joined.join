@@ -6,112 +6,234 @@
       "conditionsMode": "AND",
       "type": "LEFT",
       "outerJoinOnTheLeft": true,
-      "on": []
+      "on": [
+        {
+          "column1": {
+            "name": "ride_id",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "ride_id",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        },
+        {
+          "column1": {
+            "name": "Bike_type",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "Bike_type",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        },
+        {
+          "column1": {
+            "name": "started_at_parsed",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "started_at_parsed",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        },
+        {
+          "column1": {
+            "name": "weekday_rank",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "weekday_rank",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        },
+        {
+          "column1": {
+            "name": "Day_type",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "Day_type",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        }
+      ]
     }
   ],
   "selectedColumns": [
     {
       "name": "ride_id",
+      "type": "string",
       "table": 0
     },
     {
       "name": "Bike_type",
+      "type": "string",
       "table": 0
     },
     {
       "name": "started_at_parsed",
+      "type": "date",
       "table": 0
     },
     {
       "name": "weekday_rank",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "Day_type",
+      "type": "string",
       "table": 0
     },
     {
       "name": "weekdays",
+      "type": "string",
       "table": 0
     },
     {
       "name": "Started_at_hour",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "Day_period",
+      "type": "string",
       "table": 0
     },
     {
       "name": "ended_at_parsed",
+      "type": "date",
       "table": 0
     },
     {
       "name": "start_station_name",
+      "type": "string",
       "table": 0
     },
     {
       "name": "start_station_id",
+      "type": "double",
       "table": 0
     },
     {
       "name": "end_station_name",
+      "type": "string",
       "table": 0
     },
     {
       "name": "end_station_id",
+      "type": "double",
       "table": 0
     },
     {
       "name": "start_lat",
+      "type": "double",
       "table": 0
     },
     {
       "name": "start_lng",
+      "type": "double",
       "table": 0
     },
     {
       "name": "end_lat",
+      "type": "double",
       "table": 0
     },
     {
       "name": "end_lng",
+      "type": "double",
       "table": 0
     },
     {
       "name": "member_casual",
+      "type": "string",
       "table": 0
     },
     {
       "name": "start_geopoint",
+      "type": "string",
       "table": 0
     },
     {
       "name": "end_geopoint",
+      "type": "string",
       "table": 0
     },
     {
       "name": "Distance_in_km",
+      "type": "double",
       "table": 0
     },
     {
       "name": "Time_in_min",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "Speed",
+      "type": "double",
       "table": 0
     },
     {
       "name": "itinerary",
+      "type": "string",
       "table": 0
     },
     {
       "name": "prediction",
+      "type": "float",
       "table": 0
     },
     {
       "name": "cluster_labels",
+      "type": "string",
       "table": 1
     }
   ],
@@ -175,5 +297,131 @@
       "computedColumns": []
     }
   ],
+  "computedColumns": [],
+  "postFilter": {
+    "$status": {
+      "schema": {
+        "columns": [
+          {
+            "name": "ride_id",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "Bike_type",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "started_at_parsed",
+            "type": "date"
+          },
+          {
+            "name": "weekday_rank",
+            "type": "bigint"
+          },
+          {
+            "name": "Day_type",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "weekdays",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "Started_at_hour",
+            "type": "bigint"
+          },
+          {
+            "name": "Day_period",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "ended_at_parsed",
+            "type": "date"
+          },
+          {
+            "name": "start_station_name",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "start_station_id",
+            "type": "double"
+          },
+          {
+            "name": "end_station_name",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "end_station_id",
+            "type": "double"
+          },
+          {
+            "name": "start_lat",
+            "type": "double"
+          },
+          {
+            "name": "start_lng",
+            "type": "double"
+          },
+          {
+            "name": "end_lat",
+            "type": "double"
+          },
+          {
+            "name": "end_lng",
+            "type": "double"
+          },
+          {
+            "name": "member_casual",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "start_geopoint",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "end_geopoint",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "Distance_in_km",
+            "type": "double"
+          },
+          {
+            "name": "Time_in_min",
+            "type": "bigint"
+          },
+          {
+            "name": "Speed",
+            "type": "double"
+          },
+          {
+            "name": "itinerary",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "prediction",
+            "type": "float"
+          },
+          {
+            "name": "cluster_labels",
+            "type": "string",
+            "maxLength": 16777216
+          }
+        ],
+        "userModified": false
+      }
+    }
+  },
   "enableAutoCastInJoinConditions": false
 }
