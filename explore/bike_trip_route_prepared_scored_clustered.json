@@ -2143,47 +2143,7 @@
             "colorRules": []
           }
         ],
-        "sizeMeasure": [
-          {
-            "column": "Distance_in_km",
-            "function": "AVG",
-            "type": "NUMERICAL",
-            "displayed": true,
-            "isA": "measure",
-            "displayAxis": "axis1",
-            "displayType": "column",
-            "computeModeDim": 0,
-            "multiplier": "Auto",
-            "digitGrouping": "DEFAULT",
-            "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false,
-            "hideTrailingZeros": true,
-            "percentile": 50.0,
-            "isCustomPercentile": false,
-            "kpiTextAlign": "CENTER",
-            "responsiveTextAreaFill": 0,
-            "valueTextFormatting": {
-              "fontSize": 11,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "labelTextFormatting": {
-              "fontSize": 11,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "valuesInChartDisplayOptions": {
-              "displayValues": true,
-              "textFormatting": {
-                "fontSize": 11,
-                "fontColor": "AUTO",
-                "hasBackground": false,
-                "backgroundColor": "#D9D9D9BF"
-              }
-            },
-            "colorRules": []
-          }
-        ],
+        "sizeMeasure": [],
         "geometry": [
           {
             "treatAsAlphanum": false,
@@ -2553,7 +2513,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAxVJREFUeF7tnb1qVFEUhfdRU8wDiE00YGUREu6NiOCgYif4BAoWQcgw0SfQ0geYQm8SUPCnsBYCNhYKTogi92ZCLC0kvoC2OnNk0OjMJdjknJWz96y0Sfba+/tmZQYyJE74YZqAM30djxMKNv4goGAKNk7A+HlsMAUbJ2D8PDaYgo0TMH4eG0zBxgkYP48NpmDjBIyfxwZTsHECxs9jgynYOAHj57HBFGycgPHz2GAKNk7A+HlsMAUbJ2D8PDaYgvUS6HQ2TzQaU3eWlhbu6b3iYJubbvDa2sfr3kur1Tp78WCY9H63acF6tYTbnILDsUxyEgUnqSXcUhQcjmWSkyg4SS3hlqLgcCyTnETBSWoJt5RSwReeiLgjvzEMZkQ2LoVDYmuSUsHNZ+MaftwWef/dlpow1ygUfP6yyLHF8fP9aZFuMwwSW1MUCm7eF5FTNcFHRbo3bKkJc41CwcM/O9F8WhN8RqR7LgwSW1M0ChaR+nPwu5u2tIS7RqnghSmRxuM/r6I3RTaKcEhsTVIq2JaEmNdQcEy6Ccym4AQkxFyBgmPSTWA2BScgIeYKFByTbgKzKTgBCTFXoOCYdBOYTcEJSIi5AgXHpJvA7IkQPD/futbrra4nwBu+gnnBeb78980BZflw4n4pYVpwlrXfOue+7NXGe3+8qoqr8BodYqB6wXneXvfed6pq5XWd42h79z43aS1WLXhUoPd+pqqKsTffUbDo/acced5+LuL8aGvr7cyydtc59/nf1/jpsiyuHOJPTHi02gbv185+v/+g11v9MEqRL7Lgj6kwgfsJHgwGu1tbK3frCbOz7ZM7O8VumGRdU0w1uCw/LYq8+alLQdxt1QrOsuWXzsm3/z0Hx0WnY7pawUO8tVfRr6qqeKEDO25L1YKHmObmbk1vbz/6ikOmK0m9YF248dtSMJ45NJGCobjxYRSMZw5NpGAobnwYBeOZQxMpGIobH0bBeObQRAqG4saHUTCeOTSRgqG48WEUjGcOTaRgKG58GAXjmUMTKRiKGx9GwXjm0EQKhuLGh1Ewnjk08RddBIFR/5bLuwAAAABJRU5ErkJggg\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAfJJREFUeF7t1DFKA1EUheE3uAG3MrHSyibgBmwFSREQXU1E0gTB1k1YiOXMkiJ2AZs5udU57099H9xzvrkZGr/oBobodIRrAId/BAADHN5AeDwuGODwBsLjccEAhzcQHo8LBji8gfB4XDDA4Q2Ex+OCAQ5vIDweFwxweAPh8bhggMMbCI/HBQMc3kB4PC4Y4PAGwuN1ccH7/fQ5DMfL7fZqHe75L14XwL2hnuYFOFwfYIDDGwiPxwUDHN5AeDwuGODwBsLjccEAhzcQHi/ggq83rV3ct/Z9F251VrwA4L/cN4+t/byf1UD4oxDgcKVCPIAL5Tk8BdhBqbAjwIXyHJ4C7KBU2BHgQnkOTwF2UCrsCHChPIenADsoFXYEuFCew1OAHZQKOwJcKM/hKcAOSoUdAS6U5/AUYAelwo5dAY/j02ae3w6FvuyedgW8Wr18TNPuwU6psHBXwIWebJ8CbEu3bPEY4B7/fpcQxwCP4/PXPL/eLgnd00wMcE9oSlaAlbYMZwE2RFNWBlhpy3AWYEM0ZWWAlbYMZwE2RFNWBlhpy3AWYEM0ZWWAlbYMZwE2RFNWBlhpy3AWYEM0ZWWAlbYMZwE2RFNWBlhpy3AWYEM0ZWWAlbYMZwE2RFNWBlhpy3AWYEM0ZWWAlbYMZwE2RFNW/gU0/xlRicC8YwAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
