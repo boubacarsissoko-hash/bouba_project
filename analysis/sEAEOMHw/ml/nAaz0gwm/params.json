@@ -1,6 +1,6 @@
 {
   "taskType": "PREDICTION",
-  "predictionType": "BINARY_CLASSIFICATION",
+  "predictionType": "MULTICLASS",
   "weight": {
     "weightMethod": "CLASS_WEIGHT"
   },
@@ -1580,7 +1580,7 @@
       "enabled": false
     },
     "logistic_regression": {
-      "multi_class": "ovr",
+      "multi_class": "multinomial",
       "penalty": {
         "values": {
           "l1": {
@@ -2788,28 +2788,7 @@
       "optimizer": "BFGS"
     },
     "custom_python": [],
-    "plugin_python": {
-      "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_binary-classification": {
-        "pluginId": "generalized-linear-models",
-        "pluginVersion": "1.1.1",
-        "elementId": "generalized-linear-models_binary-classification",
-        "name": "Generalized Linear Model Classification",
-        "params": {
-          "penalty": [
-            0.01
-          ],
-          "l1_ratio": [
-            0.5
-          ],
-          "family_name": "binomial",
-          "binomial_link": "logit",
-          "offset_mode": "BASIC"
-        },
-        "supportsSampleWeights": false,
-        "acceptsSparseMatrix": false,
-        "enabled": false
-      }
-    },
+    "plugin_python": {},
     "keras": {
       "epochs": 10,
       "batchSize": 32,
@@ -3986,7 +3965,6 @@
       "customMetrics": [],
       "evaluationMetric": "ROC_AUC",
       "classAveragingMethod": "MACRO",
-      "thresholdOptimizationMetric": "F1",
       "costMatrixWeights": {
         "tpGain": 1.0,
         "tnGain": 0.0,
