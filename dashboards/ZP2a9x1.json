@@ -410,6 +410,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Average Bike Speed in Km/h",
               "fontColor": "#000",
               "fontSize": 13
             },
