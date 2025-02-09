@@ -3474,7 +3474,7 @@
           "numerical_colors": false,
           "dataset": "bike_trip_route_prepared_scored_clustered",
           "source": "member_casual",
-          "target": "Distance_in_km"
+          "target": "Time_in_min"
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
