@@ -259,6 +259,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Distance by member_casual",
               "fontColor": "#000",
               "fontSize": 13
             },
