@@ -451,6 +451,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Fastest clusters",
               "fontColor": "#000",
               "fontSize": 13
             },
