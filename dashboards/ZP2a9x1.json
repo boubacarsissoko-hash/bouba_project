@@ -615,43 +615,6 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 128,
-              "left": 16,
-              "width": 6,
-              "height": 6
-            },
-            "clickAction": "DO_NOTHING",
-            "tileParams": {
-              "showXAxis": true,
-              "showYAxis": true,
-              "showLegend": false,
-              "showBrush": false,
-              "inheritLegendPlacement": true,
-              "legendPlacement": "OUTER_RIGHT",
-              "showTooltips": true,
-              "autoPlayAnimation": true
-            },
-            "backgroundOpacity": 1.0,
-            "autoLoad": true,
-            "locked": false,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 0,
-              "size": 1
-            },
-            "titleOptions": {
-              "showTitle": "YES",
-              "fontColor": "#000",
-              "fontSize": 13
-            },
-            "insightId": "spLaOXY",
-            "insightType": "chart",
-            "displayMode": "INSIGHT",
-            "resizeImageMode": "FIT_SIZE"
-          },
-          {
-            "tileType": "INSIGHT",
-            "box": {
               "top": 103,
               "left": 15,
               "width": 18,
@@ -690,16 +653,16 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 128,
-              "left": 0,
-              "width": 6,
-              "height": 6
+              "top": 116,
+              "left": 15,
+              "width": 18,
+              "height": 11
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
               "showXAxis": true,
               "showYAxis": true,
-              "showLegend": false,
+              "showLegend": true,
               "showBrush": false,
               "inheritLegendPlacement": true,
               "legendPlacement": "OUTER_RIGHT",
@@ -716,6 +679,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Number of trips per month",
               "fontColor": "#000",
               "fontSize": 13
             },
