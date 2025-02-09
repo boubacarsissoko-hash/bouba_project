@@ -75,7 +75,7 @@
       "def": {
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "Avg of Time_in_min by Season",
+        "name": "Avg of Distance_in_km by Season and Bike_type",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
@@ -100,19 +100,30 @@
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Average of Time_in_min, descending"
+                "label": "Average of Distance_in_km, descending"
               },
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Average of Time_in_min, ascending",
+                "label": "Average of Distance_in_km, ascending",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 1,
+                "label": "Average of Distance_in_km, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 1,
+                "label": "Average of Distance_in_km, ascending",
                 "sortAscending": true
               }
             ],
             "sort": {
               "type": "AGGREGATION",
               "measureIdx": 0,
-              "label": "Average of Time_in_min, descending"
+              "label": "Average of Distance_in_km, descending"
             },
             "prefix": "",
             "suffix": "",
@@ -123,12 +134,65 @@
             "shouldFormatInPercentage": false
           }
         ],
-        "genericDimension1": [],
+        "genericDimension1": [
+          {
+            "column": "Bike_type",
+            "type": "ALPHANUM",
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 20,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Average of Distance_in_km, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Average of Distance_in_km, ascending",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 1,
+                "label": "Average of Distance_in_km, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 1,
+                "label": "Average of Distance_in_km, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Average of Distance_in_km, descending"
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
         "facetDimension": [],
         "animationDimension": [],
         "genericMeasures": [
           {
-            "column": "Time_in_min",
+            "column": "Distance_in_km",
             "function": "AVG",
             "type": "NUMERICAL",
             "displayed": true,
@@ -142,8 +206,6 @@
             "useParenthesesForNegativeValues": false,
             "shouldFormatInPercentage": false,
             "hideTrailingZeros": true,
-            "prefix": "",
-            "suffix": "",
             "showValue": true,
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
@@ -217,7 +279,54 @@
             "uaColor": []
           }
         ],
-        "tooltipMeasures": [],
+        "tooltipMeasures": [
+          {
+            "column": "Distance_in_km",
+            "function": "AVG",
+            "type": "NUMERICAL",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "hideTrailingZeros": true,
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "valuesInChartDisplayOptions": {
+              "displayValues": true,
+              "textFormatting": {
+                "fontSize": 11,
+                "fontColor": "AUTO",
+                "hasBackground": false,
+                "backgroundColor": "#D9D9D9BF"
+              }
+            },
+            "colorRules": []
+          }
+        ],
         "boxplotBreakdownDim": [],
         "boxplotValue": [],
         "filters": [],
@@ -549,7 +658,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAtFJREFUeF7tnL9qG0EQxvfu3iIgy3aVyn1Kd7Gx0sbgLk3AbYhEUgUCNhbJMxgMfoAggbqAmxQpU7mTFPISBksbfHGQhGLtSCvP5JafWs3td/t9O380c7rM8UmagSzp3bE5h8CJHwIERuDEGUh8e3gwAifOQOLbw4MROHEGEt/eSh5ce9t5GctL7v334acX/dA6W+97OyEbyff9k70fErvUbFYSeKPZbWWZex5Fxmj8SiLwZqt76J17HYOV5fmHwen+VcwaVb0WgauqnPC+EVhIVFXNELiqygnvG4GFRFXVDIGnlNt803m6DiEHnxvX61hnHWsg8BSL9Xe9Z248Ookh1jt//vOscRGzxjqvRWAEnj9Pqf4O1vTgWvPLkzwvjqO8dexuhu2Dj4vWwIONPLgUOCsuowT27isCO+eknSx1D0Zg5zRblQh8H0/IwQ8HVmkVTYi+5xAPXpClycF/yCEHL1nKEaIJ0eEj8x/OgymyKLKCB5ci6y9FeDCNjruzQBVNFR0Mm1TRQYpmDaiiqaLDR4YcTA4mBwf8hE4WnSzmwcyDeaIjXFBMLGh00OgoGWBcyLgwHDgosiiyKLIosiiywrGSImueIzpZdLLoZNHJEkVPpkkimiZGTJOYJoWPDDmYHEwOJgeHIwXPRYs4mjEiB5ODw6eGHEwOJgeTg8ORghws4ogcLKSJgT8Dfwb+087CPxsWhA4G/gz8Gfgz8GfgL6yvSrMkiqx6s3O0zKb/aTv238QvBPe+iMHLiuKX5IXg5R/AR7fbMVh31w7bjeD7r8qnKl2++9hYK4Xo2Jviej0GEFiPaxMkBDahXQ8UgfW4NkFCYBPa9UARWI9rEyQENqFdDxSB9bg2QUJgE9r1QBFYj2sTJAQ2oV0PFIH1uDZBQmAT2vVAEViPaxMkBDahXQ8UgfW4NkFCYBPa9UARWI9rEyQENqFdDxSB9bg2QfoNvgIenNDJfDAAAAAASUVORK5CYII\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA2tJREFUeF7tnM9rU0EQx/fV/oRqMT0k1JDUCj0ErFQUMXhJLQRqRBpKvenVay9tAz1UELRV9KhXPVbwYKsn9Vzx4p9ggh6rBwuipnmSGKQg2c1Ls6+T5ZPrW2Z3v5+d2Zl5STzFx2kFPKd3x+YUgB0/BAAGsOMKOL49PBjAjivg+PbwYAA7roDj28ODAey4Ao5vryUPTi6/njLpUrw38840huf2FWgN8NLWQ6XUZKPl+crfLq1dLdhfPjOYFBAPOLm4lTdtoriee2Ea08zz+MLGQDPjPj+a/9HMOAljxAMeXX51y/f9643F8naKa1fm2iFmYnHzsud5Kzpb5a5fc1/u5nfaMV8YNgC8T2UA18VIhngH48EH83M8GA/+/wThwQe/g8eWNhOVin9S659e989P6zPbB/FhPPiQPLgKeE95T3XwPL+rAGDVmVk0gOtH29UkC8AAVoTo2iEgRGvv8VYyNLLo9mTRHZtknY1HSjfOj77UHZ7fZfVh/tJIyXTAuIMFlkk1wOfGElrAe5WbnQh4NTvxfKi/b1e3t3w6+sx0cDs6yXIZ8P3c5G5P95FBzcuPjdmL0cftANzf27vyZKrnvc5WJpMph34Hhwl4aKD3+2r2TI++YeA/mE3H3ppEb+ZlQ5iAC9OnS9HBvsaR0FcfZ9OxBecB385OHNXC89UdAJuO977npiw6bA8GsObCCMD131AAh3MHE6KVUtU7GA/Gg7mDg4RqQjQhOrRGByGaMkkpyqQgAVopQjQhmhBt8JlmetGUSZRJtCprjsQdzB1cVYCXDfVzQJJFkkWSRZLVnm900Oig0UGSFSzFotER1ld2qIOpg6mDqYODxmdFiCZEh/i9aLJosmiy6KBRmk4WnSw6WXSy6GSZfl1IHUwdTB1MHRw0w6IODu3XhYcWok8U3gzrzkVufCSSTcW/ms5O/sIx438+mua6loodnx5PfAtjruocufHhSDZ1Sru3duzr71xmHU1ztfQ/WSYxeS5HAQDLYWFlJQC2IqscowCWw8LKSgBsRVY5RgEsh4WVlQDYiqxyjAJYDgsrKwGwFVnlGAWwHBZWVgJgK7LKMQpgOSysrATAVmSVYxTAclhYWQmArcgqxyiA5bCwshIAW5FVjlEAy2FhZSUAtiKrHKMAlsPCykoAbEVWOUb/ALh0jJz6MhgBAAAAAElFTkSuQmCC",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -1056,6 +1165,7 @@
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "computeMode": "NORMAL",
         "xAxisMode": "NORMAL",
         "yAxisMode": "NORMAL",
         "pieOptions": {
