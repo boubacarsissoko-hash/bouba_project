@@ -615,8 +615,8 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 103,
-              "left": 15,
+              "top": 128,
+              "left": 16,
               "width": 6,
               "height": 6
             },
@@ -653,15 +653,15 @@
             "tileType": "INSIGHT",
             "box": {
               "top": 103,
-              "left": 21,
-              "width": 6,
-              "height": 6
+              "left": 15,
+              "width": 18,
+              "height": 13
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
               "showXAxis": true,
               "showYAxis": true,
-              "showLegend": false,
+              "showLegend": true,
               "showBrush": false,
               "inheritLegendPlacement": true,
               "legendPlacement": "OUTER_RIGHT",
@@ -678,6 +678,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Minutes spent in a year",
               "fontColor": "#000",
               "fontSize": 13
             },
