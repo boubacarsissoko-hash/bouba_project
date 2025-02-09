@@ -331,7 +331,7 @@
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "ML",
             "createdOn": 1728045878898,
             "createdBy": "boubacar.sissoko@dataiku.com",
