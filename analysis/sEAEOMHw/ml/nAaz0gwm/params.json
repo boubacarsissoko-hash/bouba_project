@@ -4103,7 +4103,7 @@
       }
     ]
   },
-  "name": "Predict Time_in_min",
+  "name": "Predict member_casual",
   "backendType": "PY_MEMORY",
   "maxConcurrentModelTraining": 2,
   "gpuConfig": {
