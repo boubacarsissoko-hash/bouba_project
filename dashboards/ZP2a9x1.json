@@ -71,6 +71,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Trip duration Classic vs electric bike",
               "fontColor": "#000",
               "fontSize": 13
             },
@@ -220,6 +221,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Traveled distance classic vs electric bike",
               "fontColor": "#000",
               "fontSize": 13
             },
