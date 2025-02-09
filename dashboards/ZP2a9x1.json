@@ -579,8 +579,8 @@
             "box": {
               "top": 91,
               "left": 15,
-              "width": 6,
-              "height": 6
+              "width": 17,
+              "height": 12
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
@@ -603,6 +603,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Minutes spent in a season by bike types",
               "fontColor": "#000",
               "fontSize": 13
             },
