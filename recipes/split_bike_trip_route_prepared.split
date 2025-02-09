@@ -29,7 +29,7 @@
   ],
   "computedColumns": [],
   "writeComputedColumnsInOutput": false,
-  "mode": "RANDOM",
+  "mode": "FILTERS",
   "centileTDigest": false,
   "valueSplits": [
     {
@@ -93,7 +93,18 @@
       "filter": {
         "uiData": {
           "mode": "\u0026\u0026",
-          "conditions": []
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "rules",
+          "conditions": [
+            {
+              "input": "Time_in_min",
+              "col": "Bike_type",
+              "$showList": false,
+              "num": 0,
+              "items": [],
+              "operator": "not empty string"
+            }
+          ]
         },
         "$status": {
           "schema": {
