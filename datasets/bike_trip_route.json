@@ -89,7 +89,7 @@
       {"name":"output_error_type","type":"string","maxLength":16777216},
       {"name":"output_error_raw","type":"string","maxLength":16777216}
     ],
-    "userModified": false
+    "userModified": true
   },
   "dkuProperties": [],
   "metrics": {
@@ -171,5 +171,8 @@
       "checks": []
     }
   },
-  "customFields": {}
+  "customFields": {},
+  "manualDataLineage": {
+    "columnRelationsPatch": []
+  }
 }
