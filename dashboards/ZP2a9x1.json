@@ -299,6 +299,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Bike usage on week end \u0026 weekdays",
               "fontColor": "#000",
               "fontSize": 13
             },
