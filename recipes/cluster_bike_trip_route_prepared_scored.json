@@ -29,7 +29,7 @@
       "items": [
         {
           "ref": "bike_trip_route_prepared_scored_clustered",
-          "appendMode": true
+          "appendMode": false
         }
       ]
     }
