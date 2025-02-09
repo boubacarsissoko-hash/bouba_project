@@ -141,6 +141,160 @@
         "appliesTo": "COLUMNS"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "VisualIfRule",
+      "params": {
+        "legacyPositioning": false,
+        "visualIfDesc": {
+          "elseIfThens": [
+            {
+              "filter": {
+                "uiData": {
+                  "mode": "\u0026\u0026",
+                  "conditions": [
+                    {
+                      "date": "2023-06-21",
+                      "input": "started_at_parsed",
+                      "col": "ride_id",
+                      "time2": "00:00",
+                      "num": 0.0,
+                      "time": "00:00",
+                      "date2": "2023-09-23",
+                      "operator": "\u003e\u003c [date]",
+                      "num2": 0.0
+                    }
+                  ]
+                },
+                "distinct": true,
+                "enabled": true
+              },
+              "actions": [
+                {
+                  "outputColumnName": "Season",
+                  "column": "ride_id",
+                  "formula": "",
+                  "value": "Summer",
+                  "operator": "ASSIGN_VALUE"
+                }
+              ]
+            },
+            {
+              "filter": {
+                "uiData": {
+                  "mode": "\u0026\u0026",
+                  "conditions": [
+                    {
+                      "date": "2023-09-23",
+                      "input": "started_at_parsed",
+                      "col": "ride_id",
+                      "time2": "00:00",
+                      "num": 0.0,
+                      "time": "00:00",
+                      "date2": "2023-12-22",
+                      "operator": "\u003e\u003c [date]",
+                      "num2": 0.0
+                    }
+                  ]
+                },
+                "distinct": true,
+                "enabled": true
+              },
+              "actions": [
+                {
+                  "outputColumnName": "Season",
+                  "column": "ride_id",
+                  "formula": "",
+                  "value": "Fall",
+                  "operator": "ASSIGN_VALUE"
+                }
+              ]
+            },
+            {
+              "filter": {
+                "uiData": {
+                  "mode": "\u0026\u0026",
+                  "conditions": [
+                    {
+                      "date": "2023-12-22",
+                      "input": "started_at_parsed",
+                      "col": "ride_id",
+                      "time2": "00:00",
+                      "num": 0.0,
+                      "time": "00:00",
+                      "date2": "2023-12-31",
+                      "operator": "\u003e\u003d [date]",
+                      "num2": 0.0
+                    }
+                  ]
+                },
+                "distinct": true,
+                "enabled": true
+              },
+              "actions": [
+                {
+                  "outputColumnName": "Season",
+                  "column": "ride_id",
+                  "formula": "",
+                  "value": "Winter",
+                  "operator": "ASSIGN_VALUE"
+                }
+              ]
+            }
+          ],
+          "elseActions": [],
+          "ifThen": {
+            "filter": {
+              "uiData": {
+                "mode": "\u0026\u0026",
+                "conditions": [
+                  {
+                    "date": "2023-03-20",
+                    "input": "started_at_parsed",
+                    "col": "Bike_type",
+                    "time2": "00:00",
+                    "num": 0.0,
+                    "time": "00:00",
+                    "date2": "2023-06-21",
+                    "items": [],
+                    "operator": "\u003e\u003c [date]",
+                    "num2": 0.0
+                  }
+                ]
+              },
+              "distinct": true,
+              "enabled": true
+            },
+            "actions": [
+              {
+                "outputColumnName": "Season",
+                "column": "ride_id",
+                "formula": "",
+                "value": "Spring",
+                "operator": "ASSIGN_VALUE"
+              }
+            ]
+          }
+        }
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "FillEmptyWithValue",
+      "params": {
+        "columns": [
+          "Season"
+        ],
+        "appliesTo": "SINGLE_COLUMN",
+        "value": "Winter"
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -185,6 +339,7 @@
     "start_lat": 141,
     "output_error_message": 165,
     "end_station_id": 134,
+    "Season": 100,
     "weekday_rank": 105,
     "Distance": 134,
     "ride_id": 127,
