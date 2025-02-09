@@ -3472,8 +3472,7 @@
           "directed_edges": true,
           "advanced_parameters": false,
           "numerical_colors": false,
-          "dataset": "bike_trip_route_prepared_scored_clustered",
-          "source": "member_casual"
+          "dataset": "bike_trip_route_prepared_scored_clustered"
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
