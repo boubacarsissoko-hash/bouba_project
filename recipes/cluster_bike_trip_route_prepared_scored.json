@@ -18,7 +18,7 @@
     "main": {
       "items": [
         {
-          "ref": "bike_trip_route_prepared_scored",
+          "ref": "bike_trip_route_splited",
           "deps": []
         }
       ]
