@@ -1,11 +1,62 @@
 {
   "displayName": "Compare 2 models from Predict member_casual",
   "modelTaskType": "REGRESSION",
-  "comparedModels": [],
+  "comparedModels": [
+    {
+      "smartId": "A-*-sEAEOMHw-nAaz0gwm-s1-pp1-m1",
+      "isSelected": true,
+      "color": "#1f77b4",
+      "isChampion": false
+    },
+    {
+      "smartId": "A-*-sEAEOMHw-nAaz0gwm-s1-pp2-m1",
+      "isSelected": true,
+      "color": "#ff7f0e",
+      "isChampion": false
+    }
+  ],
   "displayParams": {
-    "pinnedMetrics": [],
+    "displayedMetrics": [
+      "EVS",
+      "MAPE",
+      "MAE",
+      "MSE",
+      "RMSE",
+      "RMSLE",
+      "R2",
+      "PEARSON"
+    ],
+    "allAvailableMetrics": [
+      "EVS",
+      "MAPE",
+      "MAE",
+      "MSE",
+      "RMSE",
+      "RMSLE",
+      "R2",
+      "PEARSON",
+      "DATA_DRIFT",
+      "DATA_DRIFT_PVALUE",
+      "MIN_KS",
+      "MIN_CHISQUARE",
+      "MAX_PSI",
+      "PREDICTION_DRIFT_PSI",
+      "PREDICTION_DRIFT_KS"
+    ],
+    "predictionType": "REGRESSION",
+    "pinnedMetrics": [
+      "R2"
+    ],
+    "xLabel": "model:date",
     "yLabels": [],
     "alsoDisplayedLabels": [],
+    "barLabels": [
+      "evaluation:date",
+      "model:name",
+      "evaluationDataset:dataset-name"
+    ],
+    "graphStyle": "BAR",
+    "sortColumn": "",
     "sortDescending": false,
     "showConfidenceIntervals": true,
     "disabledMERunIds": []
