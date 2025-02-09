@@ -73,55 +73,155 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "scatter_multiple_pairs",
+        "type": "grouped_columns",
         "variant": "normal",
-        "name": "cluster_labels vs prediction",
+        "name": "Count distinct of Bike_type by Speed and weekdays",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
-        "genericDimension0": [],
-        "genericDimension1": [],
+        "genericDimension0": [
+          {
+            "column": "Speed",
+            "type": "NUMERICAL",
+            "numParams": {
+              "mode": "FIXED_SIZE",
+              "nbBins": 10,
+              "binSize": 100,
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 100,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count distinct of Bike_type, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count distinct of Bike_type, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
+        "genericDimension1": [
+          {
+            "column": "weekdays",
+            "type": "ALPHANUM",
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 20,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count distinct of Bike_type, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count distinct of Bike_type, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
         "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [],
+        "genericMeasures": [
+          {
+            "column": "Bike_type",
+            "function": "COUNTD",
+            "type": "ALPHANUM",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "hideTrailingZeros": true,
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "valuesInChartDisplayOptions": {
+              "displayValues": true,
+              "textFormatting": {
+                "fontSize": 11,
+                "fontColor": "AUTO",
+                "hasBackground": false,
+                "backgroundColor": "#D9D9D9BF"
+              }
+            },
+            "colorRules": []
+          }
+        ],
         "xDimension": [],
         "yDimension": [],
         "uaXDimension": [],
         "uaYDimension": [],
-        "uaDimensionPair": [
-          {
-            "id": "X:cluster_labels/Y:prediction_1",
-            "uaXDimension": [
-              {
-                "column": "cluster_labels",
-                "type": "ALPHANUM",
-                "treatAsAlphanum": false,
-                "sortBy": "NATURAL",
-                "sortAscending": false,
-                "isA": "ua",
-                "multiplier": "Auto",
-                "digitGrouping": "DEFAULT",
-                "useParenthesesForNegativeValues": false,
-                "shouldFormatInPercentage": false,
-                "hideTrailingZeros": true
-              }
-            ],
-            "uaYDimension": [
-              {
-                "column": "prediction",
-                "type": "NUMERICAL",
-                "treatAsAlphanum": false,
-                "sortBy": "NATURAL",
-                "sortAscending": false,
-                "isA": "ua",
-                "multiplier": "Auto",
-                "digitGrouping": "DEFAULT",
-                "useParenthesesForNegativeValues": false,
-                "shouldFormatInPercentage": false,
-                "hideTrailingZeros": true
-              }
-            ]
-          }
-        ],
+        "uaDimensionPair": [],
         "uaSize": [],
         "uaColor": [],
         "uaShape": [],
@@ -286,44 +386,6 @@
             },
             "isLogScale": false,
             "includeZero": true
-          },
-          {
-            "id": "X:cluster_labels/Y:prediction_1",
-            "displayAxis": true,
-            "showAxisTitle": true,
-            "axisTitleFormatting": {
-              "fontSize": 15,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "axisValuesFormatting": {
-              "numberFormatting": {
-                "multiplier": "Auto",
-                "hideTrailingZeros": true,
-                "digitGrouping": "DEFAULT",
-                "useParenthesesForNegativeValues": false,
-                "shouldFormatInPercentage": false,
-                "prefix": "",
-                "suffix": ""
-              },
-              "axisTicksFormatting": {
-                "fontSize": 12,
-                "fontColor": "#333",
-                "hasBackground": false
-              }
-            },
-            "ticksConfig": {
-              "mode": "INTERVAL"
-            },
-            "customExtent": {
-              "editMode": "AUTO",
-              "manualExtent": [
-                null,
-                null
-              ]
-            },
-            "isLogScale": false,
-            "includeZero": true
           }
         ],
         "radialAxisFormatting": {
@@ -378,7 +440,7 @@
           "heatDensityMapRadius": 0.5,
           "singleColor": "#2678B1",
           "transparency": 0.9,
-          "colorPalette": "ryg1",
+          "colorPalette": "default",
           "customPalette": {
             "id": "__dku_custom__",
             "name": "Custom Palette",
@@ -539,7 +601,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAABKpJREFUeF7tnD1oFUEQx+9p/CwiioIo3mpraSEIFkYFIbcHNkkhdoJWNoq3iggBEd0TbawU7MQiaYTbCwhqLATBwtJW94IiKJFY+G0iWkbNrHv35mbPSbs785/5/3Yud/de0ov4p9MO9DrdHTcXMeCOHwIGzIA77kDH2+MJZsAddyDg9oQyU1bLocVa4AkOGLBL6QzYxaUFe1wmxyNtX0JAwEKZGavlur6oB5o0VuXdSicHQijfBTB4nQ+h0SZr3HSyWP/qSvq2yZz9ygUC7pdwyHmFKg9ZndwOoYdgAG88M7nh9cXhNyGYSqnGYADHp8xIdVlOUDKv7VpcbvaCAdy2maHqM+BQyTnWzYAdjQp1GwP2ILfu+OTgzLXh9x6h6CEM2MPyLao8Ma2Tqx6h6CEMGN1yXEEGjOs3uhoDRrccV5ABe/i9JSsmp/N02CMUPYQBo1uOK8iAcf1GV4MBz8/3ol5vHr0yFmzEARCwywvtRioJKElInjDggA6WT6kgYJ+kXY+hMsFCmQtWy7OL+c2APU5jnBW3qjw97BHaaIhQ5p3Vci0DbtTWKKIywS5t8QS7uLRwz8j48mhi9ItPKHYMCDik04plnsjMC5vLrVh6dXRAwHFWTFR5OlJHpIlYkZkjNpc3m8j1P+UAAZMxY2xqIBob+kahnliV9yud7KNQC1QDCJgv0ZCFtNdBwLTL5+ogBxgw5NAf1mNV3ql0ctAjFD2EAaNbjivIgD38Fso8sFru9QhtNGStGl/zTo/O1nqTxTdZv9snlPlqtVzWKC2PZC5swAmOlXlWabndQ7/REJdmGhVcJFmsyieVTnZi6dXRAQELVTy1Ot1RR6RrsUKVV6xOTobQFwg4VsWbSqcbQmgGrcY9YwPRwzESL12gnkHAQpk5q+USKNH/tB5n5l6Vy/0h9AwCDqEJrvHvDjDgjp8OELDIzJDN5VTHfehsezBgh/+m1ll3/tJYnJnxKpejIfQNAo6z8lGVJ7tDaAarRqGK81an57D06uiAgF2+2FWngBBjhSq+W50uDaF2F8AkHpM2nyl2vbyYPqZgqlDlrNXJGgq1QDW4AKby3vWj1XIV1BDGepyZ51Uut2Fo1dWAAWfFN5unA3WFascfvb4sunHsa+08DSQQqpyzOgni5Q8MWJl5qyW4rwHfFk0hMlPaXCb91nHJLzLzyeZypcvetveA4Kh8iiOU+WC1XN22YT/1xenylL2UXKZQC1SDC2DwzyMgkSbWY1VklU7zJnLVzSEy88XmcnndPBjxLoBpXKKVeW+1HMQwBdIQRH5tQXX+XIcBZ2bO5u1/mhQr873SksSzZ7cAEzmtQpnPVssVLqe233sEkUPv0ic8wWQA03k04Ql2OVr/uIeSqZRqgWwMaIJpPI//ekwiclWD4LrdZBFphpKplGqBIPMEQw79YZ0Be5gGhVAylVItkG88wZBDPMEeDnmEUJoaSrVAVvIEQw7xBHs45BFCaWoo1QJZyRMMOUR4gl0OGgMOGjD85T8GHDBgl9IZsItLC/a4XBo90vYlBATcF1VOiuYAA0azuh0hBtyO72iqDBjN6naEGHA7vqOpMmA0q9sR+gEvxedgXoJjjQAAAABJRU5ErkJggg\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA4ZJREFUeF7tnL1rU1EYxt/bQmq1Q4YqNX6k2MRL29wSbFoo+DFocSgO4qzoH6AUrIo4aLtY7D+gDradnGrB+DGpdLAOKg1WUkOkjVJsKgGtTqY0R65ikaDhRM45rxyeTBkO57nv7/c+yRLiEF5WE3Csng7DEQRbvgQQDMGWE7B8PDQYgi0nYPl4aDAEW07A8vHQYAi2nIDl46HBEGw5AcvHq6rB4Qv3Hjdu2hC81Nte8uaGlyK5sa3UdXylGNgY7Fx6ILyQW9gf6W7sPJP82JAtbKlbLR5smZ9fsZzhfz3evwk+FGvy3lx9GcmNdlLXiblvdfUtiQ8PA17IfXUg2t2x53Qy1ZAtxOtWi60QzOsfgnn5a0+HYO2IeQMgmJe/9nQI1o6YNwCCeflrT4dg7Yh5AyCYl7/2dAjWjpg3AIJ5+WtPh2DtiHkDIJiXv/Z0CNaOmDcAgnn5a0+HYO2IeQMgmJe/9nQI1o6YNwCCeflrT4dg7Yh5AyCYl7/2dAjWjpg3AIJ5+WtPZxV8Z3p5asfy3WIiNRAgUbrlDH0d98a8KSIqzp6c7U27rf0kxFFRqulvf5ueqURDXA42E4lxIvHEGfxyRTu5PwSEB5I9Tq0zTELczl07cp3jGcozWQVPPsu/355PZhIzZ9uJxEVfcGws9sIh59O6YBLnxVpNn5RgUZomh25yCqZaZ8IRYgiCiQiC9XccDVbI2P+IRoN/A4oGK9yuv1yFBitkjAaXwUSDFW4XGqwfJhqMBuvfsrIEfAcrRI4Go8EK10nuKjRYjpPUKTQYDZZaFJWH0GCFNNFgNFjhOsldhQbLcZI6hQajwVKLovIQGqyQJhqMBitcJ7mr0GA5TlKn0GA0WGpRVB5CgxXSRIPRYIXrJHdVVQ1uPnc/vrdlc9MxL5Rvy4y4u9+NZyjc4y6GIguHlx4V9+1KuB07Y5nIjefutolUpn5tbaHSn5FOPl2Mr99DRM7g51TbaFvcf/T0qXTqdTT6473/imWzqUoj/fzZLAX9M/49cuOrPeXz+XVjbqSP5RnKJ6pKsFocuM0EAQg2QZkxA4IZ4ZuIhmATlBkzIJgRvoloCDZBmTEDghnhm4iGYBOUGTMgmBG+iWgINkGZMQOCGeGbiIZgE5QZMyCYEb6JaAg2QZkxA4IZ4ZuIhmATlBkzIJgRvoloCDZBmTEDghnhm4iGYBOUGTO+A3auwrq+PVGvAAAAAElFTkSuQmCC",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -595,8 +657,7 @@
           "horizontal": {
             "show": true,
             "displayAxis": {
-              "type": "CUSTOM_Y_AXIS",
-              "axisId": "X:cluster_labels/Y:prediction_1"
+              "type": "LEFT_Y_AXIS"
             },
             "lineFormatting": {
               "type": "FILLED",
