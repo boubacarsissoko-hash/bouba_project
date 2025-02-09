@@ -1,8 +1,8 @@
 {
   "taskType": "PREDICTION",
-  "predictionType": "REGRESSION",
+  "predictionType": "BINARY_CLASSIFICATION",
   "weight": {
-    "weightMethod": "NO_WEIGHTING"
+    "weightMethod": "CLASS_WEIGHT"
   },
   "time": {
     "enabled": false,
@@ -46,7 +46,18 @@
     },
     "preprocessingFitSampleRatio": 1.0,
     "preprocessingFitSampleSeed": 1337,
-    "target_remapping": [],
+    "target_remapping": [
+      {
+        "sourceValue": "member",
+        "mappedValue": 0,
+        "sampleFreq": 8116
+      },
+      {
+        "sourceValue": "casual",
+        "mappedValue": 1,
+        "sampleFreq": 1882
+      }
+    ],
     "per_feature": {
       "Distance_in_km": {
         "generate_derivative": false,
@@ -374,14 +385,18 @@
       },
       "Time_in_min": {
         "generate_derivative": false,
+        "numerical_handling": "REGULAR",
+        "missing_handling": "IMPUTE",
+        "missing_impute_with": "MEAN",
         "impute_constant_value": 0.0,
         "keep_regular": false,
+        "rescaling": "AVGSTD",
         "monotonic": "NONE",
         "quantile_bin_nb_bins": 4,
         "binarize_threshold_mode": "MEDIAN",
         "binarize_constant_threshold": 0.0,
         "datetime_cyclical_periods": [],
-        "role": "TARGET",
+        "role": "INPUT",
         "type": "NUMERIC",
         "state": {
           "userModified": false,
@@ -676,7 +691,7 @@
         "binarize_threshold_mode": "MEDIAN",
         "binarize_constant_threshold": 0.0,
         "datetime_cyclical_periods": [],
-        "role": "REJECT",
+        "role": "INPUT",
         "type": "NUMERIC",
         "state": {
           "userModified": false,
@@ -688,9 +703,6 @@
         "sendToInput": "main"
       },
       "member_casual": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
         "dummy_clip": "MAX_NB_CATEGORIES",
         "cumulative_proportion": 0.95,
         "min_samples": 10,
@@ -698,7 +710,7 @@
         "max_cat_safety": 200,
         "nb_bins_hashing": 1048576,
         "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
+        "dummy_drop": "NONE",
         "impact_method": "M_ESTIMATOR",
         "impact_m": 10,
         "impact_kfold": true,
@@ -711,7 +723,7 @@
         "frequency_default_mode": "EXPLICIT",
         "frequency_default_value": 0.0,
         "frequency_normalized": true,
-        "role": "INPUT",
+        "role": "TARGET",
         "type": "CATEGORY",
         "state": {
           "userModified": false,
@@ -808,8 +820,7 @@
           "min": 1
         },
         "values": [
-          6,
-          14
+          8
         ],
         "range": {
           "min": 10,
@@ -825,7 +836,7 @@
           "min": 1
         },
         "values": [
-          9
+          1
         ],
         "range": {
           "min": 1,
@@ -869,7 +880,7 @@
         }
       },
       "allow_sparse_matrices": false,
-      "enabled": true
+      "enabled": false
     },
     "random_forest_classification": {
       "n_estimators": {
@@ -884,6 +895,94 @@
         "range": {
           "min": 80,
           "max": 200,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "n_jobs": 4,
+      "max_tree_depth": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          6,
+          14
+        ],
+        "range": {
+          "min": 6,
+          "max": 20,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "min_samples_leaf": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          1
+        ],
+        "range": {
+          "min": 1,
+          "max": 20,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "selection_mode": "sqrt",
+      "max_features": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          5
+        ],
+        "range": {
+          "min": 1,
+          "max": 20,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "max_feature_prop": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1.0E-23,
+          "max": 1.0
+        },
+        "values": [
+          0.3
+        ],
+        "range": {
+          "min": 0.1,
+          "max": 0.7,
+          "nbValues": 3,
+          "scaling": "LINEAR"
+        }
+      },
+      "allow_sparse_matrices": false,
+      "enabled": true
+    },
+    "extra_trees": {
+      "n_estimators": {
+        "gridMode": "EXPLICIT",
+        "randomMode": "RANGE",
+        "limit": {
+          "min": 1
+        },
+        "values": [
+          100
+        ],
+        "range": {
+          "min": 50,
+          "max": 150,
           "nbValues": 3,
           "scaling": "LINEAR"
         }
@@ -947,93 +1046,6 @@
         },
         "values": [
           0.3
-        ],
-        "range": {
-          "min": 0.1,
-          "max": 0.7,
-          "nbValues": 3,
-          "scaling": "LINEAR"
-        }
-      },
-      "allow_sparse_matrices": false,
-      "enabled": false
-    },
-    "extra_trees": {
-      "n_estimators": {
-        "gridMode": "EXPLICIT",
-        "randomMode": "RANGE",
-        "limit": {
-          "min": 1
-        },
-        "values": [
-          100
-        ],
-        "range": {
-          "min": 50,
-          "max": 150,
-          "nbValues": 3,
-          "scaling": "LINEAR"
-        }
-      },
-      "n_jobs": 4,
-      "max_tree_depth": {
-        "gridMode": "EXPLICIT",
-        "randomMode": "RANGE",
-        "limit": {
-          "min": 1
-        },
-        "values": [
-          8
-        ],
-        "range": {
-          "min": 6,
-          "max": 20,
-          "nbValues": 3,
-          "scaling": "LINEAR"
-        }
-      },
-      "min_samples_leaf": {
-        "gridMode": "EXPLICIT",
-        "randomMode": "RANGE",
-        "limit": {
-          "min": 1
-        },
-        "values": [
-          1
-        ],
-        "range": {
-          "min": 1,
-          "max": 20,
-          "nbValues": 3,
-          "scaling": "LINEAR"
-        }
-      },
-      "selection_mode": "prop",
-      "max_features": {
-        "gridMode": "EXPLICIT",
-        "randomMode": "RANGE",
-        "limit": {
-          "min": 1
-        },
-        "values": [
-          5
-        ],
-        "range": {
-          "min": 1,
-          "max": 20,
-          "nbValues": 3,
-          "scaling": "LINEAR"
-        }
-      },
-      "max_feature_prop": {
-        "gridMode": "EXPLICIT",
-        "randomMode": "RANGE",
-        "limit": {
-          "min": 1.0E-23,
-          "max": 1.0
-        },
-        "values": [
-          1.0
         ],
         "range": {
           "min": 0.1,
@@ -1404,7 +1416,7 @@
           "scaling": "LOGARITHMIC"
         }
       },
-      "enabled": true
+      "enabled": false
     },
     "lasso_regression": {
       "alphaMode": "AUTO_CV",
@@ -1600,7 +1612,7 @@
         }
       },
       "n_jobs": 2,
-      "enabled": false
+      "enabled": true
     },
     "neural_network": {
       "layer_sizes": {
@@ -2153,7 +2165,7 @@
           0.2
         ],
         "range": {
-          "min": 0.01,
+          "min": 0.1,
           "max": 0.5,
           "nbValues": 3,
           "scaling": "LINEAR"
@@ -2170,7 +2182,7 @@
         ],
         "range": {
           "min": 0.0,
-          "max": 0.4,
+          "max": 1.0,
           "nbValues": 3,
           "scaling": "LINEAR"
         }
@@ -2777,11 +2789,11 @@
     },
     "custom_python": [],
     "plugin_python": {
-      "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_regression": {
+      "CustomPyPredAlgo_generalized-linear-models_generalized-linear-models_binary-classification": {
         "pluginId": "generalized-linear-models",
         "pluginVersion": "1.1.1",
-        "elementId": "generalized-linear-models_regression",
-        "name": "Generalized Linear Model Regression",
+        "elementId": "generalized-linear-models_binary-classification",
+        "name": "Generalized Linear Model Classification",
         "params": {
           "penalty": [
             0.01
@@ -2789,17 +2801,8 @@
           "l1_ratio": [
             0.5
           ],
-          "family_name": "gaussian",
+          "family_name": "binomial",
           "binomial_link": "logit",
-          "gamma_link": "inverse_power",
-          "gaussian_link": "identity",
-          "inverse_gaussian_link": "inverse_squared",
-          "poisson_link": "log",
-          "negative_binomial_link": "log",
-          "tweedie_link": "log",
-          "alpha": 1,
-          "power": 1,
-          "var_power": 1,
           "offset_mode": "BASIC"
         },
         "supportsSampleWeights": false,
@@ -3971,7 +3974,7 @@
       "randomized": true,
       "seed": 1337,
       "nIter": 0,
-      "nIterRandom": 3,
+      "nIterRandom": 5,
       "timeout": 0,
       "nJobs": 4,
       "distributed": false,
@@ -3981,8 +3984,9 @@
     },
     "metrics": {
       "customMetrics": [],
-      "evaluationMetric": "R2",
+      "evaluationMetric": "ROC_AUC",
       "classAveragingMethod": "MACRO",
+      "thresholdOptimizationMetric": "F1",
       "costMatrixWeights": {
         "tpGain": 1.0,
         "tnGain": 0.0,
@@ -3996,7 +4000,7 @@
     "custom_mllib": [],
     "max_ensemble_nodes_serialized": 6000
   },
-  "targetVariable": "Time_in_min",
+  "targetVariable": "member_casual",
   "splitParams": {
     "ttPolicy": "SPLIT_SINGLE_DATASET",
     "ssdSplitMode": "RANDOM",
