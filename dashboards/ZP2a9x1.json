@@ -655,7 +655,7 @@
             "box": {
               "top": 116,
               "left": 0,
-              "width": 18,
+              "width": 17,
               "height": 11
             },
             "clickAction": "DO_NOTHING",
@@ -730,9 +730,9 @@
             "tileType": "INSIGHT",
             "box": {
               "top": 116,
-              "left": 18,
-              "width": 6,
-              "height": 6
+              "left": 17,
+              "width": 16,
+              "height": 11
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
@@ -755,6 +755,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Number of km per month",
               "fontColor": "#000",
               "fontSize": 13
             },
