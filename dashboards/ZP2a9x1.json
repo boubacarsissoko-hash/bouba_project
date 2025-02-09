@@ -371,7 +371,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
-              "title": "Clustering Bike Trip Route",
+              "title": "Clustering Bike Trip Route by itineraries",
               "fontColor": "#000",
               "fontSize": 13
             },
