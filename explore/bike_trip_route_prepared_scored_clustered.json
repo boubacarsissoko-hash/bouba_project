@@ -3078,12 +3078,12 @@
       "def": {
         "type": "stacked_bars",
         "variant": "normal",
-        "name": "Avg of start_station_id by ride_id",
+        "name": "Avg of Distance_in_km by start_station_name",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "ride_id",
+            "column": "start_station_name",
             "type": "ALPHANUM",
             "numParams": {
               "emptyBinsMode": "ZEROS"
@@ -3103,19 +3103,19 @@
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Average of start_station_id, descending"
+                "label": "Average of Distance_in_km, descending"
               },
               {
                 "type": "AGGREGATION",
                 "measureIdx": 0,
-                "label": "Average of start_station_id, ascending",
+                "label": "Average of Distance_in_km, ascending",
                 "sortAscending": true
               }
             ],
             "sort": {
               "type": "AGGREGATION",
               "measureIdx": 0,
-              "label": "Average of start_station_id, descending"
+              "label": "Average of Distance_in_km, descending"
             },
             "multiplier": "Auto",
             "hideTrailingZeros": true,
@@ -3129,7 +3129,7 @@
         "animationDimension": [],
         "genericMeasures": [
           {
-            "column": "start_station_id",
+            "column": "Distance_in_km",
             "function": "AVG",
             "type": "NUMERICAL",
             "displayed": true,
@@ -3547,7 +3547,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA29JREFUeF7tnT9rFFEUxe99u/FbBKN+DLVVyIzaGQUbtbNLQJNC22UnCZgy/ilSCSn9EwwoYidYCSmsJLOzldoYEZuw82SjgWzAbt65j3lnP8A9757fvW923l7eqgT+nLz36rYXOR9YhuH/OeC6ulb2sk+HhmhoZ8aAReVGaB3G/+uAdnSegFtcDXDAM0tb83XtT7TY06hS63RHG7u9K1+5RUeFpZnFeJHvVZFfPRqNz+BmvI0iigng6btb81Fkn8gihivZQ3ZwS2GbdDBfk3DVZAfYySlcmmkrDfr5fYst+lratqOy1+GgyG5ZAOZJFoSx7poA9irsYABgFbsOPg3IL3kJ7+VntZwX3KJbWgreyzYBtxTuOC0TwDM8yYKWVMmTLKjfUDFVt172Zzf5DIbajhOzAbz4ckFdp4tLM2Gl2u+VRfaIHdzSGrDpYM5kwcrJDLBXOQfLMmEhp27b5EsWx2YxVeece20CmGOzGMBmWzQBtxjw+CSrdjqFSTFxlbr+Ua3kj/ma1NI64BbdUrCHaZkA5tgstqo4Nov1G6pm0sEcm8UxtgPMsVkIZRW3Y3XQwaE7AGJV99QKMMdmMYBtfvDn2CyArog4ww7m2CyAsYp+LIvsOU+yAGZbSKjoGgFbOA/SNAHMsVkQXRGpvd+pVvO33KJxnkOVuqOpuS+rF78RMNR2nJgNYI7Nwgh39jsb7GCY3VghL7JfFfmF46q8RgnLIZiaKWCOzQbjOhG4KvKbJh3sHW+bDY1YvfweFPkdE8CcqgyN9yD+ZwKG+GwmYgP44CRLedssAnt57H6OsSa/RSOcx2jYdDBnsjB0zZ7B00sveNssiPGwf3nipllu0SDjQTLcokFGW8lYAtYZq6xT0h0U2QOrg47rKRltlOu7QZH3rABzbDY89TdmgL3KXPj80lZQkfd2gMWfSdv+8Nmr6i8zwPyxITxgEbHbogm4xYDHf20HSY8iUvYn/zOJJ1ktKgpV3Sz72Tpfk1oE9WgqdoAXtxa8HyV5jZIX3UPW03D5EjsYZbgX96wqZp+g9P6nwx/8AxFIDLCeDeRjtGG96IckOjhaAoksLPgWnYiP0aZJwNGiaWZhBNyMj9FGIeBo0TSzMAJuxsdooxBwtGiaWRgBN+NjtFEIOFo0zSyMgJvxMdooBBwtmmYW9gdfwH5gTC1sBAAAAABJRU5ErkJggg\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAABCNJREFUeF7tncFrE0EUxmcSFWPBiwr10CR/hP+AggrubnIRPAqCXsWDSYoILdaSTYOeRPFgWxAR8WJNRA+FHhREUMGr1O5uq2KhqBW8tLsjgRRLmzS7k8l2ZvL12jdv33y/+d62ycuGEsl+0oXalGQlKVUODYJRt5pb2CiaylZ9ulB7Rik5KFtdytTjBxcAWBlaHIUqALjIsa2+XZLc42+7pS2M53+gRWtwJBgjq17FzO+0FdyDFQatJOChq/UrCmseb+mUzS9WzBk4OF7ZY7oae+ra1p1OF0OL7qSQtL9XFHCmVBuTVlOZCmPsu8oOPiCTljLUspZi+W8j1t+otaBFR1Vsl+LXUszQBjChBA7ecpDWdXFwpli7uUsmkeKyrm1eE1kIWrRINbvPxVzbPNF9mv8ZAFikmt3n0h9wtk9fyfID/3UiQXx3Iveh+3MCB4vUUEgud//ASTJ6fF1Isk1J0KJFK8qZr28AZ4dfFDg1UnqZsy91Cw5WGmH74v2AXVqasD73Ynto0b1QNWLO/gJcrE1G1Ef58CBg4/3kYK3HZo/8Grz4/v6xtbhOJVp0XEo3r3P45+ApANZ4LhqAi/r+m5Tw/XeHVo++gYM1dbDv+5eXqvlPcd4VcA+OUW0AJoRoNzZL2fzGGWKB78DBGn34jBLyxLHNuzE2iW2XQovuofoA3EJcncZmKSNf4eAtkJufD9Zh6O6Va5vVHjaIUKnRokPJxBVUB+AWujUcrMPYLCUEDm7lCx3GZkWPvnL1j+YitOhu1GuxlhH6x7ONnOC03OkAmFu61gsBuIOgOozNOhPGbcHnhjsdHMwtXTsHs7eebQ0LTsudDoC5pQNgLumUHptlbLWxaads3OPafA8WwcGCRGWMTHkVc1pQOmFpAFiQlAAcUsi0qmOzjMzBwSEgp0tqPm02Qehjp2y8DLHFWEPQogXJTSm1ATiEmKo+ThiAQ8BthGQLNSWfNpsM9k7OV08vh9xmbGFo0UKkpiuubZwVkkpwEgAWIigAh5ZxqDSj5NNmF8s5ad5g2Cw2HBz66LUPZIQse7Z5TkAq4SkAWICkABxBxEyxfiNCuDShrm1cl6aYTYXI6uABGcVqVxOl9KFTNqT84LqsgJX63iRK6TQAh7Rkc2w2FTJcirAEpY8AOCSKdOH5eMhQGcJmvYo1K0MhbW8fshWn0mvRjLExAI54ggA4omAdwqX7IytbUuN7kxihcw1t3fKZj2KRiM0mHWA1HMxWXNuS8s2FrccDgLkMA8BcsjUWpQszXO8HM0J/c1+UY+FixZJmNHan8rVwcJKw819sy+PgpP0SANYcsXSAM8X6g6iaJ0kwAge3Vk06wFHhIn5nBQBY8xMCwACsuQKabw8OBmDNFdB8e3AwAGuugObbg4MBWHMFNN8eHKw54H9bBadg/85nFwAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
