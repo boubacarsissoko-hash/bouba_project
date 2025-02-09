@@ -4246,7 +4246,9 @@
           "columnType": "ALPHANUM",
           "currentMode": "ALPHANUM",
           "sort": "count",
-          "selectedValues": {}
+          "selectedValues": {
+            "casual": true
+          }
         },
         "alphanumFilter": {
           "type": "alphanum",
