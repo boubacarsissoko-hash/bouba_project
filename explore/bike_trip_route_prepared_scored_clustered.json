@@ -3076,17 +3076,105 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "webapp",
+        "type": "stacked_bars",
         "variant": "normal",
-        "webAppType": "webapp_graph-analytics_graph-chart",
-        "name": "Graph chart",
+        "name": "Avg of start_station_id by ride_id",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
-        "genericDimension0": [],
+        "genericDimension0": [
+          {
+            "column": "ride_id",
+            "type": "ALPHANUM",
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 20,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Average of start_station_id, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Average of start_station_id, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Average of start_station_id, descending"
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
         "genericDimension1": [],
         "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [],
+        "genericMeasures": [
+          {
+            "column": "start_station_id",
+            "function": "AVG",
+            "type": "NUMERICAL",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "hideTrailingZeros": true,
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "valuesInChartDisplayOptions": {
+              "displayValues": true,
+              "textFormatting": {
+                "fontSize": 11,
+                "fontColor": "AUTO",
+                "hasBackground": false,
+                "backgroundColor": "#D9D9D9BF"
+              }
+            },
+            "colorRules": []
+          }
+        ],
         "xDimension": [],
         "yDimension": [],
         "uaXDimension": [],
@@ -3459,7 +3547,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA0ZJREFUeF7tnMFVGzEQhiXTR0IHcQs5Qw/QAoc8KCG8HGgh7gGf04LTAaEPrLzRs3iLs4uQotH+nv05wXo1nplv/pGsxfKOP6Yz4E1Hx+AcARsvAgImYOMZMB4eFUzAxjNgPDwqmICNZ8B4eFQwARvPgPHwqhV8/m27ltw8/bjYGc/RSYdXDfjz7eOv4Nzu+f7y5qQzYNz5KsCi3v0qXEluVnu/oYpxq6QO8N32Oob04nYCmio2Cvjp+8VPadV/7i+/4oa4bM+qFPzp9vEhqVZ+Z5vGLaIqwEPVpvmYbRoTcjHgMaBs05hwxatywIcFlsy/KSy2aeOA2aYNAZ5S63DhhRvu8jwrbtFT8y3bNGbxFAF+rxXHvekztx7OzZghL8urMsAjC6yULs7DmIXTDLCExzaNB7kIcA5g7nW88O17VAQ4t6HBNo1XME0BS3i5IsBLgW2PigCLQnPPftmmsQqmCPBHXGeb/kiW+t1DwP1yPcs7NQfMj0uzcJx8UwLG4tHcGxXAnIebc6o2qAKYbbqaR/OBaoCp4uasqgyqAeamRxWP5oNUAXPTozmvYoOqgNmmi3k0H6AKmIut5ryKDaoDpoqLmTQdoA44Lbb83t/kHlQ0jYzGYga6AKaK56u2LoA5Fy8AsKg4rMIDv4nYF3Y3BUtY53fb630IX/hFtX6QuwJ+bdXe/+b/T/eB3B1watXe+w0h60PuDji26sN8TMhGAaew4l4127Uq5VkUPIxIFl4hhCuqWYfz7IDT6pqQDQNOoQ3VLNe4CPt/6BAKPg5DQMs1qtoo4Kk5mqouBw6p4LEwhqqOT0m83xB4HvjJAJ5q47L16Z1bJ+Bv7ntx8STcJT+mPFnA/wA/HCFxfD0VQLouJ+SO1b18Hn9XD4diyWum/I5cAaajm5Pl3P1DD8wALknrccLi2DMXz7/O/UjBpHukKIZ/58Zqvz52pOQiAWsnGsk+ASPRUPCFgBWSimSSgJFoKPhCwApJRTJJwEg0FHwhYIWkIpkkYCQaCr4QsEJSkUwSMBINBV8IWCGpSCYJGImGgi8ErJBUJJMEjERDwRcCVkgqkkkCRqKh4AsBKyQVySQBI9FQ8IWAFZKKZJKAkWgo+PIXmBGCYJrilD4AAAAASUVORK5CYII\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA29JREFUeF7tnT9rFFEUxe99u/FbBKN+DLVVyIzaGQUbtbNLQJNC22UnCZgy/ilSCSn9EwwoYidYCSmsJLOzldoYEZuw82SjgWzAbt65j3lnP8A9757fvW923l7eqgT+nLz36rYXOR9YhuH/OeC6ulb2sk+HhmhoZ8aAReVGaB3G/+uAdnSegFtcDXDAM0tb83XtT7TY06hS63RHG7u9K1+5RUeFpZnFeJHvVZFfPRqNz+BmvI0iigng6btb81Fkn8gihivZQ3ZwS2GbdDBfk3DVZAfYySlcmmkrDfr5fYst+lratqOy1+GgyG5ZAOZJFoSx7poA9irsYABgFbsOPg3IL3kJ7+VntZwX3KJbWgreyzYBtxTuOC0TwDM8yYKWVMmTLKjfUDFVt172Zzf5DIbajhOzAbz4ckFdp4tLM2Gl2u+VRfaIHdzSGrDpYM5kwcrJDLBXOQfLMmEhp27b5EsWx2YxVeece20CmGOzGMBmWzQBtxjw+CSrdjqFSTFxlbr+Ua3kj/ma1NI64BbdUrCHaZkA5tgstqo4Nov1G6pm0sEcm8UxtgPMsVkIZRW3Y3XQwaE7AGJV99QKMMdmMYBtfvDn2CyArog4ww7m2CyAsYp+LIvsOU+yAGZbSKjoGgFbOA/SNAHMsVkQXRGpvd+pVvO33KJxnkOVuqOpuS+rF78RMNR2nJgNYI7Nwgh39jsb7GCY3VghL7JfFfmF46q8RgnLIZiaKWCOzQbjOhG4KvKbJh3sHW+bDY1YvfweFPkdE8CcqgyN9yD+ZwKG+GwmYgP44CRLedssAnt57H6OsSa/RSOcx2jYdDBnsjB0zZ7B00sveNssiPGwf3nipllu0SDjQTLcokFGW8lYAtYZq6xT0h0U2QOrg47rKRltlOu7QZH3rABzbDY89TdmgL3KXPj80lZQkfd2gMWfSdv+8Nmr6i8zwPyxITxgEbHbogm4xYDHf20HSY8iUvYn/zOJJ1ktKgpV3Sz72Tpfk1oE9WgqdoAXtxa8HyV5jZIX3UPW03D5EjsYZbgX96wqZp+g9P6nwx/8AxFIDLCeDeRjtGG96IckOjhaAoksLPgWnYiP0aZJwNGiaWZhBNyMj9FGIeBo0TSzMAJuxsdooxBwtGiaWRgBN+NjtFEIOFo0zSyMgJvxMdooBBwtmmYW9gdfwH5gTC1sBAAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -3512,7 +3600,7 @@
         },
         "gridlinesOptions": {
           "vertical": {
-            "show": false,
+            "show": true,
             "lineFormatting": {
               "type": "FILLED",
               "color": "#d9d9d9",
@@ -3520,7 +3608,7 @@
             }
           },
           "horizontal": {
-            "show": true,
+            "show": false,
             "displayAxis": {
               "type": "LEFT_Y_AXIS"
             },
