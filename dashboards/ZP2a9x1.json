@@ -331,6 +331,7 @@
             },
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Heatmaps of fastest itineraries",
               "fontColor": "#000",
               "fontSize": 13
             },
