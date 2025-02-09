@@ -448,14 +448,14 @@
         "createdOn": 0,
         "items": [
           {
-            "done": false,
+            "done": true,
             "text": "Clusters de Demande : Appliquez des algorithmes de clustering (comme K-means) pour identifier les zones de forte et faible demande.",
             "createdOn": 1739023939537,
             "createdBy": "boubacar.sissoko@dataiku.com",
             "stateChangedOn": 0
           },
           {
-            "done": false,
+            "done": true,
             "text": "Interprétation des Clusters : Analysez les clusters pour comprendre les caractéristiques distinctives des zones de haute et basse demande.",
             "createdOn": 1739023964069,
             "createdBy": "boubacar.sissoko@dataiku.com",
