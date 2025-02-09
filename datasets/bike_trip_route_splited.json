@@ -59,7 +59,32 @@
     "numPartitions": -1
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"ride_id","type":"string","maxLength":16777216},
+      {"name":"Bike_type","type":"string","maxLength":16777216},
+      {"name":"started_at_parsed","type":"date"},
+      {"name":"weekday_rank","type":"bigint"},
+      {"name":"Day_type","type":"string","maxLength":16777216},
+      {"name":"weekdays","type":"string","maxLength":16777216},
+      {"name":"Started_at_hour","type":"bigint"},
+      {"name":"Day_period","type":"string","maxLength":16777216},
+      {"name":"ended_at_parsed","type":"date"},
+      {"name":"start_station_name","type":"string","maxLength":16777216},
+      {"name":"start_station_id","type":"double"},
+      {"name":"end_station_name","type":"string","maxLength":16777216},
+      {"name":"end_station_id","type":"double"},
+      {"name":"start_lat","type":"double"},
+      {"name":"start_lng","type":"double"},
+      {"name":"end_lat","type":"double"},
+      {"name":"end_lng","type":"double"},
+      {"name":"member_casual","type":"string","maxLength":16777216},
+      {"name":"start_geopoint","type":"string","maxLength":16777216},
+      {"name":"end_geopoint","type":"string","maxLength":16777216},
+      {"name":"Distance_in_km","type":"double"},
+      {"name":"Time_in_min","type":"bigint"},
+      {"name":"Speed","type":"double"},
+      {"name":"itinerary","type":"string","maxLength":16777216}
+    ],
     "userModified": true
   },
   "dkuProperties": [],
