@@ -2026,7 +2026,7 @@
       "def": {
         "type": "scatter_multiple_pairs",
         "variant": "normal",
-        "name": "New chart",
+        "name": "Speed vs member_casual",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [],
@@ -2040,7 +2040,22 @@
         "uaYDimension": [],
         "uaDimensionPair": [
           {
-            "uaXDimension": [],
+            "id": "X:Speed/Y:member_casual_1",
+            "uaXDimension": [
+              {
+                "column": "Speed",
+                "type": "NUMERICAL",
+                "treatAsAlphanum": false,
+                "sortBy": "NATURAL",
+                "sortAscending": false,
+                "isA": "ua",
+                "multiplier": "Auto",
+                "digitGrouping": "DEFAULT",
+                "useParenthesesForNegativeValues": false,
+                "shouldFormatInPercentage": false,
+                "hideTrailingZeros": true
+              }
+            ],
             "uaYDimension": [
               {
                 "column": "member_casual",
@@ -2174,6 +2189,44 @@
           },
           {
             "id": "y_right_0",
+            "displayAxis": true,
+            "showAxisTitle": true,
+            "axisTitleFormatting": {
+              "fontSize": 15,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "axisValuesFormatting": {
+              "numberFormatting": {
+                "multiplier": "Auto",
+                "hideTrailingZeros": true,
+                "digitGrouping": "DEFAULT",
+                "useParenthesesForNegativeValues": false,
+                "shouldFormatInPercentage": false,
+                "prefix": "",
+                "suffix": ""
+              },
+              "axisTicksFormatting": {
+                "fontSize": 12,
+                "fontColor": "#333",
+                "hasBackground": false
+              }
+            },
+            "ticksConfig": {
+              "mode": "INTERVAL"
+            },
+            "customExtent": {
+              "editMode": "AUTO",
+              "manualExtent": [
+                null,
+                null
+              ]
+            },
+            "isLogScale": false,
+            "includeZero": true
+          },
+          {
+            "id": "X:Speed/Y:member_casual_1",
             "displayAxis": true,
             "showAxisTitle": true,
             "axisTitleFormatting": {
@@ -2423,6 +2476,7 @@
           },
           "displayPointer": false
         },
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAktJREFUeF7t3TFKA1EAhOG3VrYW1rGwtvAGthrxHLY2Sy4gJK2gt7Ax2oWcQPAGkjQiFpaKEFdSCKncJ0wxDL+VkM04bz5fvU3hJ3qBJvp0HK4AHP5PADDA4QuEH48bDHD4AuHH4wYDHL5A+PG4wQCHLxB+PG4wwOELhB+v6gbvtdPzrpTrii0+Slfmi8nwZNDez0rpDhfj4c6gnc4X4+HR+vubv/flrZ/tSrldjodXfz37n8y+v1nz+WB0d7zVfD8+X5691jyvfmZ/9LD7tVodLCens77sKuC+ED73XQBgXxtJM4AlM/qGAOxrI2kGsGRG3xCAfW0kzQCWzOgbArCvjaQZwJIZfUMA9rWRNANYMqNvCMC+NpJmAEtm9A0B2NdG0gxgyYy+IQD72kiaASyZ0TcEYF8bSTOAJTP6hgDsayNpBrBkRt8QgH1tJM0AlszoGwKwr42kGcCSGX1DAPa1kTQDWDKjbwjAvjaSZgBLZvQNAdjXRtIMYMmMviEA+9pImgEsmdE3BGBfG0kzgCUz+oYA7GsjaQawZEbfEIB9bSTNAJbM6BsCsK+NpBnAkhl9QwD2tZE0A1gyo28IwL42kmYAS2b0DQHY10bSDGDJjL4hAPvaSJoBLJnRNwRgXxtJM4AlM/qGAOxrI2lWBdzzUo6bZvvtovvcfSmlPP2+fGOzXc1LMwbt9H39Ao/aU9Vk1mYlP1cFnDxA+tkADhcGGODwBcKPxw0GOHyB8ONxgwEOXyD8eNxggMMXCD8eNxjg8AXCj8cNDgf+AWp+Q1EnEC9eAAAAAElFTkSuQmCC",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -2478,7 +2532,8 @@
           "horizontal": {
             "show": false,
             "displayAxis": {
-              "type": "LEFT_Y_AXIS"
+              "type": "CUSTOM_Y_AXIS",
+              "axisId": "X:Speed/Y:member_casual_1"
             },
             "lineFormatting": {
               "type": "FILLED",
