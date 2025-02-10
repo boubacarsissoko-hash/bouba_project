@@ -70,6 +70,8 @@
             "label": "Natural ordering",
             "sortAscending": true
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
@@ -116,6 +118,8 @@
             "label": "Natural ordering",
             "sortAscending": true
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
@@ -123,7 +127,49 @@
           "shouldFormatInPercentage": false
         }
       ],
-      "facetDimension": [],
+      "facetDimension": [
+        {
+          "column": "Bike_type",
+          "type": "ALPHANUM",
+          "numParams": {
+            "emptyBinsMode": "ZEROS"
+          },
+          "maxValues": 20,
+          "generateOthersCategory": true,
+          "forceLastPositionOthers": false,
+          "oneTickPerBin": "AUTO",
+          "filters": [],
+          "isA": "dimension",
+          "possibleSorts": [
+            {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Count of records, descending"
+            },
+            {
+              "type": "AGGREGATION",
+              "measureIdx": 0,
+              "label": "Count of records, ascending",
+              "sortAscending": true
+            }
+          ],
+          "sort": {
+            "type": "AGGREGATION",
+            "measureIdx": 0,
+            "label": "Count of records, descending"
+          },
+          "multiplier": "Auto",
+          "hideTrailingZeros": true,
+          "digitGrouping": "DEFAULT",
+          "useParenthesesForNegativeValues": false,
+          "shouldFormatInPercentage": false
+        }
+      ],
       "animationDimension": [],
       "genericMeasures": [
         {
@@ -140,6 +186,8 @@
           "useParenthesesForNegativeValues": false,
           "shouldFormatInPercentage": false,
           "hideTrailingZeros": true,
+          "prefix": "",
+          "suffix": "",
           "showValue": true,
           "showDisplayLabel": true,
           "labelPosition": "BOTTOM",
@@ -398,6 +446,7 @@
         "defaultRadius": 5.0,
         "singleShape": "FILLED_CIRCLE"
       },
+      "computeMode": "NORMAL",
       "xAxisMode": "NORMAL",
       "yAxisMode": "NORMAL",
       "pieOptions": {
@@ -417,6 +466,10 @@
         "persisted": true
       },
       "linesZoomOptions": {
+        "displayInterval": [
+          1.6725312E12,
+          1.7039808E12
+        ],
         "displayBrush": true,
         "enabled": true,
         "persisted": true
@@ -544,7 +597,6 @@
         },
         "displayPointer": false
       },
-      "thumbnailData": "data:image/png;base64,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",
       "useLiveProcessingIfAvailable": true,
       "legendPlacement": "OUTER_RIGHT",
       "legendFormatting": {
