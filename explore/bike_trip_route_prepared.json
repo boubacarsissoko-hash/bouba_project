@@ -2024,7 +2024,7 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "grouped_columns",
+        "type": "scatter_multiple_pairs",
         "variant": "normal",
         "name": "New chart",
         "userEditedName": false,
@@ -2038,7 +2038,24 @@
         "yDimension": [],
         "uaXDimension": [],
         "uaYDimension": [],
-        "uaDimensionPair": [],
+        "uaDimensionPair": [
+          {
+            "uaXDimension": [],
+            "uaYDimension": [
+              {
+                "column": "member_casual",
+                "type": "ALPHANUM",
+                "treatAsAlphanum": false,
+                "sortBy": "NATURAL",
+                "sortAscending": false,
+                "isA": "ua",
+                "multiplier": "Auto",
+                "useParenthesesForNegativeValues": false,
+                "shouldFormatInPercentage": false
+              }
+            ]
+          }
+        ],
         "uaSize": [],
         "uaColor": [],
         "uaShape": [],
@@ -2078,6 +2095,7 @@
         "tooltipMeasures": [],
         "boxplotBreakdownDim": [],
         "boxplotValue": [],
+        "filters": [],
         "xAxisFormatting": {
           "displayAxis": true,
           "showAxisTitle": true,
@@ -2342,8 +2360,8 @@
           "lockSquareGrid": false
         },
         "mapGridOptions": {
-          "gridLonDeg": 0.6,
-          "gridLatDeg": 0.6
+          "gridLonDeg": 0.5,
+          "gridLatDeg": 0.5
         },
         "radarOptions": {
           "filled": false,
@@ -2459,7 +2477,9 @@
           },
           "horizontal": {
             "show": false,
-            "displayAxis": {},
+            "displayAxis": {
+              "type": "LEFT_Y_AXIS"
+            },
             "lineFormatting": {
               "type": "FILLED",
               "color": "#d9d9d9",
