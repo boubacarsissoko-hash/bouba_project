@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": true,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "FLCqZP6",
+    "expiresOn": 0,
+    "id": "rAip3lpKWaUAvzWc",
+    "key": "sha256:NwL3OVbL:5b37f6e1670ee5bf7ae7a9f2c331361646b1dd965efdb1d8739260aafe69abc9",
+    "label": "Key for Web app Plugin chart(FLCqZP6)",
+    "createdOn": 1739398595586
+  }
+]
