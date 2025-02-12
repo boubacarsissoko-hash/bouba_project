@@ -1076,43 +1076,75 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "kpi",
+        "type": "grouped_xy",
         "variant": "normal",
-        "name": "Avg of Speed",
+        "name": "Count / Count distinct of member_casual by cluster_labels",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [],
         "genericDimension1": [],
         "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [
+        "genericMeasures": [],
+        "xDimension": [],
+        "yDimension": [],
+        "uaXDimension": [],
+        "uaYDimension": [],
+        "uaDimensionPair": [],
+        "uaSize": [],
+        "uaColor": [],
+        "uaShape": [],
+        "uaTooltip": [],
+        "groupDimension": [
           {
-            "column": "Speed",
-            "function": "AVG",
+            "column": "cluster_labels",
+            "type": "ALPHANUM",
+            "numParams": {
+              "emptyBinsMode": "ZEROS"
+            },
+            "maxValues": 20,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
+        "xMeasure": [
+          {
+            "function": "COUNT",
             "type": "NUMERICAL",
             "displayed": true,
             "isA": "measure",
             "displayAxis": "axis1",
             "displayType": "column",
-            "computeMode": "NORMAL",
             "computeModeDim": 0,
             "multiplier": "Auto",
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
             "shouldFormatInPercentage": false,
             "hideTrailingZeros": true,
-            "prefix": "",
-            "suffix": "",
-            "showValue": true,
-            "showDisplayLabel": true,
-            "labelPosition": "BOTTOM",
-            "labelFontSize": 16,
             "percentile": 50.0,
             "isCustomPercentile": false,
             "kpiTextAlign": "CENTER",
-            "kpiValueFontSizeMode": "RESPONSIVE",
-            "kpiValueFontSize": 32,
-            "responsiveTextAreaFill": 100,
+            "responsiveTextAreaFill": 0,
             "valueTextFormatting": {
               "fontSize": 11,
               "fontColor": "#333",
@@ -1135,21 +1167,61 @@
             "colorRules": []
           }
         ],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaDimensionPair": [],
-        "uaSize": [],
-        "uaColor": [],
-        "uaShape": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
+        "yMeasure": [
+          {
+            "column": "member_casual",
+            "function": "COUNTD",
+            "type": "ALPHANUM",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "hideTrailingZeros": true,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "responsiveTextAreaFill": 0,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "valuesInChartDisplayOptions": {
+              "displayValues": true,
+              "textFormatting": {
+                "fontSize": 11,
+                "fontColor": "AUTO",
+                "hasBackground": false,
+                "backgroundColor": "#D9D9D9BF"
+              }
+            },
+            "colorRules": []
+          }
+        ],
         "colorMeasure": [],
         "sizeMeasure": [],
-        "geometry": [],
+        "geometry": [
+          {
+            "treatAsAlphanum": false,
+            "isA": "ua",
+            "adminLevel": 0,
+            "multiplier": "Auto",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "column": "itinerary",
+            "type": "GEOMETRY"
+          }
+        ],
         "geoLayers": [
           {
             "geometry": [],
@@ -1161,7 +1233,7 @@
               "paletteMiddleValue": 0.0,
               "heatDensityMapIntensity": 0.5,
               "heatDensityMapRadius": 0.5,
-              "singleColor": "#2678B1",
+              "singleColor": "#1f77b4",
               "transparency": 0.75,
               "colorPalette": "default",
               "customPalette": {
@@ -1509,6 +1581,7 @@
           },
           "displayPointer": false
         },
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAjJJREFUeF7t1qFKg2EYxfHvBUG8AW/AYfICjDbBMKPB+5A1Z1KsJi9jmow2r8CiZsFossgnA2fbGJwh/z38zePsPOe3F2ydf6UXaKWv87hO4OI/AoEFLr5A8fN8wQIXX6D4eb5ggYsvUPw8X7DAxRcofp4vWODiCxQ/zxcscPEFip/nCxa4+ALFz5v7gnfGD9vT29/Ghx/rusHshln/db5lWYPZza3//nq9OPqcCzwYTU5b105erobDZcNpn9sdTW661t77vtvrWvf4cjm8pXVcdZ/B6P6gdf15v7lxvBj47G5/+uWv18OnVZf4r7zB7w2z71vnW5bd7O/mrY3nhcDLBvo59gL+F832idsJHE/IDhCY7RO3EziekB0gMNsnbidwPCE7QGC2T9xO4HhCdoDAbJ+4ncDxhOwAgdk+cTuB4wnZAQKzfeJ2AscTsgMEZvvE7QSOJ2QHCMz2idsJHE/IDhCY7RO3EziekB0gMNsnbidwPCE7QGC2T9xO4HhCdoDAbJ+4ncDxhOwAgdk+cTuB4wnZAQKzfeJ2AscTsgMEZvvE7QSOJ2QHCMz2idsJHE/IDhCY7RO3EziekB0gMNsnbidwPCE7QGC2T9xO4HhCdoDAbJ+4ncDxhOwAgdk+cTuB4wnZAQKzfeJ2AscTsgMEZvvE7QSOJ2QHCMz2idsJHE/IDhCY7RO3EziekB0gMNsnbidwPCE7QGC2T9xO4HhCdoDAbJ+4ncDxhOwAgdk+cbsfXYsvUdFdeVsAAAAASUVORK5CYII\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
