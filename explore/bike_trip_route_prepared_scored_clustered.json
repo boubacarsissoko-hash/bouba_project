@@ -1076,9 +1076,10 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
-        "type": "grouped_xy",
+        "type": "webapp",
         "variant": "normal",
-        "name": "Count / Count distinct of member_casual by cluster_labels",
+        "webAppType": "webapp_graph-analytics_graph-chart",
+        "name": "Graph chart",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [],
@@ -1120,6 +1121,8 @@
               "label": "Natural ordering",
               "sortAscending": true
             },
+            "prefix": "",
+            "suffix": "",
             "multiplier": "Auto",
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
@@ -1588,6 +1591,15 @@
           "fontSize": 11,
           "fontColor": "#333",
           "hasBackground": false
+        },
+        "webAppConfig": {
+          "max_nodes": 50,
+          "directed_edges": true,
+          "advanced_parameters": false,
+          "numerical_colors": false,
+          "dataset": "bike_trip_route_prepared_scored_clustered",
+          "source": "member_casual",
+          "target": "Bike_type"
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
