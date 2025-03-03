@@ -180,13 +180,19 @@
     "agents_ids": [
       "BIKE:agent:2XX8fPc6"
     ],
-    "agents_descriptions": [],
+    "agents_descriptions": [
+      {
+        "$$hashKey": "object:1334",
+        "agent_id": "BIKE:agent:2XX8fPc6",
+        "agent_description": "you\u0027re an agent that know everything based on project bike and a bike advisor in NYC"
+      }
+    ],
     "logging_dataset": "Conversation_History_Datase",
     "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:zo20+KofzLEQNc72qRYc7mJ0PJT3PUmdhEtoqES3e9YZAsQdWcOKgdneOSvx8XC59E1MT4/c2++vGKk+HLn3FSr3W2/SGkGnMu3LUQAmR7tXf1BwntFH",
+  "apiKey": "e:AES:X2:DjogfCkCLV3zCKMLupseEK5eMv4DegHy5RTesfd8TvcFBzWLns00949FnuY2WwXJaoNckycfikME/ar2sr90jYB/bd0ZQGYWCpY7LjhOSr0FHmWIqvok",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
