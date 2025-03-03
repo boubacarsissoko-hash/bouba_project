@@ -182,11 +182,11 @@
     ],
     "agents_descriptions": [],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+    "llm_id": "huggingfacelocal:test_HF:deepseek-ai/DeepSeek-R1-Distill-Llama-8B:TEXT_GENERATION_LLAMA_2:promptDriven\u003dtrue",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:fvmYYUy+pso9+UFrIHjOxoD98amO8TFb+U9JhrG6n4T6aJ4U9nleYSydvhQ18r4NtF60UAhFw0qaVaEgfvyKN1k1w9Cvf7wkl6WCdYy4AgqjGUchXpp7",
+  "apiKey": "e:AES:X2:g+t3G/M7WX3RifX1jwJvgOjCYXW/47IiN3w5s9ayNxCgM93SJAdn/dlGECTIMtbouFl0a9DNrXMFX8IjDLDuaNtUYQPVT0JF0dlUu/k6psgVFxsHpBJw",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
