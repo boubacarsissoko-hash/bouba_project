@@ -67,6 +67,6 @@
     "structuredPromptExamples": [],
     "textPromptTemplateInputs": [],
     "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-    "structuredPromptPrefix": ""
+    "structuredPromptPrefix": "top 5 most common riders"
   }
 }
