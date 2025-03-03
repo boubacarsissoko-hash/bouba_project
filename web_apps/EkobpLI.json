@@ -179,11 +179,12 @@
       "BIKE:agent:2XX8fPc6"
     ],
     "agents_descriptions": [],
-    "logging_dataset": "bike_trip_route_prepared_scored_clustered",
-    "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue"
+    "logging_dataset": "Conversation_History_Datase",
+    "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+    "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:AoVqfn/6x+wlo1R6Hzo4zsGbPM5tFHC0bOPVml1KTukdFGcH+YDdwq1geN9MD+avSt+VyfikQdO/Ur0smYG4DBVP84zr7kGXNTGN5Knwc+q/yCEM6RxX",
+  "apiKey": "e:AES:X2:CnqulE6hoskliOUgzSrUOpPODmH70D+zav3yabDU2hzApKntSPnRnBBf+Ov/4VWTzVtwuCzrLRIXpdKeWh71IeCgBhweLkrUE4Ew6Y+JWdmc7c6snOtM",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
