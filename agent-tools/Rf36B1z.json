@@ -14,7 +14,8 @@
       "Bike_type",
       "Day_period",
       "Day_type",
-      "member_casual"
+      "member_casual",
+      "ride_id"
     ]
   },
   "quickTestQuery": {
