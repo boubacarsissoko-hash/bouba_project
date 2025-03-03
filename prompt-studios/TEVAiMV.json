@@ -18,7 +18,7 @@
           "forbiddenTerms": []
         }
       },
-      "llmId": "huggingfacelocal:test_HF:deepseek-ai/DeepSeek-R1-Distill-Llama-8B:TEXT_GENERATION_LLAMA_2:promptDriven\u003dtrue",
+      "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
       "containerSelection": {
         "containerMode": "INHERIT"
       },
