@@ -177,16 +177,14 @@
       "BIKE"
     ],
     "answers_ids": [],
-    "agents_ids": [
-      "BIKE:agent:2XX8fPc6"
-    ],
+    "agents_ids": [],
     "agents_descriptions": [],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "huggingfacelocal:test_HF:deepseek-ai/DeepSeek-R1-Distill-Llama-8B:TEXT_GENERATION_LLAMA_2:promptDriven\u003dtrue",
+    "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:g+t3G/M7WX3RifX1jwJvgOjCYXW/47IiN3w5s9ayNxCgM93SJAdn/dlGECTIMtbouFl0a9DNrXMFX8IjDLDuaNtUYQPVT0JF0dlUu/k6psgVFxsHpBJw",
+  "apiKey": "e:AES:X2:lOOo8eFp1ePL0eOrbnOMrvC/9SKT5YqCiUX2ULFXxJy5jB2q883LxsT9v3NK4ZdV8I/FqvaW2WwD13HQiASky+kSi4wfAwZ+rQn+E7rCBT3K1BU072fY",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
