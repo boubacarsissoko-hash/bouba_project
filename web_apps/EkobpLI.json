@@ -9,7 +9,7 @@
     "envSelection": {
       "envMode": "INHERIT"
     },
-    "nbProcesses": 1,
+    "nbProcesses": 0,
     "backendAPIAccessEnabled": false,
     "libraries": [
       "jquery",
@@ -19,7 +19,7 @@
     "runAs": "boubacar.sissoko@dataiku.com",
     "infra": {
       "containerSelection": {
-        "containerMode": "EXPLICIT_CONTAINER",
+        "containerMode": "NONE",
         "containerConf": "CPU-M-1-cpu-4Gb-Ram"
       },
       "overrideGlobalK8sExposition": false,
@@ -186,7 +186,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:USD3FHBCl/KU+V5LbchEXXzDvUENhO34t4UYuZWwdJYTmqKq2GAi/tHRnaPvo+xfj1kSJW+glcELvIURqAIuawwZRcMKJ/t352gsQM4YoUcVNRt69/2E",
+  "apiKey": "e:AES:X2:fvmYYUy+pso9+UFrIHjOxoD98amO8TFb+U9JhrG6n4T6aJ4U9nleYSydvhQ18r4NtF60UAhFw0qaVaEgfvyKN1k1w9Cvf7wkl6WCdYy4AgqjGUchXpp7",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
