@@ -1,6 +1,84 @@
 {
   "name": "agent",
-  "prompts": [],
+  "prompts": [
+    {
+      "id": "h7p8ml7r86",
+      "prompt": {
+        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+        "promptTemplateInputs": [
+          {
+            "name": "Itinerary",
+            "datasetColumnName": "itinerary",
+            "type": "TEXT"
+          },
+          {
+            "name": "rider",
+            "datasetColumnName": "ride_id",
+            "type": "TEXT"
+          },
+          {
+            "name": "bike",
+            "datasetColumnName": "Bike_type",
+            "type": "TEXT"
+          },
+          {
+            "name": "speed",
+            "datasetColumnName": "Speed",
+            "type": "TEXT"
+          },
+          {
+            "name": "clusters",
+            "datasetColumnName": "cluster_labels",
+            "type": "TEXT"
+          },
+          {
+            "name": "distance",
+            "datasetColumnName": "Distance_in_km",
+            "type": "TEXT"
+          },
+          {
+            "name": "period",
+            "datasetColumnName": "Day_period",
+            "type": "TEXT"
+          },
+          {
+            "name": "day type",
+            "datasetColumnName": "Day_type",
+            "type": "TEXT"
+          },
+          {
+            "name": "weekdays",
+            "datasetColumnName": "weekdays",
+            "type": "TEXT"
+          }
+        ],
+        "structuredPromptPrefix": "",
+        "structuredPromptExamples": [],
+        "textPromptTemplateInputs": [],
+        "guardrailsPipelineSettings": {
+          "guardrails": []
+        },
+        "resultValidation": {
+          "expectedFormat": "NONE",
+          "requiredJSONObjectKeys": [],
+          "forbiddenTerms": []
+        },
+        "promptTemplateQueriesSource": "DATASET"
+      },
+      "llmId": "agent:2XX8fPc6",
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      },
+      "llmSettings": {
+        "stopSequences": []
+      },
+      "dataset": "bike_trip_route_prepared_scored_clustered",
+      "nbRows": 8,
+      "inlinePromptTemplateQueries": [],
+      "tags": [],
+      "starred": false
+    }
+  ],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
