@@ -183,7 +183,8 @@
     "agents_descriptions": [
       {
         "$$hashKey": "object:13937",
-        "agent_description": "you\u0027re an agent that know everything based on project bike and a bike advisor in NYC"
+        "agent_description": "you\u0027re an agent that know everything based on project bike and a bike advisor in NYC",
+        "agent_id": "BIKE:agent:2XX8fPc6"
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
@@ -191,7 +192,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:5yRx8vjdzmmzv9XOC5oIX5LmjsU3FWPMCJqcGn/if17y94de5JWTpD7LvkPSghUa1TAC3DM0aqRxPaCuOjXsC4vMebjSbzfuOx+/PbxJn+n+qYybWMwM",
+  "apiKey": "e:AES:X2:ZwdMy32EGTVioor1eFnMAJ3s3DOq8ySaV+wXf8nrcVPbAVTpXzlmCY6pyKqsfw6rN8mmIb25v6F8+gfUU/CHrKXapNjIg1STyk+Yydk9LjaCHySxESeY",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
