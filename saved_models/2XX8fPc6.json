@@ -44,11 +44,12 @@
       "toolsUsingAgentSettings": {
         "tools": [
           {
-            "toolRef": "Rf36B1z"
+            "toolRef": "Rf36B1z",
+            "additionalDescription": "use only Dataset_tool"
           }
         ],
         "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
-        "systemPromptAppend": "predcit itineraries",
+        "systemPromptAppend": "use only the data you have",
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
