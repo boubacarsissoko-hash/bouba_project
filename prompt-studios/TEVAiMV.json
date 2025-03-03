@@ -8,7 +8,7 @@
         "promptTemplateInputs": [],
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
-        "rawPromptText": "Explain in simple terms what Generative AI is and why prompts matter for it",
+        "rawPromptText": "top 5 users of bike in new york",
         "guardrailsPipelineSettings": {
           "guardrails": []
         },
@@ -18,7 +18,7 @@
           "forbiddenTerms": []
         }
       },
-      "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+      "llmId": "agent:2XX8fPc6",
       "containerSelection": {
         "containerMode": "INHERIT"
       },
