@@ -48,11 +48,12 @@
             "additionalDescription": "use only Dataset_tool"
           },
           {
-            "toolRef": "LdEn6ev"
+            "toolRef": "LdEn6ev",
+            "additionalDescription": "use only this LLM"
           }
         ],
         "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
-        "systemPromptAppend": "use only the data you have",
+        "systemPromptAppend": "",
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
