@@ -5,53 +5,7 @@
       "id": "h7p8ml7r86",
       "prompt": {
         "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-        "promptTemplateInputs": [
-          {
-            "name": "Itinerary",
-            "datasetColumnName": "itinerary",
-            "type": "TEXT"
-          },
-          {
-            "name": "rider",
-            "datasetColumnName": "ride_id",
-            "type": "TEXT"
-          },
-          {
-            "name": "bike",
-            "datasetColumnName": "Bike_type",
-            "type": "TEXT"
-          },
-          {
-            "name": "speed",
-            "datasetColumnName": "Speed",
-            "type": "TEXT"
-          },
-          {
-            "name": "clusters",
-            "datasetColumnName": "cluster_labels",
-            "type": "TEXT"
-          },
-          {
-            "name": "distance",
-            "datasetColumnName": "Distance_in_km",
-            "type": "TEXT"
-          },
-          {
-            "name": "period",
-            "datasetColumnName": "Day_period",
-            "type": "TEXT"
-          },
-          {
-            "name": "day type",
-            "datasetColumnName": "Day_type",
-            "type": "TEXT"
-          },
-          {
-            "name": "weekdays",
-            "datasetColumnName": "weekdays",
-            "type": "TEXT"
-          }
-        ],
+        "promptTemplateInputs": [],
         "structuredPromptPrefix": "what is the top 5 users of bikes in new york",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
