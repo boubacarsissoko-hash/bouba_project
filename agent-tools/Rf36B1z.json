@@ -15,7 +15,10 @@
       "Day_period",
       "Day_type",
       "member_casual",
-      "ride_id"
+      "ride_id",
+      "weekday_rank",
+      "start_geopoint",
+      "end_geopoint"
     ]
   },
   "quickTestQuery": {
