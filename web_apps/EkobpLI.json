@@ -194,11 +194,11 @@
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+    "llm_id": "agent:2XX8fPc6",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:HO3XsdEK8PWWrr7ox8PMPMm+KlfwXflCLgI96obfKFqxvMvh9d4/BmiF5L+zaRWojJ81RlY0YSE3heKzWLoDVo9+r0m/hd/THRbmyO9M5tV8IcsNmZAw",
+  "apiKey": "e:AES:X2:V81hxzhA76tci4DlRIljeLFEeSQS222MppHa0B8cGwvCadn92a8nL/BiSyxoj5MSEYn5pFSn3iQcyckCbFddAOf1o9WAKbUMn6i2niQ/l2GIjlnitE9w",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
