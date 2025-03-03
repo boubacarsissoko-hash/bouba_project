@@ -4,22 +4,7 @@
   "params": {
     "datasetRef": "bike_trip_route_prepared_scored_clustered",
     "retrievalMode": "SINGLE_RECORD",
-    "usableLookupColumns": [
-      "cluster_labels",
-      "itinerary",
-      "Speed",
-      "Distance_in_km",
-      "Time_in_min",
-      "weekdays",
-      "Bike_type",
-      "Day_period",
-      "Day_type",
-      "member_casual",
-      "ride_id",
-      "weekday_rank",
-      "start_geopoint",
-      "end_geopoint"
-    ]
+    "usableLookupColumns": []
   },
   "quickTestQuery": {
     "input": {
