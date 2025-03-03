@@ -39,7 +39,7 @@
         "config": {}
       }
     },
-    "forceAuthentication": false
+    "forceAuthentication": true
   },
   "config": {
     "show_advanced_logging_settings": false,
@@ -86,55 +86,77 @@
     "web_app_subheading": "Answers are sourced from the processed documents, delivered in natural language and accompanied by the most relevant references.",
     "web_app_input_placeholder": "Ask your question",
     "example_questions": [
-      "What are the primary causes of the recent increase in global temperatures?",
-      "How does quantum computing differ from classical computing in terms of processing information?",
-      "Whats the most popular language globally?"
+      "What are the primary causes of bike usage",
+      "How does a user biking in new york ?",
+      "Whats the most popular route ?"
     ],
     "disclaimer": "This application is powered by a Large Language Model. Review proposed outcomes in context with \u003cspan style\u003d\"color: #267cfb; text-decoration: underline\"\u003eResponsible AI\u003c/span\u003e considerations",
     "user_profile_languages": [
       {
         "from": "ar",
-        "to": "Arabic"
+        "to": "Arabic",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "zh",
-        "to": "Chinese"
+        "to": "Chinese",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "en",
-        "to": "English"
+        "to": "English",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "fr",
-        "to": "French"
+        "to": "French",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "de",
-        "to": "German"
+        "to": "German",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "it",
-        "to": "Italian"
+        "to": "Italian",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "ja",
-        "to": "Japanese"
+        "to": "Japanese",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "ko",
-        "to": "Korean"
+        "to": "Korean",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "pt",
-        "to": "Portuguese"
+        "to": "Portuguese",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "ru",
-        "to": "Russian"
+        "to": "Russian",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "es",
-        "to": "Spanish"
+        "to": "Spanish",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       }
     ],
     "user_profile_settings": [],
@@ -142,13 +164,26 @@
     "use_custom_rebranding": false,
     "custom_logo_file_name": "logo.png",
     "custom_icon_file_name": "answer-icon.png",
-    "language": "en",
+    "language": "fr",
     "log_level": "INFO",
     "http_headers": [],
-    "max_thread_workers_number": 0
+    "max_thread_workers_number": 0,
+    "image_generation_system_prompt": "",
+    "custom_theme_name": "",
+    "include_user_profile_in_prompt": false,
+    "projects_keys": [
+      "BIKE"
+    ],
+    "answers_ids": [],
+    "agents_ids": [
+      "BIKE:agent:2XX8fPc6"
+    ],
+    "agents_descriptions": [],
+    "logging_dataset": "bike_trip_route_prepared_scored_clustered",
+    "llm_id": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:4sNC0dhEV4grBo6/S+ZvmmzOHDKBa8C7Tqkqk/+P7f7Lld95XB+XDdd9DQdj6ElFbvb+MWeJNfHXkLYXmH+vE6UnN0ivsXdEyCgOHCPtDxES48jWBQa7",
+  "apiKey": "e:AES:X2:AoVqfn/6x+wlo1R6Hzo4zsGbPM5tFHC0bOPVml1KTukdFGcH+YDdwq1geN9MD+avSt+VyfikQdO/Ur0smYG4DBVP84zr7kGXNTGN5Knwc+q/yCEM6RxX",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
