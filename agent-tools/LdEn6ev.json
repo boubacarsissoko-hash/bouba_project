@@ -1,6 +1,17 @@
 {
   "name": "LLMagent",
   "type": "LLMMeshLLMQuery",
+  "params": {
+    "llmId": "agent:2XX8fPc6",
+    "completionSettings": {},
+    "purposeString": "you\u0027re a biker in new york respond with your data only"
+  },
+  "quickTestQuery": {
+    "input": {
+      "question": "Ask your question here"
+    },
+    "context": {}
+  },
   "dkuProperties": [],
   "creationTag": {
     "versionNumber": 0,
