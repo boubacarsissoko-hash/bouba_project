@@ -42,7 +42,11 @@
         "maxParallelRequestsPerProcess": 4
       },
       "toolsUsingAgentSettings": {
-        "tools": [],
+        "tools": [
+          {
+            "toolRef": "Rf36B1z"
+          }
+        ],
         "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
         "systemPromptAppend": "predcit itineraries",
         "containerExecSelection": {
