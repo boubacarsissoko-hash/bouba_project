@@ -52,7 +52,7 @@
             "type": "TEXT"
           }
         ],
-        "structuredPromptPrefix": "",
+        "structuredPromptPrefix": "what is the top 5 users of bikes in new york",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
         "guardrailsPipelineSettings": {
