@@ -46,6 +46,9 @@
           {
             "toolRef": "Rf36B1z",
             "additionalDescription": "use only Dataset_tool"
+          },
+          {
+            "toolRef": "LdEn6ev"
           }
         ],
         "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
