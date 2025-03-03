@@ -3,8 +3,9 @@
   "type": "DatasetRowLookup",
   "params": {
     "datasetRef": "bike_trip_route_prepared_scored_clustered",
-    "retrievalMode": "SINGLE_RECORD",
-    "usableLookupColumns": []
+    "retrievalMode": "MULTIPLE_RECORDS",
+    "usableLookupColumns": [],
+    "maxRecords": 1
   },
   "quickTestQuery": {
     "input": {
