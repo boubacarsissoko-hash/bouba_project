@@ -189,8 +189,7 @@
     "agents_descriptions": [
       {
         "$$hashKey": "object:1334",
-        "agent_id": "BIKE:agent:2XX8fPc6",
-        "agent_description": "only respond with the data you have, don\u0027t try to invent and if you don\u0027t know specify that you don\u0027t have the info"
+        "agent_id": "BIKE:agent:2XX8fPc6"
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
@@ -198,7 +197,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:V81hxzhA76tci4DlRIljeLFEeSQS222MppHa0B8cGwvCadn92a8nL/BiSyxoj5MSEYn5pFSn3iQcyckCbFddAOf1o9WAKbUMn6i2niQ/l2GIjlnitE9w",
+  "apiKey": "e:AES:X2:BcTWlOOKSDM71bgSr3KmmaE2L2ZfOUtZHlbEP0+UzFRlX0aID/gCUQ1BaYSrDuI4qoFyDhGa5DdFAkmpvXwz/unKB5B8F+fjiJyddbf/To+wMvEE9bB9",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
