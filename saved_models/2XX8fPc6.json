@@ -44,6 +44,7 @@
       "toolsUsingAgentSettings": {
         "tools": [],
         "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+        "systemPromptAppend": "analyse dashboards",
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
