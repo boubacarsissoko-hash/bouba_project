@@ -1,87 +1,87 @@
 {
-  "prompt": {
-    "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-    "promptTemplateInputs": [
-      {
-        "name": "rider",
-        "datasetColumnName": "ride_id",
-        "type": "TEXT"
-      },
-      {
-        "name": "bike",
-        "datasetColumnName": "Bike_type",
-        "type": "TEXT"
-      },
-      {
-        "name": "day",
-        "datasetColumnName": "Day_type",
-        "type": "TEXT"
-      },
-      {
-        "name": "weekdays",
-        "datasetColumnName": "weekdays",
-        "type": "TEXT"
-      },
-      {
-        "name": "start name",
-        "datasetColumnName": "start_station_name",
-        "type": "TEXT"
-      },
-      {
-        "name": "end name",
-        "datasetColumnName": "end_station_name",
-        "type": "TEXT"
-      },
-      {
-        "name": "Subscription",
-        "datasetColumnName": "member_casual",
-        "type": "TEXT"
-      },
-      {
-        "name": "distance",
-        "datasetColumnName": "Distance_in_km",
-        "type": "TEXT"
-      },
-      {
-        "name": "duration",
-        "datasetColumnName": "Time_in_min",
-        "type": "TEXT"
-      },
-      {
-        "name": "speed",
-        "datasetColumnName": "Speed",
-        "type": "TEXT"
-      },
-      {
-        "name": "itinerary",
-        "datasetColumnName": "itinerary",
-        "type": "TEXT"
-      },
-      {
-        "name": "cluster",
-        "datasetColumnName": "cluster_labels",
-        "type": "TEXT"
-      }
-    ],
-    "structuredPromptPrefix": "top 5 most common riders",
-    "structuredPromptExamples": [],
-    "textPromptTemplateInputs": [],
-    "guardrailsPipelineSettings": {
-      "guardrails": []
-    },
-    "resultValidation": {
-      "expectedFormat": "NONE",
-      "requiredJSONObjectKeys": [],
-      "forbiddenTerms": []
-    },
-    "promptTemplateQueriesSource": "DATASET"
-  },
-  "associatedPromptStudioId": "TEVAiMV",
   "associatedPromptStudioPromptId": "h7p8ml7r86",
+  "associatedPromptStudioId": "TEVAiMV",
   "rawQueryOutputMode": "RAW",
-  "rawResponseOutputMode": "RAW_WITHOUT_TRACES",
   "completionSettings": {
     "stopSequences": []
   },
-  "llmId": "agent:2XX8fPc6"
+  "rawResponseOutputMode": "RAW_WITHOUT_TRACES",
+  "llmId": "agent:2XX8fPc6",
+  "prompt": {
+    "guardrailsPipelineSettings": {
+      "guardrails": []
+    },
+    "promptTemplateInputs": [
+      {
+        "datasetColumnName": "ride_id",
+        "name": "rider",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Bike_type",
+        "name": "bike",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Day_type",
+        "name": "day",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "weekdays",
+        "name": "weekdays",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "start_station_name",
+        "name": "start name",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "end_station_name",
+        "name": "end name",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "member_casual",
+        "name": "Subscription",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Distance_in_km",
+        "name": "distance",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Time_in_min",
+        "name": "duration",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Speed",
+        "name": "speed",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "itinerary",
+        "name": "itinerary",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "cluster_labels",
+        "name": "cluster",
+        "type": "TEXT"
+      }
+    ],
+    "resultValidation": {
+      "requiredJSONObjectKeys": [],
+      "expectedFormat": "NONE",
+      "forbiddenTerms": []
+    },
+    "promptTemplateQueriesSource": "DATASET",
+    "structuredPromptExamples": [],
+    "textPromptTemplateInputs": [],
+    "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+    "structuredPromptPrefix": "top 5 most common riders"
+  }
 }
