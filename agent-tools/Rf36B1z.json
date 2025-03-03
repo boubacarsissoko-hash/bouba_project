@@ -1,6 +1,32 @@
 {
   "name": "Dataset_tool",
   "type": "DatasetRowLookup",
+  "params": {
+    "datasetRef": "bike_trip_route_prepared_scored_clustered",
+    "retrievalMode": "SINGLE_RECORD",
+    "usableLookupColumns": [
+      "cluster_labels",
+      "itinerary",
+      "Speed",
+      "Distance_in_km",
+      "Time_in_min",
+      "weekdays",
+      "Bike_type",
+      "Day_period",
+      "Day_type",
+      "member_casual"
+    ]
+  },
+  "quickTestQuery": {
+    "input": {
+      "filter": {
+        "column": "\u003cCOLUMN_NAME\u003e",
+        "value": "\u003cVALUE\u003e",
+        "operator": "EQUALS"
+      }
+    },
+    "context": {}
+  },
   "dkuProperties": [],
   "creationTag": {
     "versionNumber": 0,
