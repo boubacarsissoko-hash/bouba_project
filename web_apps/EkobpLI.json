@@ -184,7 +184,7 @@
       {
         "$$hashKey": "object:1334",
         "agent_id": "BIKE:agent:2XX8fPc6",
-        "agent_description": "you\u0027re an agent that know everything based on project bike and a bike advisor in NYC"
+        "agent_description": "only respond with the data you have, don\u0027t try to invent and if you don\u0027t know specify that you don\u0027t have the info"
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
@@ -192,7 +192,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:DjogfCkCLV3zCKMLupseEK5eMv4DegHy5RTesfd8TvcFBzWLns00949FnuY2WwXJaoNckycfikME/ar2sr90jYB/bd0ZQGYWCpY7LjhOSr0FHmWIqvok",
+  "apiKey": "e:AES:X2:IOjIZqhq/P7copeqDsL3bafgfnwJ23XESVTxeQ02gRySRdZd7nwSz3MrMAOcH2bM066cVp4QiuHRvvEnQljPcnsXSHsno3TZb5QGNk/CNLK5tTDMr6aj",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
