@@ -159,6 +159,12 @@
         "to": "Spanish",
         "$touched.it.from": true,
         "$touched.it.to": true
+      },
+      {
+        "from": "tr",
+        "$touched.it.from": true,
+        "to": "Turkish",
+        "$touched.it.to": true
       }
     ],
     "user_profile_settings": [],
@@ -192,7 +198,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:IOjIZqhq/P7copeqDsL3bafgfnwJ23XESVTxeQ02gRySRdZd7nwSz3MrMAOcH2bM066cVp4QiuHRvvEnQljPcnsXSHsno3TZb5QGNk/CNLK5tTDMr6aj",
+  "apiKey": "e:AES:X2:HO3XsdEK8PWWrr7ox8PMPMm+KlfwXflCLgI96obfKFqxvMvh9d4/BmiF5L+zaRWojJ81RlY0YSE3heKzWLoDVo9+r0m/hd/THRbmyO9M5tV8IcsNmZAw",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
