@@ -28,6 +28,7 @@
     "context": {}
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "This tool is a vision of most important feature in the nyc ride",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
