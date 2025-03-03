@@ -62,7 +62,7 @@
             "type": "TEXT"
           }
         ],
-        "structuredPromptPrefix": "top 5 most common riders",
+        "structuredPromptPrefix": "what is a typical user ?",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
         "guardrailsPipelineSettings": {
