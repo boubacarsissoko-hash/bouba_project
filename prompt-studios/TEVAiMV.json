@@ -1,36 +1,6 @@
 {
   "name": "agent",
-  "prompts": [
-    {
-      "id": "l4d2u70pv1",
-      "prompt": {
-        "promptMode": "RAW_PROMPT",
-        "promptTemplateInputs": [],
-        "structuredPromptExamples": [],
-        "textPromptTemplateInputs": [],
-        "rawPromptText": "top 5 users of bike in new york",
-        "guardrailsPipelineSettings": {
-          "guardrails": []
-        },
-        "resultValidation": {
-          "expectedFormat": "NONE",
-          "requiredJSONObjectKeys": [],
-          "forbiddenTerms": []
-        }
-      },
-      "llmId": "agent:2XX8fPc6",
-      "containerSelection": {
-        "containerMode": "INHERIT"
-      },
-      "llmSettings": {
-        "stopSequences": []
-      },
-      "nbRows": 8,
-      "inlinePromptTemplateQueries": [],
-      "tags": [],
-      "starred": false
-    }
-  ],
+  "prompts": [],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
