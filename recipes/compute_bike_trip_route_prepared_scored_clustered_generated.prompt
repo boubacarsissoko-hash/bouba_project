@@ -1,0 +1,72 @@
+{
+  "associatedPromptStudioPromptId": "h7p8ml7r86",
+  "associatedPromptStudioId": "TEVAiMV",
+  "rawQueryOutputMode": "RAW",
+  "completionSettings": {
+    "stopSequences": []
+  },
+  "rawResponseOutputMode": "RAW_WITHOUT_TRACES",
+  "llmId": "agent:2XX8fPc6",
+  "prompt": {
+    "guardrailsPipelineSettings": {
+      "guardrails": []
+    },
+    "promptTemplateInputs": [
+      {
+        "datasetColumnName": "itinerary",
+        "name": "Itinerary",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "ride_id",
+        "name": "rider",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Bike_type",
+        "name": "bike",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Speed",
+        "name": "speed",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "cluster_labels",
+        "name": "clusters",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Distance_in_km",
+        "name": "distance",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Day_period",
+        "name": "period",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "Day_type",
+        "name": "day type",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "weekdays",
+        "name": "weekdays",
+        "type": "TEXT"
+      }
+    ],
+    "resultValidation": {
+      "requiredJSONObjectKeys": [],
+      "expectedFormat": "NONE",
+      "forbiddenTerms": []
+    },
+    "promptTemplateQueriesSource": "DATASET",
+    "structuredPromptExamples": [],
+    "textPromptTemplateInputs": [],
+    "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+    "structuredPromptPrefix": ""
+  }
+}
