@@ -87,6 +87,42 @@
       "inlinePromptTemplateQueries": [],
       "tags": [],
       "starred": false
+    },
+    {
+      "id": "66uk25tglr",
+      "prompt": {
+        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+        "promptTemplateInputs": [
+          {
+            "name": "input",
+            "type": "TEXT"
+          }
+        ],
+        "structuredPromptPrefix": "retrouve le trajet le plus long",
+        "structuredPromptExamples": [],
+        "textPromptTemplateInputs": [],
+        "guardrailsPipelineSettings": {
+          "guardrails": []
+        },
+        "resultValidation": {
+          "expectedFormat": "NONE",
+          "requiredJSONObjectKeys": [],
+          "forbiddenTerms": []
+        },
+        "promptTemplateQueriesSource": "DATASET"
+      },
+      "llmId": "agent:2XX8fPc6",
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      },
+      "llmSettings": {
+        "stopSequences": []
+      },
+      "dataset": "bike_trip_route_prepared_scored_clustered",
+      "nbRows": 8,
+      "inlinePromptTemplateQueries": [],
+      "tags": [],
+      "starred": false
     }
   ],
   "creationTag": {
