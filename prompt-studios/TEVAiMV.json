@@ -95,6 +95,7 @@
         "promptTemplateInputs": [
           {
             "name": "input",
+            "datasetColumnName": "itinerary",
             "type": "TEXT"
           }
         ],
