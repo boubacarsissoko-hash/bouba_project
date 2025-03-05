@@ -2,7 +2,7 @@
   "name": "Dataset_tool",
   "type": "DatasetRowLookup",
   "params": {
-    "datasetRef": "bike_trip_route_prepared_scored",
+    "datasetRef": "bike_trip_route_prepared",
     "retrievalMode": "MULTIPLE_RECORDS",
     "usableLookupColumns": [
       "ride_id",
