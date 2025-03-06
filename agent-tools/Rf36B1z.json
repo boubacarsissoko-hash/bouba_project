@@ -6,20 +6,10 @@
     "retrievalMode": "MULTIPLE_RECORDS",
     "usableLookupColumns": [
       "ride_id",
-      "Bike_type",
-      "weekday_rank",
-      "Day_type",
-      "weekdays",
-      "Day_period",
       "end_station_name",
       "start_station_name",
-      "start_geopoint",
-      "end_geopoint",
-      "Distance_in_km",
-      "Time_in_min",
-      "Speed",
-      "itinerary",
-      "cluster_labels"
+      "member_casual",
+      "rideable_type"
     ],
     "maxRecords": 1
   },
@@ -34,7 +24,7 @@
     "context": {}
   },
   "dkuProperties": [],
-  "additionalDescriptionForLLM": "This tool is a vision of most important feature in the nyc ride",
+  "additionalDescriptionForLLM": "",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
