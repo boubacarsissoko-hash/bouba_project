@@ -46,10 +46,11 @@
     "schema": "PUBLIC",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
+    "writeDescriptionsAsSQLComment": false,
     "noDropOnSchemaMismatch": true,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
-    "readColsWithUnknownTzAsDates": false,
-    "readSQLDateColsAsDSSDates": true,
+    "datetimenotzReadMode": "AS_STRING",
+    "dateonlyReadMode": "AS_DATE",
     "variablesExpansionLoopConfig": {
       "enabled": false,
       "mode": "CREATE_VARIABLE_FOR_EACH_COLUMN",
@@ -71,9 +72,9 @@
       {"name":"ended_at_parsed","type":"date"},
       {"name":"duration_time","type":"bigint"},
       {"name":"start_station_name","type":"string","maxLength":16777216},
-      {"name":"start_station_id","type":"double"},
+      {"name":"start_station_id","type":"bigint"},
       {"name":"end_station_name","type":"string","maxLength":16777216},
-      {"name":"end_station_id","type":"double"},
+      {"name":"end_station_id","type":"bigint"},
       {"name":"start_lat","type":"double"},
       {"name":"start_lng","type":"double"},
       {"name":"end_lat","type":"double"},
@@ -82,15 +83,16 @@
       {"name":"start_geopoint","type":"string","maxLength":16777216},
       {"name":"end_geopoint","type":"string","maxLength":16777216},
       {"name":"Distance","type":"double"},
-      {"name":"time","type":"bigint","comment":"Time in minutes"},
-      {"name":"distance","type":"double","comment":"Distance in meters"},
+      {"name":"time","type":"bigint"},
+      {"name":"distance","type":"double"},
       {"name":"itinerary","type":"string","maxLength":16777216},
       {"name":"output_error_message","type":"string","maxLength":16777216},
       {"name":"output_error_type","type":"string","maxLength":16777216},
       {"name":"output_error_raw","type":"string","maxLength":16777216}
     ],
-    "userModified": true
+    "userModified": false
   },
+  "typeSystemVersion": "V1",
   "dkuProperties": [],
   "metrics": {
     "probes": [
