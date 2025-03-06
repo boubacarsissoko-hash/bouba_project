@@ -2,14 +2,10 @@
   "name": "Dataset_tool",
   "type": "DatasetRowLookup",
   "params": {
-    "datasetRef": "Bike_trip_histories_2023_copy_filtered",
+    "datasetRef": "bike_trip_route_prepared_scored_clustered",
     "retrievalMode": "MULTIPLE_RECORDS",
     "usableLookupColumns": [
-      "ride_id",
-      "end_station_name",
-      "start_station_name",
-      "member_casual",
-      "rideable_type"
+      "end_station_name"
     ],
     "maxRecords": 1
   },
