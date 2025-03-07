@@ -124,35 +124,6 @@
       "inlinePromptTemplateQueries": [],
       "tags": [],
       "starred": false
-    },
-    {
-      "id": "xikye2fnph",
-      "prompt": {
-        "promptMode": "RAW_PROMPT",
-        "promptTemplateInputs": [],
-        "structuredPromptExamples": [],
-        "textPromptTemplateInputs": [],
-        "rawPromptText": "top 5 utilisateurs de casuals de velos",
-        "guardrailsPipelineSettings": {
-          "guardrails": []
-        },
-        "resultValidation": {
-          "expectedFormat": "NONE",
-          "requiredJSONObjectKeys": [],
-          "forbiddenTerms": []
-        }
-      },
-      "llmId": "agent:2XX8fPc6",
-      "containerSelection": {
-        "containerMode": "INHERIT"
-      },
-      "llmSettings": {
-        "stopSequences": []
-      },
-      "nbRows": 8,
-      "inlinePromptTemplateQueries": [],
-      "tags": [],
-      "starred": false
     }
   ],
   "creationTag": {
