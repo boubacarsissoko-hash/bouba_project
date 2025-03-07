@@ -74,7 +74,7 @@
       {"name":"start_station_name","type":"string","maxLength":16777216},
       {"name":"start_station_id","type":"bigint"},
       {"name":"end_station_name","type":"string","maxLength":16777216},
-      {"name":"end_station_id","type":"bigint"},
+      {"name":"end_station_id","type":"double"},
       {"name":"start_lat","type":"double"},
       {"name":"start_lng","type":"double"},
       {"name":"end_lat","type":"double"},
