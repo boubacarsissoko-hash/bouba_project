@@ -1,6 +1,49 @@
 {
   "name": "Prompt Studio 1",
-  "prompts": [],
+  "prompts": [
+    {
+      "id": "7p3da81gmj",
+      "prompt": {
+        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+        "promptTemplateInputs": [
+          {
+            "name": "vitesse",
+            "datasetColumnName": "Speed",
+            "type": "TEXT"
+          },
+          {
+            "name": "itinéraire",
+            "datasetColumnName": "itinerary",
+            "type": "TEXT"
+          }
+        ],
+        "structuredPromptPrefix": "quel itinéraire est le plus rapide",
+        "structuredPromptExamples": [],
+        "textPromptTemplateInputs": [],
+        "guardrailsPipelineSettings": {
+          "guardrails": []
+        },
+        "resultValidation": {
+          "expectedFormat": "NONE",
+          "requiredJSONObjectKeys": [],
+          "forbiddenTerms": []
+        },
+        "promptTemplateQueriesSource": "DATASET"
+      },
+      "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      },
+      "llmSettings": {
+        "stopSequences": []
+      },
+      "dataset": "bike_trip_route_prepared_scored",
+      "nbRows": 8,
+      "inlinePromptTemplateQueries": [],
+      "tags": [],
+      "starred": false
+    }
+  ],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
