@@ -124,6 +124,48 @@
       "inlinePromptTemplateQueries": [],
       "tags": [],
       "starred": false
+    },
+    {
+      "id": "zw5uaa7kiy",
+      "prompt": {
+        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+        "promptTemplateInputs": [
+          {
+            "name": "vitesse",
+            "datasetColumnName": "Speed",
+            "type": "TEXT"
+          },
+          {
+            "name": "Itinéraire",
+            "datasetColumnName": "itinerary",
+            "type": "TEXT"
+          }
+        ],
+        "structuredPromptPrefix": "quel est l’itinéraire le plus rapide ?",
+        "structuredPromptExamples": [],
+        "textPromptTemplateInputs": [],
+        "guardrailsPipelineSettings": {
+          "guardrails": []
+        },
+        "resultValidation": {
+          "expectedFormat": "NONE",
+          "requiredJSONObjectKeys": [],
+          "forbiddenTerms": []
+        },
+        "promptTemplateQueriesSource": "DATASET"
+      },
+      "llmId": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
+      "containerSelection": {
+        "containerMode": "INHERIT"
+      },
+      "llmSettings": {
+        "stopSequences": []
+      },
+      "dataset": "bike_trip_route_prepared_scored_clustered",
+      "nbRows": 8,
+      "inlinePromptTemplateQueries": [],
+      "tags": [],
+      "starred": false
     }
   ],
   "creationTag": {
