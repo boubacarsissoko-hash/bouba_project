@@ -139,6 +139,16 @@
             "name": "Itinéraire",
             "datasetColumnName": "itinerary",
             "type": "TEXT"
+          },
+          {
+            "name": "temps",
+            "datasetColumnName": "Time_in_min",
+            "type": "TEXT"
+          },
+          {
+            "name": "kilometre",
+            "datasetColumnName": "Distance_in_km",
+            "type": "TEXT"
           }
         ],
         "structuredPromptPrefix": "quel est l’itinéraire le plus rapide ?",
