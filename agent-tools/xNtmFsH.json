@@ -2,10 +2,23 @@
   "name": "Search_tool",
   "type": "Custom_agent_tool_google-search-tool_google-search-tool",
   "params": {
-    "config": {},
+    "config": {
+      "google_search_api_connection": {
+        "mode": "INLINE",
+        "inlinedConfig": {
+          "apiKey": "AIzaSyBCOXWDM41_7xVspwrGECF36aaP4MCDRj"
+        },
+        "inlinedPluginConfig": {}
+      },
+      "cx": "8755fedff01ae4fab"
+    },
     "containerExecSelection": {
       "containerMode": "INHERIT"
     }
+  },
+  "quickTestQuery": {
+    "input": {},
+    "context": {}
   },
   "dkuProperties": [],
   "creationTag": {
