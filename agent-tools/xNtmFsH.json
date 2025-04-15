@@ -1,0 +1,23 @@
+{
+  "name": "Search_tool",
+  "type": "Custom_agent_tool_google-search-tool_google-search-tool",
+  "params": {
+    "config": {},
+    "containerExecSelection": {
+      "containerMode": "INHERIT"
+    }
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1744732361809
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
