@@ -189,11 +189,11 @@
     ],
     "agents_descriptions": [],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "agent:2XX8fPc6",
+    "llm_id": "openai:OpenAI:gpt-3.5-turbo",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:twoMND5CXiWk9KI6ZAwxE4RaUI2pZ01KhxXZTI/r1hkfigzpsIQiSwLjnI8yWXDZ7NHHX/6+ZkGbeh8HvtF42pQs9FtbjRPoo6JZLqZSYIWDdC5Ex/9T",
+  "apiKey": "e:AES:X2:x/Ob4q9K67zTfmItrshPnaDCxwRzLhoCDTe+6a0E/4Ba7RevSSa3h2qH8XPU7hTkqXiUJEvxojglz7sg+xxWdqxcnfC8AigddiNOX3QXcimwF1sEdqTZ",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
