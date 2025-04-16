@@ -113,7 +113,18 @@
         "maxParallelRequestsPerProcess": 4
       },
       "toolsUsingAgentSettings": {
-        "tools": [],
+        "tools": [
+          {
+            "toolRef": "Rf36B1z"
+          },
+          {
+            "toolRef": "LdEn6ev"
+          },
+          {
+            "toolRef": "xNtmFsH"
+          }
+        ],
+        "llmId": "openai:OpenAI:gpt-4o",
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
