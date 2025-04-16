@@ -20,7 +20,7 @@
     "context": {}
   },
   "dkuProperties": [],
-  "additionalDescriptionForLLM": "",
+  "additionalDescriptionForLLM": "tu doit faire un look up de toutes les donnes du dataset",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
