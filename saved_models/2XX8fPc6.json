@@ -76,6 +76,53 @@
       "guardrailsPipelineSettings": {
         "guardrails": []
       }
+    },
+    {
+      "versionId": "v2",
+      "versionTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+          "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1744807720503
+      },
+      "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+          "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1744807720503
+      },
+      "pythonAgentSettings": {
+        "codeEnvSelection": {
+          "envMode": "INHERIT"
+        },
+        "containerExecSelection": {
+          "containerMode": "INHERIT"
+        },
+        "dependencies": [],
+        "supportsImageInputs": false,
+        "devMode": false,
+        "maxParallelRequestsPerProcess": 4
+      },
+      "pluginAgentSettings": {
+        "containerExecSelection": {
+          "containerMode": "INHERIT"
+        },
+        "devMode": false,
+        "maxParallelRequestsPerProcess": 4
+      },
+      "toolsUsingAgentSettings": {
+        "tools": [],
+        "containerExecSelection": {
+          "containerMode": "INHERIT"
+        },
+        "devMode": true,
+        "maxParallelRequestsPerProcess": 4
+      },
+      "guardrailsPipelineSettings": {
+        "guardrails": []
+      }
     }
   ],
   "conditionalOutputs": [],
