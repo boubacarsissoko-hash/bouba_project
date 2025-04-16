@@ -5,7 +5,7 @@
   "rebuildBehavior": "EXPLICIT",
   "cleanTemporaryVersionsPostJob": false,
   "name": "Visual Agent",
-  "activeVersion": "v1",
+  "activeVersion": "v2",
   "inlineVersions": [
     {
       "versionId": "v1",
