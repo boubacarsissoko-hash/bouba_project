@@ -116,12 +116,9 @@
         "tools": [
           {
             "toolRef": "Rf36B1z"
-          },
-          {
-            "toolRef": "xNtmFsH"
           }
         ],
-        "llmId": "openai:OpenAI:gpt-4o",
+        "llmId": "openai:OpenAI:gpt-3.5-turbo",
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
