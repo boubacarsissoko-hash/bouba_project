@@ -31,6 +31,7 @@
           "containerMode": "INHERIT"
         },
         "dependencies": [],
+        "supportsImageInputs": false,
         "devMode": false,
         "maxParallelRequestsPerProcess": 4
       },
@@ -52,7 +53,7 @@
             "additionalDescription": "use only this LLM"
           }
         ],
-        "llmId": "huggingfacelocal:test_HF:google/gemma-2-2b-it:TEXT_GENERATION_GEMMA:promptDriven\u003dtrue",
+        "llmId": "openai:OpenAI:gpt-4o-mini",
         "systemPromptAppend": "",
         "containerExecSelection": {
           "containerMode": "INHERIT"
