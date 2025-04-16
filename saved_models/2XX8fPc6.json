@@ -51,6 +51,9 @@
           {
             "toolRef": "LdEn6ev",
             "additionalDescription": "use only this LLM"
+          },
+          {
+            "toolRef": "xNtmFsH"
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o-mini",
