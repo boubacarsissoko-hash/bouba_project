@@ -6,6 +6,7 @@
     "enableJavascriptModules": true,
     "autoStartBackend": true,
     "hideJSSecurityPanel": true,
+    "hideWebAppConfig": false,
     "envSelection": {
       "envMode": "INHERIT"
     },
@@ -193,11 +194,11 @@
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "agent:2XX8fPc6",
+    "llm_id": "openai:OpenAI:gpt-4o-mini",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:BcTWlOOKSDM71bgSr3KmmaE2L2ZfOUtZHlbEP0+UzFRlX0aID/gCUQ1BaYSrDuI4qoFyDhGa5DdFAkmpvXwz/unKB5B8F+fjiJyddbf/To+wMvEE9bB9",
+  "apiKey": "e:AES:X2:ebJ7iQVky0Orr6yW49ANohtZtwLmhcsWv+aGpgc4cu04PWrOJHpV2txUDsv/WOUSTsY/gJxvCUXOMhddgrabTC0VDfMamKJq0D0nfat3rImNNrQc8Yz1",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
