@@ -21,6 +21,7 @@
     "context": {}
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "recherche sur internet si tu sais pas mais specifie le",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
