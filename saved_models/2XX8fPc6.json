@@ -119,7 +119,7 @@
             "additionalDescription": "utilise ce tool quand je te parle de tout ce qui est sujet a des trajets a velo a new york"
           }
         ],
-        "llmId": "openai:OpenAI:gpt-4o-mini",
+        "llmId": "openai:OpenAI:gpt-4o",
         "systemPromptAppend": "utilise ce LLM pour repondre a des question sur des trajets a velo a new york",
         "containerExecSelection": {
           "containerMode": "INHERIT"
