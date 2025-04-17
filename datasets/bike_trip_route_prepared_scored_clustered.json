@@ -85,7 +85,7 @@
       {"name":"Time_in_min","type":"bigint","comment":"temps en minutes"},
       {"name":"Speed","type":"double","comment":"vitesse"},
       {"name":"itinerary","type":"string","comment":"itineraire des geopoint","maxLength":16777216},
-      {"name":"cluster_labels","type":"string","maxLength":16777216}
+      {"name":"cluster_labels","type":"string","comment":"clusters","maxLength":16777216}
     ],
     "userModified": true
   },
