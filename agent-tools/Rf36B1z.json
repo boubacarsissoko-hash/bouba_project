@@ -5,9 +5,43 @@
     "datasetRef": "bike_trip_route_prepared_scored_clustered",
     "retrievalMode": "MULTIPLE_RECORDS",
     "usableLookupColumns": [
-      "end_station_name"
+      "end_station_name",
+      "itinerary",
+      "Speed",
+      "ride_id",
+      "Bike_type",
+      "started_at_parsed",
+      "weekday_rank",
+      "Day_type",
+      "weekdays",
+      "Started_at_hour",
+      "Day_period",
+      "start_station_name",
+      "member_casual",
+      "end_geopoint",
+      "start_geopoint",
+      "Distance_in_km",
+      "Time_in_min"
     ],
-    "maxRecords": 1
+    "maxRecords": 1,
+    "returnedColumns": [
+      "ride_id",
+      "Bike_type",
+      "started_at_parsed",
+      "weekday_rank",
+      "Day_type",
+      "weekdays",
+      "Day_period",
+      "start_station_name",
+      "end_station_name",
+      "member_casual",
+      "Distance_in_km",
+      "Time_in_min",
+      "Speed",
+      "itinerary",
+      "start_geopoint",
+      "end_geopoint"
+    ]
   },
   "quickTestQuery": {
     "input": {
@@ -20,7 +54,7 @@
     "context": {}
   },
   "dkuProperties": [],
-  "additionalDescriptionForLLM": "tu doit faire un look up de toutes les donnes du dataset",
+  "additionalDescriptionForLLM": "utilise les colonnes avec des metadonnes",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
