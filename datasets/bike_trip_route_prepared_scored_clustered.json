@@ -62,7 +62,7 @@
   "schema": {
     "columns": [
       {"name":"ride_id","type":"string","comment":"l\u0027identifiant d\u0027un vélo","maxLength":16777216},
-      {"name":"Bike_type","type":"string","maxLength":16777216},
+      {"name":"Bike_type","type":"string","comment":"Le type de velo","maxLength":16777216},
       {"name":"started_at_parsed","type":"date"},
       {"name":"weekday_rank","type":"bigint"},
       {"name":"Day_type","type":"string","maxLength":16777216},
