@@ -83,7 +83,7 @@
       {"name":"end_geopoint","type":"string","comment":"geopoint de fin de trajet","maxLength":16777216},
       {"name":"Distance_in_km","type":"double","comment":"distance en KM"},
       {"name":"Time_in_min","type":"bigint","comment":"temps en minutes"},
-      {"name":"Speed","type":"double"},
+      {"name":"Speed","type":"double","comment":"vitesse"},
       {"name":"itinerary","type":"string","maxLength":16777216},
       {"name":"cluster_labels","type":"string","maxLength":16777216}
     ],
