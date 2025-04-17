@@ -72,7 +72,7 @@
       {"name":"ended_at_parsed","type":"date","comment":"date et heure de fin de trajet"},
       {"name":"start_station_name","type":"string","comment":"nom de station de départ","maxLength":16777216},
       {"name":"start_station_id","type":"double"},
-      {"name":"end_station_name","type":"string","maxLength":16777216},
+      {"name":"end_station_name","type":"string","comment":"nom de station d’arrivée","maxLength":16777216},
       {"name":"end_station_id","type":"double"},
       {"name":"start_lat","type":"double"},
       {"name":"start_lng","type":"double"},
