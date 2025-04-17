@@ -80,7 +80,7 @@
       {"name":"end_lng","type":"double"},
       {"name":"member_casual","type":"string","comment":"type d\u0027abonnement, abonné ou non abonné","maxLength":16777216},
       {"name":"start_geopoint","type":"string","comment":"geopoint de debut de trajet","maxLength":16777216},
-      {"name":"end_geopoint","type":"string","maxLength":16777216},
+      {"name":"end_geopoint","type":"string","comment":"geopoint de fin de trajet","maxLength":16777216},
       {"name":"Distance_in_km","type":"double"},
       {"name":"Time_in_min","type":"bigint"},
       {"name":"Speed","type":"double"},
