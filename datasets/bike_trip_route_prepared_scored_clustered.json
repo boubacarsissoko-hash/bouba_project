@@ -68,7 +68,7 @@
       {"name":"Day_type","type":"string","comment":"jours de semaine et weekends","maxLength":16777216},
       {"name":"weekdays","type":"string","comment":"nom des jours de la semaine","maxLength":16777216},
       {"name":"Started_at_hour","type":"bigint"},
-      {"name":"Day_period","type":"string","maxLength":16777216},
+      {"name":"Day_period","type":"string","comment":"periode de la journée matin/après-midi","maxLength":16777216},
       {"name":"ended_at_parsed","type":"date"},
       {"name":"start_station_name","type":"string","maxLength":16777216},
       {"name":"start_station_id","type":"double"},
