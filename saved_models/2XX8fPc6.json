@@ -116,7 +116,7 @@
         "tools": [
           {
             "toolRef": "Rf36B1z",
-            "additionalDescription": "utilise ce tool quand je te parle de tout ce qui est sujet a des trajets a velo a new york"
+            "additionalDescription": "utilise ce tool quand je te parle de tout ce qui est sujet a des trajets a velo a new york et aussi des utilisateurs et leurs habitudes d\u0027utilisation"
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o",
