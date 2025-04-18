@@ -67,7 +67,7 @@
             "type": "TEXT"
           }
         ],
-        "structuredPromptPrefix": "quel itinéraire est le plus rapide",
+        "structuredPromptPrefix": "quel est l’itinéraire le plus commun ?",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
         "guardrailsPipelineSettings": {
