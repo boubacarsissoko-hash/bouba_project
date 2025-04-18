@@ -84,7 +84,7 @@
       {"name":"end_geopoint","type":"string","maxLength":16777216},
       {"name":"Distance","type":"double"},
       {"name":"time","type":"bigint"},
-      {"name":"distance","type":"double"},
+      {"name":"distance","type":"double","comment":"Distance"},
       {"name":"itinerary","type":"string","comment":"Itinéraire","maxLength":16777216},
       {"name":"output_error_message","type":"string","maxLength":16777216},
       {"name":"output_error_type","type":"string","maxLength":16777216},
