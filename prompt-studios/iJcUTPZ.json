@@ -15,6 +15,56 @@
             "name": "itinéraire",
             "datasetColumnName": "itinerary",
             "type": "TEXT"
+          },
+          {
+            "name": "utilisateur",
+            "datasetColumnName": "ride_id",
+            "type": "TEXT"
+          },
+          {
+            "name": "type de velo",
+            "datasetColumnName": "Bike_type",
+            "type": "TEXT"
+          },
+          {
+            "name": "date de depart",
+            "datasetColumnName": "started_at_parsed",
+            "type": "TEXT"
+          },
+          {
+            "name": "date de fin",
+            "datasetColumnName": "ended_at_parsed",
+            "type": "TEXT"
+          },
+          {
+            "name": "station de debut",
+            "datasetColumnName": "start_station_name",
+            "type": "TEXT"
+          },
+          {
+            "name": "station de fin",
+            "datasetColumnName": "end_station_name",
+            "type": "TEXT"
+          },
+          {
+            "name": "minutes passes",
+            "datasetColumnName": "Time_in_min",
+            "type": "TEXT"
+          },
+          {
+            "name": "distance en km",
+            "datasetColumnName": "Distance_in_km",
+            "type": "TEXT"
+          },
+          {
+            "name": "type de jours",
+            "datasetColumnName": "Day_type",
+            "type": "TEXT"
+          },
+          {
+            "name": "journée",
+            "datasetColumnName": "Day_period",
+            "type": "TEXT"
           }
         ],
         "structuredPromptPrefix": "quel itinéraire est le plus rapide",
@@ -30,15 +80,15 @@
         },
         "promptTemplateQueriesSource": "DATASET"
       },
-      "llmId": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
+      "llmId": "openai:OpenAI:gpt-4o",
       "containerSelection": {
         "containerMode": "INHERIT"
       },
       "llmSettings": {
         "stopSequences": []
       },
-      "dataset": "bike_trip_route_prepared_scored",
-      "nbRows": 8,
+      "dataset": "bike_trip_route_prepared_scored_clustered",
+      "nbRows": 10,
       "inlinePromptTemplateQueries": [],
       "tags": [],
       "starred": false
