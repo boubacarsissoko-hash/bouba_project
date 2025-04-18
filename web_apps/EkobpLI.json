@@ -195,11 +195,11 @@
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "openai:OpenAI:gpt-4o",
+    "llm_id": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:Q7vXBmy3/X+XTGnGh/W+z0O76fW4nMfk3LdAWFz0PfEJxHFuyIKsaY74AVfzj/F5y4dO6cGbJxmC8Adp4XuiIg+wAw+sBceHMULaFtLCpZF8V0ThfjAj",
+  "apiKey": "e:AES:X2:wyxMwSgQalWOxQ5eZK9AR86mxAK8FL5vFa4ll9Rn7Tgr6dDsFTFUE5IHwZ6blLlq0CS8oqMA47QnqF7VUg6oA9hYTPfBqi6sS2R09ZA+TOxJguCfroz0",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
