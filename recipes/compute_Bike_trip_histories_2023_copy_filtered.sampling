@@ -1,4 +1,18 @@
 {
+  "uiData": {
+    "mode": "\u0026\u0026",
+    "$latestOperator": "\u0026\u0026",
+    "$filterOptions": "rules",
+    "conditions": [
+      {
+        "input": "ride_id",
+        "col": "rideable_type",
+        "$showList": false,
+        "operator": "contains"
+      }
+    ]
+  },
+  "$status": {},
   "distinct": false,
   "enabled": false
 }
