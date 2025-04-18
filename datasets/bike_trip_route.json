@@ -61,7 +61,7 @@
   },
   "schema": {
     "columns": [
-      {"name":"ride_id","type":"string","maxLength":16777216},
+      {"name":"ride_id","type":"string","comment":"Identifiants des utilisateurs","maxLength":16777216},
       {"name":"Bike_type","type":"string","maxLength":16777216},
       {"name":"started_at_parsed","type":"date"},
       {"name":"weekday_rank","type":"bigint"},
@@ -90,7 +90,7 @@
       {"name":"output_error_type","type":"string","maxLength":16777216},
       {"name":"output_error_raw","type":"string","maxLength":16777216}
     ],
-    "userModified": false
+    "userModified": true
   },
   "typeSystemVersion": "V1",
   "dkuProperties": [],
