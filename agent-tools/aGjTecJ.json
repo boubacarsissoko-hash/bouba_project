@@ -3,9 +3,38 @@
   "type": "DatasetRowLookup",
   "params": {
     "retrievalMode": "SINGLE_RECORD",
-    "maxRecords": 5
+    "maxRecords": 5,
+    "datasetRef": "bike_trip_route",
+    "usableLookupColumns": [
+      "ride_id",
+      "Bike_type",
+      "started_at_parsed",
+      "Day_type",
+      "weekdays",
+      "Day_period",
+      "duration_time",
+      "Started_at_hour",
+      "ended_at_parsed",
+      "start_station_name",
+      "end_station_name",
+      "member_casual",
+      "Distance",
+      "time",
+      "itinerary"
+    ]
+  },
+  "quickTestQuery": {
+    "input": {
+      "filter": {
+        "column": "\u003cCOLUMN_NAME\u003e",
+        "operator": "EQUALS",
+        "value": "\u003cVALUE\u003e"
+      }
+    },
+    "context": {}
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "use this dataset to explore large request like ranking of usage or habits of users",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
