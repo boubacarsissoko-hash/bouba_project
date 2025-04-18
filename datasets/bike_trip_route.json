@@ -70,7 +70,7 @@
       {"name":"Started_at_hour","type":"bigint"},
       {"name":"Day_period","type":"string","comment":"Période de la journée","maxLength":16777216},
       {"name":"ended_at_parsed","type":"date","comment":"date de fin de trajet"},
-      {"name":"duration_time","type":"bigint"},
+      {"name":"duration_time","type":"bigint","comment":"Durée de trajet"},
       {"name":"start_station_name","type":"string","maxLength":16777216},
       {"name":"start_station_id","type":"bigint"},
       {"name":"end_station_name","type":"string","maxLength":16777216},
