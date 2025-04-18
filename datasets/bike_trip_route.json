@@ -63,7 +63,7 @@
     "columns": [
       {"name":"ride_id","type":"string","comment":"Identifiants des utilisateurs","maxLength":16777216},
       {"name":"Bike_type","type":"string","comment":"type de velo","maxLength":16777216},
-      {"name":"started_at_parsed","type":"date","comment":"depart de trajet"},
+      {"name":"started_at_parsed","type":"date","comment":"date de depart de trajet"},
       {"name":"weekday_rank","type":"bigint"},
       {"name":"Day_type","type":"string","comment":"type de journée","maxLength":16777216},
       {"name":"weekdays","type":"string","comment":"jour de la semaine","maxLength":16777216},
