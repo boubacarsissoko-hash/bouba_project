@@ -1,5 +1,5 @@
 {
-  "name": "Dataset_tool",
+  "name": "Dataset_Sampled_tool",
   "type": "DatasetRowLookup",
   "params": {
     "datasetRef": "bike_trip_route_prepared_scored_clustered",
