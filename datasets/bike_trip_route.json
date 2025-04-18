@@ -73,7 +73,7 @@
       {"name":"duration_time","type":"bigint","comment":"Durée de trajet"},
       {"name":"start_station_name","type":"string","comment":"station de départ","maxLength":16777216},
       {"name":"start_station_id","type":"bigint"},
-      {"name":"end_station_name","type":"string","maxLength":16777216},
+      {"name":"end_station_name","type":"string","comment":"Station d’arrivée","maxLength":16777216},
       {"name":"end_station_id","type":"double"},
       {"name":"start_lat","type":"double"},
       {"name":"start_lng","type":"double"},
