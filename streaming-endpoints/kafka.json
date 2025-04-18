@@ -1,0 +1,41 @@
+{
+  "type": "kafka",
+  "schema": {
+    "columns": [],
+    "userModified": false
+  },
+  "params": {
+    "formatType": "json",
+    "formatParams": {
+      "columnNames": []
+    },
+    "keyFormatType": "single",
+    "keyFormatParams": {
+      "columnType": "BYTEARRAY"
+    },
+    "consumerParams": {
+      "properties": [],
+      "ignoreTombstones": true
+    },
+    "producerParams": {
+      "provideTimestamp": false
+    },
+    "ksqlParams": {
+      "syncAs": "STREAM",
+      "windowType": "NONE",
+      "properties": []
+    }
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1745011311938
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
