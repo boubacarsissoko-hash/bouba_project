@@ -21,7 +21,7 @@
     "context": {}
   },
   "dkuProperties": [],
-  "additionalDescriptionForLLM": "recherche sur internet si tu sais pas mais specifie le",
+  "additionalDescriptionForLLM": "utilise se tool pour genere des liens vers google maps avec les itinéraires inclus",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
