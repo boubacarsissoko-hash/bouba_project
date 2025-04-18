@@ -1,0 +1,21 @@
+{
+  "name": "Dataset_unsampled_tool",
+  "type": "DatasetRowLookup",
+  "params": {
+    "retrievalMode": "SINGLE_RECORD",
+    "maxRecords": 5
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1745013209792
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
