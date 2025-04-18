@@ -65,9 +65,14 @@
             "name": "journée",
             "datasetColumnName": "Day_period",
             "type": "TEXT"
+          },
+          {
+            "name": "zone",
+            "datasetColumnName": "cluster_labels",
+            "type": "TEXT"
           }
         ],
-        "structuredPromptPrefix": "quel est l’itinéraire le plus commun ?",
+        "structuredPromptPrefix": "quels sont les 3 itineraires les plus utilisés ?",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
         "guardrailsPipelineSettings": {
