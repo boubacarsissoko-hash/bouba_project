@@ -187,13 +187,19 @@
     "agents_ids": [
       "BIKE:agent:2XX8fPc6"
     ],
-    "agents_descriptions": [],
+    "agents_descriptions": [
+      {
+        "$$hashKey": "object:17302",
+        "agent_id": "BIKE:agent:2XX8fPc6",
+        "agent_description": "you are an agent that will retrieve data from the project bike"
+      }
+    ],
     "logging_dataset": "Conversation_History_Datase",
     "llm_id": "openai:OpenAI:gpt-4o",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:TAtGRZNyJsG3ZPGh0YxRbuaNdmxg+3ATn80IbX56Ezh1UMvOtdIZJqp1fXDBOHz9p9FtaF4vqo4a1AUk1r7tNYGXYPoa+rUaePk/Hewr3qzfI5UHiF7z",
+  "apiKey": "e:AES:X2:KGE2Zl/gAEf1JXppP/0FMOW05+OxO1FKgVFdGKNhQ8E+IONOmxM06g8TdchQmpfFklCZ2iq4HcQHD8WdATB/8L1a7Y06DUVRdKVcFtkBR71s83OV2zdv",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
