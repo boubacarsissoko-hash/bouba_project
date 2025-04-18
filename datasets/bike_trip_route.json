@@ -65,7 +65,7 @@
       {"name":"Bike_type","type":"string","comment":"type de velo","maxLength":16777216},
       {"name":"started_at_parsed","type":"date","comment":"depart de trajet"},
       {"name":"weekday_rank","type":"bigint"},
-      {"name":"Day_type","type":"string","maxLength":16777216},
+      {"name":"Day_type","type":"string","comment":"type de journée","maxLength":16777216},
       {"name":"weekdays","type":"string","maxLength":16777216},
       {"name":"Started_at_hour","type":"bigint"},
       {"name":"Day_period","type":"string","maxLength":16777216},
