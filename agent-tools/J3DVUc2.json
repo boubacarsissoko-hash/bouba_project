@@ -1,0 +1,22 @@
+{
+  "name": "promptool",
+  "type": "LLMMeshLLMQuery",
+  "params": {
+    "completionSettings": {
+      "stopSequences": []
+    }
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1745011538371
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
