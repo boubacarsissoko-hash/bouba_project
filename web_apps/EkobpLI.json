@@ -191,7 +191,7 @@
       {
         "$$hashKey": "object:17302",
         "agent_id": "BIKE:agent:2XX8fPc6",
-        "agent_description": "you are an agent that will retrieve data from the project bike"
+        "agent_description": "you are an agent that will retrieve data from the bike project"
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
@@ -199,7 +199,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:KGE2Zl/gAEf1JXppP/0FMOW05+OxO1FKgVFdGKNhQ8E+IONOmxM06g8TdchQmpfFklCZ2iq4HcQHD8WdATB/8L1a7Y06DUVRdKVcFtkBR71s83OV2zdv",
+  "apiKey": "e:AES:X2:Q7vXBmy3/X+XTGnGh/W+z0O76fW4nMfk3LdAWFz0PfEJxHFuyIKsaY74AVfzj/F5y4dO6cGbJxmC8Adp4XuiIg+wAw+sBceHMULaFtLCpZF8V0ThfjAj",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
