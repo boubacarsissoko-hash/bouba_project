@@ -54,7 +54,7 @@
     "context": {}
   },
   "dkuProperties": [],
-  "additionalDescriptionForLLM": "utilise les colonnes avec des metadonnes",
+  "additionalDescriptionForLLM": "utilise les colonnes avec des metadonnes\nles metadonnes vont de guider dans tes reponses",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
