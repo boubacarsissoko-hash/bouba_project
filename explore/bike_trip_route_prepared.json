@@ -3,9 +3,138 @@
     "steps": [],
     "maxProcessedMemTableBytes": -1,
     "columnsSelection": {
-      "mode": "ALL"
+      "mode": "ALL",
+      "list": [
+        {
+          "name": "ride_id",
+          "d": true
+        },
+        {
+          "name": "Bike_type",
+          "d": true
+        },
+        {
+          "name": "started_at_parsed",
+          "d": true
+        },
+        {
+          "name": "Season",
+          "d": true
+        },
+        {
+          "name": "weekday_rank",
+          "d": true
+        },
+        {
+          "name": "Day_type",
+          "d": true
+        },
+        {
+          "name": "weekdays",
+          "d": true
+        },
+        {
+          "name": "Started_at_hour",
+          "d": true
+        },
+        {
+          "name": "Day_period",
+          "d": true
+        },
+        {
+          "name": "ended_at_parsed",
+          "d": true
+        },
+        {
+          "name": "start_station_name",
+          "d": true
+        },
+        {
+          "name": "start_station_id",
+          "d": true
+        },
+        {
+          "name": "end_station_name",
+          "d": true
+        },
+        {
+          "name": "end_station_id",
+          "d": true
+        },
+        {
+          "name": "start_lat",
+          "d": true
+        },
+        {
+          "name": "start_lng",
+          "d": true
+        },
+        {
+          "name": "end_lat",
+          "d": true
+        },
+        {
+          "name": "end_lng",
+          "d": true
+        },
+        {
+          "name": "member_casual",
+          "d": true
+        },
+        {
+          "name": "start_geopoint",
+          "d": true
+        },
+        {
+          "name": "end_geopoint",
+          "d": true
+        },
+        {
+          "name": "Distance_in_km",
+          "d": true
+        },
+        {
+          "name": "Time_in_min",
+          "d": true
+        },
+        {
+          "name": "Speed",
+          "d": true
+        },
+        {
+          "name": "itinerary",
+          "d": true
+        }
+      ]
     },
-    "columnWidthsByName": {},
+    "columnOrder": [],
+    "columnWidthsByName": {
+      "ride_id": 127,
+      "Bike_type": 113,
+      "started_at_parsed": 183,
+      "Season": 100,
+      "weekday_rank": 105,
+      "Day_type": 106,
+      "weekdays": 106,
+      "Started_at_hour": 128,
+      "Day_period": 120,
+      "ended_at_parsed": 183,
+      "start_station_name": 246,
+      "start_station_id": 135,
+      "end_station_name": 246,
+      "end_station_id": 134,
+      "start_lat": 141,
+      "start_lng": 141,
+      "end_lat": 141,
+      "end_lng": 141,
+      "member_casual": 113,
+      "start_geopoint": 300,
+      "end_geopoint": 300,
+      "Distance_in_km": 134,
+      "Time_in_min": 100,
+      "Speed": 134,
+      "itinerary": 300
+    },
     "columnUseScientificNotationByName": {},
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
@@ -31,14 +160,14 @@
           "rules": []
         },
         "samplingMethod": "HEAD_SEQUENTIAL",
-        "maxRecords": 10000,
+        "maxRecords": 100000000000,
         "targetRatio": 0.02,
         "ascending": true,
         "withinFirstN": -1,
         "maxReadUncompressedBytes": -1
       },
       "autoRefreshSample": false,
-      "_refreshTrigger": 0
+      "_refreshTrigger": 1745053262507
     },
     "vizSampling": {
       "selection": {
@@ -63,7 +192,9 @@
       "autoRefreshSample": false,
       "_refreshTrigger": 0
     },
-    "exploreUIParams": {},
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
     "globalSearchQuery": "",
     "explorationFilters": [],
     "previewMode": "ALL_ROWS"
@@ -237,7 +368,9 @@
                 "fontColor": "AUTO",
                 "hasBackground": false,
                 "backgroundColor": "#D9D9D9BF"
-              }
+              },
+              "addDetails": false,
+              "additionalMeasures": []
             },
             "colorRules": []
           }
@@ -328,7 +461,9 @@
                 "fontColor": "AUTO",
                 "hasBackground": false,
                 "backgroundColor": "#D9D9D9BF"
-              }
+              },
+              "addDetails": false,
+              "additionalMeasures": []
             },
             "colorRules": []
           }
@@ -487,6 +622,17 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
+          }
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
@@ -628,6 +774,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -636,6 +783,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -674,6 +822,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -686,17 +835,22 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
@@ -893,7 +1047,9 @@
                 "fontColor": "AUTO",
                 "hasBackground": false,
                 "backgroundColor": "#D9D9D9BF"
-              }
+              },
+              "addDetails": false,
+              "additionalMeasures": []
             },
             "colorRules": []
           }
@@ -982,7 +1138,9 @@
                 "fontColor": "AUTO",
                 "hasBackground": false,
                 "backgroundColor": "#D9D9D9BF"
-              }
+              },
+              "addDetails": false,
+              "additionalMeasures": []
             },
             "colorRules": []
           }
@@ -1141,6 +1299,17 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
+          }
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
@@ -1282,6 +1451,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -1290,6 +1460,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -1328,6 +1499,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -1340,17 +1512,22 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
@@ -1572,7 +1749,9 @@
                 "fontColor": "AUTO",
                 "hasBackground": false,
                 "backgroundColor": "#D9D9D9BF"
-              }
+              },
+              "addDetails": false,
+              "additionalMeasures": []
             },
             "colorRules": []
           }
@@ -1773,6 +1952,17 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
+          }
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
@@ -1918,6 +2108,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -1926,6 +2117,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -1963,6 +2155,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -1975,17 +2168,22 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
@@ -2300,6 +2498,17 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
+          }
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
@@ -2441,6 +2650,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -2449,6 +2659,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -2487,6 +2698,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -2499,17 +2711,22 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
@@ -2756,6 +2973,17 @@
             "backgroundColor": "#D9D9D9BF"
           }
         },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
+          }
+        },
         "chartHeight": 200,
         "singleXAxis": true,
         "multiTooltips": false,
@@ -2786,6 +3014,7 @@
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "computeMode": "NORMAL",
         "xAxisMode": "NORMAL",
         "yAxisMode": "NORMAL",
         "pieOptions": {
@@ -2896,6 +3125,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -2904,6 +3134,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -2948,6 +3179,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -2960,17 +3192,22 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
