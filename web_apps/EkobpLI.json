@@ -4,7 +4,7 @@
   "params": {
     "backendEnabled": true,
     "enableJavascriptModules": true,
-    "autoStartBackend": true,
+    "autoStartBackend": false,
     "hideJSSecurityPanel": true,
     "hideWebAppConfig": false,
     "envSelection": {
@@ -199,7 +199,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:Q/18QctsFQlAjhRWTTG2aZnJ3mliAN/zfZ1OJFDMR8vEWWp+pdVjLyL/C5aXnFRaYY9mSHK+DU3ksNEXvKo1W82n3QfE4Nd/WoBsbz1HiM2yEDbwhEU0",
+  "apiKey": "e:AES:X2:3avkToZDIK7ecj0rzo/jT4dyD7DiyqarK/n1d/PEWkx05+GBdRBwODxmWfgQevSrKY2J3Dm2WiHA/X2E+qBB5FhRTVlhH3qfMzbBSgUc7cv3DvtULxxB",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
