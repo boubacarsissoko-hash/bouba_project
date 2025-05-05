@@ -61,6 +61,9 @@
         "containerExecSelection": {
           "containerMode": "INHERIT"
         },
+        "completionSettings": {
+          "stopSequences": []
+        },
         "devMode": true,
         "maxParallelRequestsPerProcess": 4
       },
@@ -128,9 +131,12 @@
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o",
-        "systemPromptAppend": "utilise ce LLM pour repondre a des question sur des trajets a velo a new york sur le projet uniquement",
+        "systemPromptAppend": "en tant qu\u0027expert de la mobilité en velo a new york  reponds a des question sur des trajets a velo a new york sur le projet uniquement",
         "containerExecSelection": {
           "containerMode": "INHERIT"
+        },
+        "completionSettings": {
+          "stopSequences": []
         },
         "devMode": true,
         "maxParallelRequestsPerProcess": 4
@@ -158,7 +164,8 @@
   "flowOptions": {
     "virtualizable": false,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "metrics": {
     "probes": [],
