@@ -27,7 +27,7 @@
       "key": "prompt"
     }
   ],
-  "contextColumnName": "None - no column selected",
+  "contextColumnName": "llm_context",
   "bertScoreModelType": "bert-base-uncased",
   "selection": {
     "useMemTable": false,
