@@ -85,9 +85,7 @@
       {"name":"llm_context","type":"string"},
       {"name":"generated_media","type":"string"},
       {"name":"answerRelevancy","type":"double"},
-      {"name":"faithfulness","type":"double"},
-      {"name":"dkuParsedContexts","type":"array","arrayContent":{"type":"string"}
-      }
+      {"name":"faithfulness","type":"double"}
     ],
     "userModified": true
   },
