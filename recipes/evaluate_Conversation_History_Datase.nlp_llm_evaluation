@@ -4,7 +4,7 @@
     "stopSequences": [],
     "temperature": 0
   },
-  "inputFormat": "DATAIKU_ANSWERS",
+  "inputFormat": "CUSTOM",
   "bleuTokenizer": "13a",
   "embeddingSettings": {
     "chunkOverlapCharacters": 80,
@@ -27,7 +27,7 @@
       "key": "prompt"
     }
   ],
-  "contextColumnName": "sources",
+  "contextColumnName": "llm_raw_response",
   "bertScoreModelType": "bert-base-uncased",
   "selection": {
     "useMemTable": false,
