@@ -67,7 +67,9 @@
     }
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"date","type":"date"}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
