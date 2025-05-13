@@ -13,7 +13,16 @@
   },
   "llmTaskType": "QUESTION_ANSWERING",
   "customMetrics": [],
-  "labels": [],
+  "labels": [
+    {
+      "value": "Mistral 7B",
+      "key": "LLM"
+    },
+    {
+      "value": "V1",
+      "key": "KB"
+    }
+  ],
   "contextColumnName": "sources",
   "bertScoreModelType": "bert-base-uncased",
   "selection": {
@@ -40,5 +49,8 @@
   "completionLLMId": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
   "outputColumnName": "answer",
   "failOnErrors": true,
-  "metrics": []
+  "metrics": [
+    "answerRelevancy",
+    "faithfulness"
+  ]
 }
