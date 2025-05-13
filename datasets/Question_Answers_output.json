@@ -83,7 +83,9 @@
       {"name":"timestamp","type":"string"},
       {"name":"state","type":"string"},
       {"name":"llm_context","type":"string"},
-      {"name":"generated_media","type":"string"}
+      {"name":"generated_media","type":"string"},
+      {"name":"dkuParsedContexts","type":"array","arrayContent":{"type":"string"}
+      }
     ],
     "userModified": true
   },
