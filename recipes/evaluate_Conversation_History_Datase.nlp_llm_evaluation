@@ -19,8 +19,12 @@
       "key": "LLM"
     },
     {
-      "value": "V1",
+      "value": "v1",
       "key": "KB"
+    },
+    {
+      "value": "v1",
+      "key": "prompt"
     }
   ],
   "contextColumnName": "sources",
