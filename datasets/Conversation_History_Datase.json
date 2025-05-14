@@ -1,5 +1,5 @@
 {
-  "type": "PostgreSQL",
+  "type": "Snowflake",
   "managed": true,
   "featureGroup": false,
   "checklists": {
@@ -12,7 +12,8 @@
   "flowOptions": {
     "virtualizable": true,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "readWriteOptions": {
     "preserveOrder": false,
@@ -37,17 +38,17 @@
   },
   "tags": [],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "api-node-referenced-data",
+    "connection": "managed-snowflake",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${NODE}_conversation_history_datase_${projectKey}",
+    "table": "${NODE}_${projectKey}_CONVERSATION_HISTORY_DATASE",
+    "schema": "PUBLIC",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
-    "writeDescriptionsAsSQLComment": true,
-    "noDropOnSchemaMismatch": true,
+    "writeDescriptionsAsSQLComment": false,
+    "noDropOnSchemaMismatch": false,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "datetimenotzReadMode": "AS_IS",
     "dateonlyReadMode": "AS_IS",
@@ -61,24 +62,24 @@
   },
   "schema": {
     "columns": [
-      {"name":"conversation_id","type":"string"},
-      {"name":"conversation_name","type":"string"},
-      {"name":"llm_name","type":"string"},
-      {"name":"user","type":"string"},
-      {"name":"message_id","type":"string"},
-      {"name":"question","type":"string"},
-      {"name":"answer","type":"string"},
-      {"name":"filters","type":"string"},
-      {"name":"sources","type":"string"},
-      {"name":"feedback_value","type":"string"},
-      {"name":"feedback_choice","type":"string"},
-      {"name":"feedback_message","type":"string"},
-      {"name":"timestamp","type":"string"},
-      {"name":"state","type":"string"},
-      {"name":"llm_context","type":"string"},
-      {"name":"generated_media","type":"string"}
+      {"name":"conversation_id","type":"string","maxLength":16777216},
+      {"name":"conversation_name","type":"string","maxLength":16777216},
+      {"name":"llm_name","type":"string","maxLength":16777216},
+      {"name":"user","type":"string","maxLength":16777216},
+      {"name":"message_id","type":"string","maxLength":16777216},
+      {"name":"question","type":"string","maxLength":16777216},
+      {"name":"answer","type":"string","maxLength":16777216},
+      {"name":"filters","type":"string","maxLength":16777216},
+      {"name":"sources","type":"string","maxLength":16777216},
+      {"name":"feedback_value","type":"string","maxLength":16777216},
+      {"name":"feedback_choice","type":"string","maxLength":16777216},
+      {"name":"feedback_message","type":"string","maxLength":16777216},
+      {"name":"timestamp","type":"string","maxLength":16777216},
+      {"name":"state","type":"string","maxLength":16777216},
+      {"name":"llm_context","type":"string","maxLength":16777216},
+      {"name":"generated_media","type":"string","maxLength":16777216}
     ],
-    "userModified": false
+    "userModified": true
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
