@@ -127,7 +127,7 @@
           },
           {
             "toolRef": "xNtmFsH",
-            "additionalDescription": "utilise ce tool pour generer des trajest sur google maps"
+            "additionalDescription": "genere un liens vers google maps du starting point"
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o",
