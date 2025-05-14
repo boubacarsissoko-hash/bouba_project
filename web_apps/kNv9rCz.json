@@ -182,10 +182,11 @@
     "custom_theme_name": "",
     "sql_retrieval_table_list": [],
     "llm_id": "agent:2XX8fPc6",
-    "logging_dataset": "Conversation_History_Datase"
+    "logging_dataset": "Conversation_History_Datase",
+    "user_profile_dataset": "user_profiles"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:wK3UZCAyWNed7mwK9VbMlxKcjyHzrJWz8SxKdbvnUDn/8KSce5sTsPZa7iWqaSL28JrqLC//J4laTs2A16BEsFL4ewxhqbkK6+1qbvui5TATQnN2H+0h",
+  "apiKey": "e:AES:X2:v7DOvPXJL46whCQ/AdK+nLe8V2tyNrv1Bd3S7MonyaXz9k9bulQ3kZEEBCUi3CDTe6QyyygYk45QpBQUmSzPjLiu+ZpDkwrR82NGmbbbu46TIxw+gJFu",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
