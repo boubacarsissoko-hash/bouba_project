@@ -130,7 +130,7 @@
             "additionalDescription": "genere un liens vers google maps du starting point avec les geopoint"
           }
         ],
-        "llmId": "openai:OpenAI:gpt-4o",
+        "llmId": "openai:OpenAI:gpt-4o-mini",
         "systemPromptAppend": "en tant qu\u0027expert de la mobilité en velo a new york  reponds a des question sur des trajets a velo a new york sur le projet uniquement",
         "containerExecSelection": {
           "containerMode": "INHERIT"
