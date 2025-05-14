@@ -34,5 +34,41 @@
     "key": "sha256:YULWcjRT:88fa7decad9eb6b3e66017da9c63d9956ab9b546a0ddadfde7ca2e7333463a26",
     "label": "Key for Web app agent connect(EkobpLI)",
     "createdOn": 1741025879201
+  },
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": false,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "kNv9rCz",
+    "expiresOn": 0,
+    "id": "PytJYSMYhxN4LKud",
+    "key": "sha256:1XJbzHSS:0b459349d4185b8d8efd51861a76cb4910b01ca179b24e14e5d8717427d46171",
+    "label": "Key for Web app agent_search(kNv9rCz)",
+    "createdOn": 1747237167198
   }
 ]
