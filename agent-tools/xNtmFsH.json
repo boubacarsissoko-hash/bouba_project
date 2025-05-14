@@ -4,8 +4,11 @@
   "params": {
     "config": {
       "google_search_api_connection": {
-        "mode": "PRESET",
-        "name": "Preset 1"
+        "mode": "INLINE",
+        "inlinedConfig": {
+          "apiKey": "{    \"input\": {       \"q\": \"What is AutoARIMA in time series forecasting?\"    },    \"context\": {} }"
+        },
+        "inlinedPluginConfig": {}
       },
       "cx": "8755fedff01ae4fab"
     },
