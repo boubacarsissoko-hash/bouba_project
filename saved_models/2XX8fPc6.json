@@ -127,7 +127,7 @@
           },
           {
             "toolRef": "xNtmFsH",
-            "additionalDescription": "utilise ce tool pour créer des liens vers google maps pour creer des trajets a velo"
+            "additionalDescription": ""
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o",
