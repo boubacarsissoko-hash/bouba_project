@@ -182,11 +182,12 @@
     "custom_theme_name": "",
     "sql_retrieval_table_list": [],
     "llm_id": "agent:2XX8fPc6",
-    "logging_dataset": "user_profiles",
-    "user_profile_dataset": "user_profiles"
+    "logging_dataset": "Conversation_History_Data",
+    "user_profile_dataset": "user_profiles",
+    "knowledge_bank_id": "None"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:KT3NmTrezJeL8ZWj/xC6Ct1yjsvrGH1uQK23lhaTgE2JsJxFGQaA3WVAFpsfEkcI8X0H0kc+cX+PfY9festXgrX3l2TE/3OufsX+Ec/YhKwIILdeHDrG",
+  "apiKey": "e:AES:X2:1wXU3q9PJ15nZ0ybvI9b6BfxM1RYvx8ROUDB65kHlhIPbRMYHnCAKtDEh6U5EQFSE5rc6eGoS5CwQWtN31bi+tE564lT4SrGg4Sgj0bhL9FxIpUmUbfA",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
