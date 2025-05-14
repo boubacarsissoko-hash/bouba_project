@@ -184,10 +184,10 @@
     "llm_id": "agent:2XX8fPc6",
     "logging_dataset": "Conversation_History_Data",
     "user_profile_dataset": "user_profiles",
-    "knowledge_bank_id": "None"
+    "sql_retrieval_connection": "managed-snowflake"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:1wXU3q9PJ15nZ0ybvI9b6BfxM1RYvx8ROUDB65kHlhIPbRMYHnCAKtDEh6U5EQFSE5rc6eGoS5CwQWtN31bi+tE564lT4SrGg4Sgj0bhL9FxIpUmUbfA",
+  "apiKey": "e:AES:X2:AOh5x3pLQ0zd/8L07Yoj1G/+v1I51wq4QHvWD+k3Zs2/o06T8emE2l8C9UpPGDq0jay1AOBF6/6AaYT73DAkB55c03hNqTWUO106oPdgbO1vzbv/8s21",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
