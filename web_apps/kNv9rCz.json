@@ -29,7 +29,7 @@
       "scaling": {
         "initialReplicas": 1,
         "progressDeadlineSeconds": 600,
-        "hpa": true,
+        "hpa": false,
         "hpaTargetCPUPercent": 70,
         "hpaMetrics": [],
         "hpaMinPods": 1,
@@ -186,7 +186,7 @@
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:KD0Jtzom3ghe/S2n0e+Wufl49tzhTuV/gOtKqVeLdnKMoOWfAz8HMXRPoQUJ0LhQuuN00M8YKLTiepd8pv/n3L7C4/yuEBrEs94ueD+FhC3kKIO4Kpan",
+  "apiKey": "e:AES:X2:C08R17LJXWeXCEaetG37N4u+J1GMMoiO3lElzgFrktcqOUc0TtiYSkPjYYnuq6w9Lpkg9j4Sum11m1cS9pGa0GsbXIrVkbIKk44scls6I3fZixyj42Ap",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
