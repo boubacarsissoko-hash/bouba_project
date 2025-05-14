@@ -70,7 +70,25 @@
     "dimensions": []
   },
   "displayParams": {
-    "displayedMetrics": [],
+    "displayedMetrics": [
+      "ANSWER_RELEVANCY",
+      "ANSWER_CORRECTNESS",
+      "ANSWER_SIMILARITY",
+      "CONTEXT_RECALL",
+      "CONTEXT_PRECISION",
+      "FAITHFULNESS",
+      "MULTIMODAL_FAITHFULNESS",
+      "MULTIMODAL_RELEVANCY",
+      "BERT_SCORE_PRECISION",
+      "BERT_SCORE_RECALL",
+      "BERT_SCORE_F1",
+      "BLEU",
+      "ROUGE_1_PRECISION",
+      "ROUGE_1_RECALL",
+      "ROUGE_1_F1",
+      "INPUT_TOKENS_PER_ROW",
+      "OUTPUT_TOKENS_PER_ROW"
+    ],
     "allAvailableMetrics": [
       "ANSWER_RELEVANCY",
       "ANSWER_CORRECTNESS",
