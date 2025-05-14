@@ -62,7 +62,6 @@
     "allow_doc_as_image": true,
     "docs_per_page_as_image": 5,
     "retrieval_mode": "no_retriever",
-    "knowledge_bank_id": "None",
     "activate_knowledge_bank": true,
     "enable_smart_usage_of_kb": true,
     "show_kb_advanced_settings": false,
@@ -95,47 +94,69 @@
     "user_profile_languages": [
       {
         "from": "ar",
-        "to": "Arabic"
+        "to": "Arabic",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "zh",
-        "to": "Chinese"
+        "to": "Chinese",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "en",
-        "to": "English"
+        "to": "English",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "fr",
-        "to": "French"
+        "to": "French",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "de",
-        "to": "German"
+        "to": "German",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "it",
-        "to": "Italian"
+        "to": "Italian",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "ja",
-        "to": "Japanese"
+        "to": "Japanese",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "ko",
-        "to": "Korean"
+        "to": "Korean",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "pt",
-        "to": "Portuguese"
+        "to": "Portuguese",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "ru",
-        "to": "Russian"
+        "to": "Russian",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       },
       {
         "from": "es",
-        "to": "Spanish"
+        "to": "Spanish",
+        "$touched.it.from": true,
+        "$touched.it.to": true
       }
     ],
     "user_profile_settings": [],
@@ -146,10 +167,25 @@
     "language": "en",
     "log_level": "INFO",
     "http_headers": [],
-    "max_thread_workers_number": 0
+    "max_thread_workers_number": 0,
+    "image_generation_system_prompt": "",
+    "knowledge_bank_custom_name": "",
+    "knowledge_bank_description": "",
+    "knowledge_bank_prompt": "",
+    "knowledge_sources_context_metadata": [],
+    "knowledge_sources_filters": [],
+    "knowledge_sources_displayed_metas": [],
+    "knowledge_source_url": false,
+    "knowledge_source_title": false,
+    "knowledge_source_thumbnail": false,
+    "sql_retrieval_custom_name": "",
+    "custom_theme_name": "",
+    "sql_retrieval_table_list": [],
+    "llm_id": "agent:2XX8fPc6",
+    "logging_dataset": "Conversation_History_Datase"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:7WjO7y+zffEhDTMXW7K+9sXx7Jto+a/SOZbCp2ecBrf9e0Ok5UUu16ILhBBxlu+HenAGmnWhfQiGK5LuEgw5rz2ccjMG1VF8UqFgQZB7A/kE0/mMuF+A",
+  "apiKey": "e:AES:X2:wK3UZCAyWNed7mwK9VbMlxKcjyHzrJWz8SxKdbvnUDn/8KSce5sTsPZa7iWqaSL28JrqLC//J4laTs2A16BEsFL4ewxhqbkK6+1qbvui5TATQnN2H+0h",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
