@@ -26,7 +26,7 @@
       "secret": false
     }
   ],
-  "additionalDescriptionForLLM": "utilise se tool pour genere des liens vers google maps avec les itinéraires inclus",
+  "additionalDescriptionForLLM": "",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
