@@ -17,7 +17,9 @@
     }
   },
   "quickTestQuery": {
-    "input": {},
+    "input": {
+      "q": "What is AutoARIMA in time series forecasting?"
+    },
     "context": {}
   },
   "dkuProperties": [],
