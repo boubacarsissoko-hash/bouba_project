@@ -4,11 +4,8 @@
   "params": {
     "config": {
       "google_search_api_connection": {
-        "mode": "INLINE",
-        "inlinedConfig": {
-          "apiKey": "AIzaSyBCOXWDM41_7xVspwrGECF36aaP4MCDRj8"
-        },
-        "inlinedPluginConfig": {}
+        "mode": "PRESET",
+        "name": "Preset 1"
       },
       "cx": "8755fedff01ae4fab"
     },
@@ -22,7 +19,13 @@
     },
     "context": {}
   },
-  "dkuProperties": [],
+  "dkuProperties": [
+    {
+      "name": "",
+      "value": "",
+      "secret": false
+    }
+  ],
   "additionalDescriptionForLLM": "utilise se tool pour genere des liens vers google maps avec les itinéraires inclus",
   "creationTag": {
     "versionNumber": 0,
