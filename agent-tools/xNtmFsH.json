@@ -6,7 +6,7 @@
       "google_search_api_connection": {
         "mode": "INLINE",
         "inlinedConfig": {
-          "apiKey": "{    \"input\": {       \"q\": \"What is AutoARIMA in time series forecasting?\"    },    \"context\": {} }"
+          "apiKey": "8755fedff01ae4fab"
         },
         "inlinedPluginConfig": {}
       },
