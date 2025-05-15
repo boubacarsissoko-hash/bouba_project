@@ -127,7 +127,7 @@
           },
           {
             "toolRef": "xNtmFsH",
-            "additionalDescription": "genere un liens vers google maps du starting point avec les geopoint"
+            "additionalDescription": ""
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o-mini",
