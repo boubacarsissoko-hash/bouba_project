@@ -3,8 +3,23 @@
   "type": "DataikuReporter",
   "params": {
     "integration": {
-      "type": "mail-direct"
+      "type": "mail-direct",
+      "configuration": {
+        "subject": "Tool report",
+        "messageSource": "TEMPLATE_FILE",
+        "templateName": "default.ftl",
+        "templateFormat": "FREEMARKER",
+        "channelId": "hmdgGY2j",
+        "sender": "boubacar.sissoko@dataiku.com",
+        "recipient": "boubacar.sissoko@dataiku.com"
+      }
     }
+  },
+  "quickTestQuery": {
+    "input": {
+      "message": "Message to be sent here"
+    },
+    "context": {}
   },
   "dkuProperties": [],
   "creationTag": {
