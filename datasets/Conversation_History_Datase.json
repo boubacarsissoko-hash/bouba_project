@@ -1,5 +1,5 @@
 {
-  "type": "Snowflake",
+  "type": "PostgreSQL",
   "managed": true,
   "featureGroup": false,
   "checklists": {
@@ -38,13 +38,13 @@
   },
   "tags": [],
   "params": {
-    "connection": "managed-snowflake",
+    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
+    "connection": "api-node-referenced-data",
     "notReadyIfEmpty": false,
     "mode": "table",
     "partitioningType": "custom",
     "normalizeDoubles": true,
-    "table": "${NODE}_${projectKey}_CONVERSATION_HISTORY_DATASE",
-    "schema": "PUBLIC",
+    "table": "${NODE}_conversation_history_datase_${projectKey}",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": false,
