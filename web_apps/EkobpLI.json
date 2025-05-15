@@ -194,12 +194,12 @@
         "agent_description": "you are an agent that will retrieve data from the bike project"
       }
     ],
-    "logging_dataset": "Conversation_History_Datase",
+    "logging_dataset": "Conversation_History_Data",
     "llm_id": "openai:OpenAI:gpt-4o-mini",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:O+RK+GuDnf/fsBogCiQbs8mh7n2DWarYuHeO0VC/xFAttHInDvkUw6mh7ESJVNlf3YoWQAjYDvkoSK+Y4Yx92I1YPg7B2XVJ7UOHVJcUpgesKsKRjjog",
+  "apiKey": "e:AES:X2:BLQRFoVYfa7VfTBn31gMClTS1WjVWX/wlRrcfuKKy3bTNEfoCE8ynY9314rlOhRYKiU1qPpnBhVMYBhaR5+mAdxNZD4Aj1juwrIzwl8YD/bd4g/+2PC0",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
