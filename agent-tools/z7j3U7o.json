@@ -1,0 +1,22 @@
+{
+  "name": "send_message_tool",
+  "type": "DataikuReporter",
+  "params": {
+    "integration": {
+      "type": "mail-direct"
+    }
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1747310527568
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
