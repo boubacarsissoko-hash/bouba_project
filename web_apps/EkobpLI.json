@@ -195,11 +195,11 @@
       }
     ],
     "logging_dataset": "Conversation_History_Datase",
-    "llm_id": "openai:OpenAI:gpt-4o",
+    "llm_id": "openai:OpenAI:gpt-4o-mini",
     "user_profile_dataset": "user_profiles"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:3avkToZDIK7ecj0rzo/jT4dyD7DiyqarK/n1d/PEWkx05+GBdRBwODxmWfgQevSrKY2J3Dm2WiHA/X2E+qBB5FhRTVlhH3qfMzbBSgUc7cv3DvtULxxB",
+  "apiKey": "e:AES:X2:O+RK+GuDnf/fsBogCiQbs8mh7n2DWarYuHeO0VC/xFAttHInDvkUw6mh7ESJVNlf3YoWQAjYDvkoSK+Y4Yx92I1YPg7B2XVJ7UOHVJcUpgesKsKRjjog",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
