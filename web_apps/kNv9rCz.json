@@ -51,8 +51,8 @@
     "allow_general_feedback": false,
     "max_llm_tokens": 2048,
     "primer_prompt": "Please act as a business analyst and return concise answers no more than 3 lines",
-    "show_advanced_settings": false,
-    "system_prompt": "The following is a friendly conversation between a human and an AI. The AI is talkative and provides lots of specific details from its context. If the AI does not know the answer to a question, it truthfully says it does not know.",
+    "show_advanced_settings": true,
+    "system_prompt": "The following is a friendly conversation between a human and an AI. The AI is talkative and provides lots of specific details from its context. If the AI does not know the answer to a question, it truthfully says it does not know.\n\nplease provide concise answer to the question posed if you dont know just say it",
     "force_streaming_mode": false,
     "force_multi_modal_mode": false,
     "enable_image_generation": false,
@@ -61,7 +61,7 @@
     "max_n_upload_files": 5,
     "allow_doc_as_image": true,
     "docs_per_page_as_image": 5,
-    "retrieval_mode": "no_retriever",
+    "retrieval_mode": "db",
     "activate_knowledge_bank": true,
     "enable_smart_usage_of_kb": true,
     "show_kb_advanced_settings": false,
@@ -180,14 +180,19 @@
     "knowledge_source_thumbnail": false,
     "sql_retrieval_custom_name": "",
     "custom_theme_name": "",
-    "sql_retrieval_table_list": [],
-    "llm_id": "agent:2XX8fPc6",
+    "sql_retrieval_table_list": [
+      "bike_trip_route_prepared",
+      "bike_trip_route"
+    ],
+    "llm_id": "openai:OpenAI:gpt-4o",
     "logging_dataset": "Conversation_History_Data",
     "user_profile_dataset": "user_profiles",
-    "sql_retrieval_connection": "managed-snowflake"
+    "sql_retrieval_connection": "managed-snowflake",
+    "title_llm_id": "openai:OpenAI:gpt-4o-mini",
+    "json_decision_llm_id": "openai:OpenAI:gpt-4o-mini"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:AOh5x3pLQ0zd/8L07Yoj1G/+v1I51wq4QHvWD+k3Zs2/o06T8emE2l8C9UpPGDq0jay1AOBF6/6AaYT73DAkB55c03hNqTWUO106oPdgbO1vzbv/8s21",
+  "apiKey": "e:AES:X2:n+hWPOmLkKbeeb309w9gj7UbOLz/Z0VYT88U4jZ8p4CFTmrbgfirFicFukrd4P4OJBG5e0sXLKFMQBTSfYJ7PF5AvRqaxoI6BikyFr0+aRbkSHHvcd5Y",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
