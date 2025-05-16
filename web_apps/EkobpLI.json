@@ -50,7 +50,7 @@
     "permanent_delete": true,
     "feedback_positive_choices": [],
     "feedback_negative_choices": [],
-    "allow_general_feedback": false,
+    "allow_general_feedback": true,
     "max_llm_tokens": 2048,
     "primer_prompt": "Please act as a business analyst and return concise answers no more than 3 lines",
     "show_advanced_settings": false,
@@ -196,10 +196,11 @@
     ],
     "logging_dataset": "Conversation_History_Data",
     "llm_id": "openai:OpenAI:gpt-4o",
-    "user_profile_dataset": "user_profiles"
+    "user_profile_dataset": "user_profiles",
+    "general_feedback_dataset": "General_feedback_dataset"
   },
   "name": "agent connect",
-  "apiKey": "e:AES:X2:jHuaZd737QTawxjtsc332TH7aBdujF8fRESiE05kTOdGLe0jto/rSrhPDG//fnwzgMxBlTAf0IlZNbCB69u7+tZ0I0HUgOzBTk/V/xzw8IZHkg9ZeWYV",
+  "apiKey": "e:AES:X2:0J2taIgBaJFnq8465t56f0j/XaBS/9w7kmPmwVrWPHMzB3q8JWZ+8E8mpBcbriffWkrY+HnqlBrCW4/L9pI9mGjq0PrcAYwS0oNNLCLobhNGfnl4g5TX",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
