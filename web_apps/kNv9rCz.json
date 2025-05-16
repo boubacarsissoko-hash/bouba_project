@@ -61,7 +61,7 @@
     "max_n_upload_files": 5,
     "allow_doc_as_image": true,
     "docs_per_page_as_image": 5,
-    "retrieval_mode": "db",
+    "retrieval_mode": "no_retriever",
     "activate_knowledge_bank": true,
     "enable_smart_usage_of_kb": true,
     "show_kb_advanced_settings": false,
@@ -185,7 +185,7 @@
       "bike_trip_route_prepared",
       "bike_trip_route"
     ],
-    "llm_id": "openai:OpenAI:gpt-4o",
+    "llm_id": "agent:2XX8fPc6",
     "logging_dataset": "Conversation_History_Data",
     "user_profile_dataset": "user_profiles",
     "sql_retrieval_connection": "managed-snowflake",
@@ -194,7 +194,7 @@
     "image_generation_llm_id": "openai:OpenAI:dall-e-3"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:8w4PiNWhIeq9tKjGAkj4RACknfBzm/OI13ODr0KAFFN3tNx3cPphfd+F05Z+/68tzevoP7zDGoeMa+UVXUgM9yOTynXNmsv7+UiZyggwno6iEHPnn3Kt",
+  "apiKey": "e:AES:X2:CymTRcEAo98rBqN1gnLcKwuNOMxcj38GrINJqzVzU6y4p/kjFTS+cEyFZdv6j/jjOe+AzkpZGOhxRvhu16zVeDw6QeRmM02CA+hX00AQVjFS8c+0Uyk/",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
