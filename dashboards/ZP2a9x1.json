@@ -1,6 +1,83 @@
 {
   "pages": [
     {
+      "id": "lYv3u36",
+      "grid": {
+        "tiles": [
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": 0,
+              "left": 0,
+              "width": 36,
+              "height": 22
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "loadTimeoutInSeconds": 0
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 0,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "NO",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "insightId": "QAWrnud",
+            "insightType": "web_app",
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          },
+          {
+            "tileType": "IFRAME",
+            "box": {
+              "top": 23,
+              "left": 0,
+              "width": 36,
+              "height": 23
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "loadTimeoutInSeconds": 0
+            },
+            "backgroundOpacity": 1.0,
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#D9D9D9",
+              "radius": 0,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "NO",
+              "fontColor": "#000",
+              "fontSize": 13
+            },
+            "displayMode": "INSIGHT",
+            "resizeImageMode": "FIT_SIZE"
+          }
+        ]
+      },
+      "title": "Agent",
+      "show": true,
+      "showTitle": false,
+      "titleAlign": "CENTER",
+      "titleFontColor": "#444444",
+      "titleFontSize": 28,
+      "enableCrossFilters": true,
+      "backgroundColor": "#ffffff",
+      "showFilterPanel": true,
+      "filtersParams": {
+        "panelPosition": "TOP"
+      }
+    },
+    {
       "id": "jLCC4L3",
       "grid": {
         "tiles": [
@@ -891,83 +968,6 @@
       "filtersParams": {
         "panelPosition": "TOP",
         "engineType": "LINO"
-      }
-    },
-    {
-      "id": "lYv3u36",
-      "grid": {
-        "tiles": [
-          {
-            "tileType": "INSIGHT",
-            "box": {
-              "top": 0,
-              "left": 0,
-              "width": 36,
-              "height": 22
-            },
-            "clickAction": "DO_NOTHING",
-            "tileParams": {
-              "loadTimeoutInSeconds": 0
-            },
-            "backgroundOpacity": 1.0,
-            "autoLoad": true,
-            "locked": false,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 0,
-              "size": 1
-            },
-            "titleOptions": {
-              "showTitle": "NO",
-              "fontColor": "#000",
-              "fontSize": 13
-            },
-            "insightId": "QAWrnud",
-            "insightType": "web_app",
-            "displayMode": "INSIGHT",
-            "resizeImageMode": "FIT_SIZE"
-          },
-          {
-            "tileType": "IFRAME",
-            "box": {
-              "top": 23,
-              "left": 0,
-              "width": 36,
-              "height": 23
-            },
-            "clickAction": "DO_NOTHING",
-            "tileParams": {
-              "loadTimeoutInSeconds": 0
-            },
-            "backgroundOpacity": 1.0,
-            "autoLoad": true,
-            "locked": false,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 0,
-              "size": 1
-            },
-            "titleOptions": {
-              "showTitle": "NO",
-              "fontColor": "#000",
-              "fontSize": 13
-            },
-            "displayMode": "INSIGHT",
-            "resizeImageMode": "FIT_SIZE"
-          }
-        ]
-      },
-      "title": "Agent",
-      "show": true,
-      "showTitle": false,
-      "titleAlign": "CENTER",
-      "titleFontColor": "#444444",
-      "titleFontSize": 28,
-      "enableCrossFilters": true,
-      "backgroundColor": "#ffffff",
-      "showFilterPanel": true,
-      "filtersParams": {
-        "panelPosition": "TOP"
       }
     }
   ],
