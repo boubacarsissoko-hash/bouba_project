@@ -1,0 +1,23 @@
+{
+  "type": "web_app",
+  "params": {
+    "webAppSmartId": "kNv9rCz",
+    "webAppType": "webapp_document-question-answering_document-intelligence-explorer"
+  },
+  "owner": "boubacar.sissoko@dataiku.com",
+  "listed": false,
+  "name": "Bike_search",
+  "dashboardCreationId": "ZP2a9x1",
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1747676441249
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
