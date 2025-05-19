@@ -929,6 +929,7 @@
           }
         ]
       },
+      "title": "Agent",
       "show": true,
       "showTitle": false,
       "titleAlign": "CENTER",
