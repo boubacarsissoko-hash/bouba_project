@@ -46,6 +46,15 @@
         "modes": [
           "READ"
         ]
+      },
+      {
+        "objectRef": {
+          "objectId": "kNv9rCz",
+          "objectType": "WEB_APP"
+        },
+        "modes": [
+          "READ"
+        ]
       }
     ]
   },
@@ -87,6 +96,7 @@
       "zonesGraphRenderingAlgorithm": "DOT_OLDRANK",
       "zonesGraphConnectZones": true,
       "zonesGraphForJobs": true,
+      "respectTraversalOrder": false,
       "zonesManualPositioning": false
     },
     "gitCommitMode": "AUTO",
