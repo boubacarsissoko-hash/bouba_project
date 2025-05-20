@@ -13,7 +13,8 @@
   "flowOptions": {
     "virtualizable": false,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "readWriteOptions": {
     "preserveOrder": false,
@@ -73,18 +74,18 @@
     "uploadFSProviderType": "S3",
     "uploadedConfig": {
       "bucket": "gis-dataiker-2-data-1",
-      "metastoreSynchronizationEnabled": true,
-      "metastoreDatabaseName": "default",
-      "metastoreTableName": "${projectKey}_Bike_trip_histories_2023",
       "connection": "dataiku-managed-storage",
-      "path": "/managed-dss-data/uploads/${projectKey}/Bike_trip_histories_2023",
-      "notReadyIfEmpty": false,
       "filesSelectionRules": {
-        "mode": "ALL",
         "excludeRules": [],
+        "explicitFiles": [],
         "includeRules": [],
-        "explicitFiles": []
+        "mode": "ALL"
       },
+      "metastoreDatabaseName": "default",
+      "metastoreSynchronizationEnabled": true,
+      "metastoreTableName": "${projectKey}_Bike_trip_histories_2023",
+      "notReadyIfEmpty": false,
+      "path": "/managed-dss-data/uploads/${projectKey}/Bike_trip_histories_2023",
       "variablesExpansionLoopConfig": {
         "enabled": false,
         "mode": "CREATE_VARIABLE_FOR_EACH_COLUMN",
@@ -124,6 +125,7 @@
     ],
     "userModified": true
   },
+  "typeSystemVersion": "V1",
   "dkuProperties": [],
   "metrics": {
     "probes": [
