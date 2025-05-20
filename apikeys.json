@@ -70,5 +70,41 @@
     "key": "sha256:1XJbzHSS:0b459349d4185b8d8efd51861a76cb4910b01ca179b24e14e5d8717427d46171",
     "label": "Key for Web app agent_search(kNv9rCz)",
     "createdOn": 1747237167198
+  },
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": false,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "Rh1osNG",
+    "expiresOn": 0,
+    "id": "TlE6ac5DgGqed779",
+    "key": "sha256:og6H64QP:a3a9f97e308ef6b616eab621ea26895dbbaacdc73993c0b6fcfa303fcf5f8f7f",
+    "label": "Key for Web app Traces(Rh1osNG)",
+    "createdOn": 1747752204039
   }
 ]
