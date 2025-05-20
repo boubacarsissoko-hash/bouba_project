@@ -42,9 +42,12 @@
     },
     "forceAuthentication": false
   },
-  "config": {},
+  "config": {
+    "llm_responses_dataset": "Conversation_History_Data",
+    "llm_responses_column": "answer"
+  },
   "name": "Traces",
-  "apiKey": "e:AES:X2:hCjGEDrWLfKA88HNQ7tIIoanRd0H8Sfn1X6mNXp5Wf0y+dOdBTjzDhVwHCgi1kd+oFxelRefsRAirxdRXYaGDMbZMbgLuKwIOJK6NtpHEL+51s1Oee/q",
+  "apiKey": "e:AES:X2:H82lxjRo/wlezwV6S6IjovCz7I0fWmU6FtZxo6g0lsjUMFH/yKDPcJlmUYBZo1sB7S2k7Zq5J8md/593ZOeGmOGLRsHT773NXgu1al1IixNLW3zCt6Lw",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
