@@ -72,9 +72,13 @@
     "dimensions": []
   },
   "displayParams": {
+    "displayedMetrics": [],
+    "allAvailableMetrics": [],
     "pinnedMetrics": [],
     "yLabels": [],
     "alsoDisplayedLabels": [],
+    "barLabels": [],
+    "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
     "disabledMERunIds": []
