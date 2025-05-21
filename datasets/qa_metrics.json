@@ -62,7 +62,9 @@
   },
   "schema": {
     "columns": [
-      {"name":"date","type":"date"}
+      {"name":"date","type":"date"},
+      {"name":"answerRelevancy","type":"double"},
+      {"name":"faithfulness","type":"double"}
     ],
     "userModified": true
   },
