@@ -80,7 +80,9 @@
       {"name":"timestamp","type":"string","maxLength":16777216},
       {"name":"state","type":"string","maxLength":16777216},
       {"name":"llm_context","type":"string","maxLength":16777216},
-      {"name":"generated_media","type":"string","maxLength":16777216}
+      {"name":"generated_media","type":"string","maxLength":16777216},
+      {"name":"answerRelevancy","type":"double"},
+      {"name":"faithfulness","type":"double"}
     ],
     "userModified": true
   },
