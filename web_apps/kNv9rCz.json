@@ -186,16 +186,16 @@
       "bike_trip_route_prepared",
       "bike_trip_route"
     ],
-    "llm_id": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
+    "llm_id": "agent:2XX8fPc6",
     "logging_dataset": "Conversation_History_Data",
     "user_profile_dataset": "user_profiles",
     "sql_retrieval_connection": "managed-snowflake",
-    "title_llm_id": "",
+    "title_llm_id": "openai:OpenAI:gpt-4o",
     "json_decision_llm_id": "",
     "image_generation_llm_id": "openai:OpenAI:dall-e-3"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:NOJxZF9PdIcx+ccn9KLbVVrgLFCdvJIijW1ZonEq3zrPBwmI7TJCJ2ZMm7BtCDp+iScYVTDg3VOlwzmRvn99g/FT6i/GB8+ndjlU/qe7duQ2k90+OiMS",
+  "apiKey": "e:AES:X2:rgPDUPnUpcLphgLPecMudCjmV6GA8FtZLoezW6WU76CQubiDZ16cOZzCypJbDr9iPNEWThEGbY+f5EV2QCS1WwbgURvS1v//u8vVO4wNNLqdpmcufsz5",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
