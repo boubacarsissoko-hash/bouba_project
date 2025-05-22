@@ -186,7 +186,7 @@
       "bike_trip_route_prepared",
       "bike_trip_route"
     ],
-    "llm_id": "agent:2XX8fPc6",
+    "llm_id": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
     "logging_dataset": "Conversation_History_Data",
     "user_profile_dataset": "user_profiles",
     "sql_retrieval_connection": "managed-snowflake",
@@ -195,7 +195,7 @@
     "image_generation_llm_id": "openai:OpenAI:dall-e-3"
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:czb/ukBUV1moPRk/Ol/7LoRB5wQg/n7lwzt9FY20m5wG8v9zN9y+b9w4O9LEqSjKh+TdMvxdJ4h20zzBodfAieQODDAi2d3qK1Bhmp/jgamT7UTfO5fx",
+  "apiKey": "e:AES:X2:NOJxZF9PdIcx+ccn9KLbVVrgLFCdvJIijW1ZonEq3zrPBwmI7TJCJ2ZMm7BtCDp+iScYVTDg3VOlwzmRvn99g/FT6i/GB8+ndjlU/qe7duQ2k90+OiMS",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
