@@ -72,12 +72,42 @@
     "dimensions": []
   },
   "displayParams": {
-    "displayedMetrics": [],
-    "allAvailableMetrics": [],
+    "displayedMetrics": [
+      "FAITHFULNESS"
+    ],
+    "allAvailableMetrics": [
+      "ANSWER_RELEVANCY",
+      "ANSWER_CORRECTNESS",
+      "ANSWER_SIMILARITY",
+      "CONTEXT_RECALL",
+      "CONTEXT_PRECISION",
+      "FAITHFULNESS",
+      "MULTIMODAL_FAITHFULNESS",
+      "MULTIMODAL_RELEVANCY",
+      "BERT_SCORE_PRECISION",
+      "BERT_SCORE_RECALL",
+      "BERT_SCORE_F1",
+      "BLEU",
+      "ROUGE_1_PRECISION",
+      "ROUGE_1_RECALL",
+      "ROUGE_1_F1",
+      "ROUGE_2_PRECISION",
+      "ROUGE_2_RECALL",
+      "ROUGE_2_F1",
+      "ROUGE_L_PRECISION",
+      "ROUGE_L_RECALL",
+      "ROUGE_L_F1",
+      "INPUT_TOKENS_PER_ROW",
+      "OUTPUT_TOKENS_PER_ROW"
+    ],
     "pinnedMetrics": [],
-    "yLabels": [],
+    "xLabel": "evaluation:date",
+    "yLabels": [
+      "evaluationDataset:dataset-name"
+    ],
     "alsoDisplayedLabels": [],
     "barLabels": [],
+    "graphStyle": "BAR",
     "sortColumn": "refStr",
     "sortDescending": false,
     "showConfidenceIntervals": true,
