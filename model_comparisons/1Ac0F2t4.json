@@ -1,14 +1,59 @@
 {
   "displayName": "Compare Eval_LLM_answer",
   "modelTaskType": "LLM",
-  "comparedModels": [],
+  "comparedModels": [
+    {
+      "smartId": "ME-*-0BFqvmDm-k1zjMxDFqtPh",
+      "isSelected": true,
+      "color": "#1f77b4",
+      "isChampion": false
+    }
+  ],
   "displayParams": {
+    "displayedMetrics": [
+      "FAITHFULNESS"
+    ],
+    "allAvailableMetrics": [
+      "ANSWER_RELEVANCY",
+      "ANSWER_CORRECTNESS",
+      "ANSWER_SIMILARITY",
+      "CONTEXT_RECALL",
+      "CONTEXT_PRECISION",
+      "FAITHFULNESS",
+      "MULTIMODAL_FAITHFULNESS",
+      "MULTIMODAL_RELEVANCY",
+      "BERT_SCORE_PRECISION",
+      "BERT_SCORE_RECALL",
+      "BERT_SCORE_F1",
+      "BLEU",
+      "ROUGE_1_PRECISION",
+      "ROUGE_1_RECALL",
+      "ROUGE_1_F1",
+      "ROUGE_2_PRECISION",
+      "ROUGE_2_RECALL",
+      "ROUGE_2_F1",
+      "ROUGE_L_PRECISION",
+      "ROUGE_L_RECALL",
+      "ROUGE_L_F1",
+      "INPUT_TOKENS_PER_ROW",
+      "OUTPUT_TOKENS_PER_ROW"
+    ],
+    "predictionType": "LLM",
     "pinnedMetrics": [],
+    "xLabel": "evaluation:date",
     "yLabels": [],
     "alsoDisplayedLabels": [],
+    "barLabels": [
+      "evaluation:date",
+      "evaluationDataset:dataset-name"
+    ],
+    "graphStyle": "BAR",
+    "sortColumn": "",
     "sortDescending": false,
     "showConfidenceIntervals": true,
-    "disabledMERunIds": []
+    "disabledMERunIds": [],
+    "rowByRowShakerScript": "{\"steps\":[],\"globalSearchQuery\":\"\",\"columnWidthsByName\":{\"Input\":600},\"$headerOptions\":{\"showName\":true,\"showMeaning\":false,\"showDescription\":false,\"showCustomFields\":false,\"showProgressBar\":false,\"disableHeaderMenu\":false},\"sorting\":[],\"explorationFilters\":[],\"columnsSelection\":{\"mode\":\"SELECT\",\"list\":[{\"name\":\"conversation_id for Eval_LLM_answer\",\"d\":false},{\"name\":\"conversation_name for Eval_LLM_answer\",\"d\":false},{\"name\":\"llm_name for Eval_LLM_answer\",\"d\":false},{\"name\":\"user for Eval_LLM_answer\",\"d\":false},{\"name\":\"message_id for Eval_LLM_answer\",\"d\":false},{\"name\":\"Input\",\"d\":true},{\"name\":\"filters for Eval_LLM_answer\",\"d\":false},{\"name\":\"Output for Eval_LLM_answer\",\"d\":false},{\"name\":\"sources for Eval_LLM_answer\",\"d\":false},{\"name\":\"timestamp for Eval_LLM_answer\",\"d\":false},{\"name\":\"state for Eval_LLM_answer\",\"d\":false},{\"name\":\"Context for Eval_LLM_answer\",\"d\":false},{\"name\":\"generated_media for Eval_LLM_answer\",\"d\":false},{\"name\":\"faithfulness for Eval_LLM_answer\",\"d\":true}]},\"exploreUIParams\":{\"autoRefresh\":true}}",
+    "rowByRowAdditionalColumns": []
   },
   "creationTag": {
     "versionNumber": 0,
