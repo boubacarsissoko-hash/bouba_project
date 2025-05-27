@@ -61,7 +61,7 @@
     "max_n_upload_files": 5,
     "allow_doc_as_image": true,
     "docs_per_page_as_image": 5,
-    "retrieval_mode": "no_retriever",
+    "retrieval_mode": "db",
     "activate_knowledge_bank": true,
     "enable_smart_usage_of_kb": true,
     "show_kb_advanced_settings": false,
@@ -205,7 +205,7 @@
     "advanced_hidden_settings": []
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:5z9HK0D5YvC16ZEa7ZVVhK3TAd/H6zejLqInCaPdva2N/HlYA0SfKPW2nS8CQF72sWveIMZVeFFAqzRaCAK4pILwBoddjfeHH1YkVd4ZC+qTtt1zaAqa",
+  "apiKey": "e:AES:X2:XF5aqQqcJmYyc93WMR6MkgG7iVNDYQEJr0QUgftIq0vPnFB5CjesFkSeR8N86mzLsbyKNy3kwPiSpbikhXNndnZjUssu8QGSrMN5fYQu07xY3rUWEU11",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
