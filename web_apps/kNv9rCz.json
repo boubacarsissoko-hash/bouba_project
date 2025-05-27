@@ -191,11 +191,21 @@
     "user_profile_dataset": "user_profiles",
     "sql_retrieval_connection": "managed-snowflake",
     "title_llm_id": "openai:OpenAI:gpt-4o",
-    "json_decision_llm_id": "",
-    "image_generation_llm_id": "openai:OpenAI:dall-e-3"
+    "json_decision_llm_id": "openai:OpenAI:gpt-4o",
+    "image_generation_llm_id": "openai:OpenAI:dall-e-3",
+    "llm_temperature": -1,
+    "use_advanced_title_llm_settings": false,
+    "max_title_llm_tokens": 2048,
+    "title_llm_temperature": -1,
+    "use_advanced_decision_llm_settings": false,
+    "max_decision_llm_tokens": 2048,
+    "decision_llm_temperature": -1,
+    "knowledge_bank_id": "None",
+    "enable_answers_api": false,
+    "advanced_hidden_settings": []
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:rgPDUPnUpcLphgLPecMudCjmV6GA8FtZLoezW6WU76CQubiDZ16cOZzCypJbDr9iPNEWThEGbY+f5EV2QCS1WwbgURvS1v//u8vVO4wNNLqdpmcufsz5",
+  "apiKey": "e:AES:X2:5z9HK0D5YvC16ZEa7ZVVhK3TAd/H6zejLqInCaPdva2N/HlYA0SfKPW2nS8CQF72sWveIMZVeFFAqzRaCAK4pILwBoddjfeHH1YkVd4ZC+qTtt1zaAqa",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
