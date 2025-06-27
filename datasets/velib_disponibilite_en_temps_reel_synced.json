@@ -69,7 +69,22 @@
     "numPartitions": -1
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"stationcode","type":"string","maxLength":16200},
+      {"name":"name","type":"string","maxLength":16200},
+      {"name":"is_installed","type":"string","maxLength":16200},
+      {"name":"capacity","type":"string","maxLength":16200},
+      {"name":"numdocksavailable","type":"string","maxLength":16200},
+      {"name":"numbikesavailable","type":"string","maxLength":16200},
+      {"name":"mechanical","type":"string","maxLength":16200},
+      {"name":"ebike","type":"string","maxLength":16200},
+      {"name":"is_renting","type":"string","maxLength":16200},
+      {"name":"is_returning","type":"string","maxLength":16200},
+      {"name":"duedate","type":"string","maxLength":16200},
+      {"name":"coordonnees_geo","type":"string","maxLength":16200},
+      {"name":"nom_arrondissement_communes","type":"string","maxLength":16200},
+      {"name":"code_insee_commune","type":"string","maxLength":16200}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
