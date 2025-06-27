@@ -1,7 +1,28 @@
 {
   "name": "Google Cloud",
   "color": "#31439C",
-  "items": [],
+  "items": [
+    {
+      "objectId": "test_prepared_prepared",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_test_prepared_prepared",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "test_prepared",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_test_prepared",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "test",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "tags": [],
