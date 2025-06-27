@@ -37,14 +37,6 @@
     {
       "objectId": "velib_disponibilite_en_temps_reel_synced",
       "objectType": "DATASET"
-    },
-    {
-      "objectId": "velib_route",
-      "objectType": "DATASET"
-    },
-    {
-      "objectId": "compute_velib_route",
-      "objectType": "RECIPE"
     }
   ],
   "shared": [],
