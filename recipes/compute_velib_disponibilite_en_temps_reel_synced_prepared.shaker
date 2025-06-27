@@ -1,6 +1,72 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "stationcode"
+      },
+      {
+        "d": true,
+        "name": "name"
+      },
+      {
+        "d": true,
+        "name": "is_installed"
+      },
+      {
+        "d": true,
+        "name": "capacity"
+      },
+      {
+        "d": true,
+        "name": "numdocksavailable"
+      },
+      {
+        "d": true,
+        "name": "numbikesavailable"
+      },
+      {
+        "d": true,
+        "name": "mechanical"
+      },
+      {
+        "d": true,
+        "name": "ebike"
+      },
+      {
+        "d": true,
+        "name": "is_renting"
+      },
+      {
+        "d": true,
+        "name": "is_returning"
+      },
+      {
+        "d": true,
+        "name": "duedate"
+      },
+      {
+        "d": true,
+        "name": "coordonnees_geo"
+      },
+      {
+        "d": true,
+        "name": "coordonnees_geo_0"
+      },
+      {
+        "d": true,
+        "name": "coordonnees_geo_1"
+      },
+      {
+        "d": true,
+        "name": "nom_arrondissement_communes"
+      },
+      {
+        "d": true,
+        "name": "code_insee_commune"
+      }
+    ]
   },
   "explorationSampling": {
     "_refreshTrigger": 0,
@@ -30,8 +96,33 @@
   "explorationFilters": [],
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
-  "exploreUIParams": {},
-  "steps": [],
+  "origin": "PREPARE_RECIPE",
+  "exploreUIParams": {
+    "autoRefresh": true
+  },
+  "steps": [
+    {
+      "preview": true,
+      "designTimeReport": {
+        "report": {
+          "createdColumnCount": 2
+        }
+      },
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnSplitter",
+      "params": {
+        "inCol": "coordonnees_geo",
+        "keepEmptyChunks": false,
+        "limit": 0,
+        "separator": ",",
+        "outColPrefix": "coordonnees_geo_",
+        "limitOutput": false,
+        "target": "COLUMNS"
+      },
+      "alwaysShowComment": false
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
@@ -58,7 +149,24 @@
     "autoRefreshSample": false
   },
   "analysisColumnData": {},
-  "columnWidthsByName": {},
+  "columnWidthsByName": {
+    "numdocksavailable": 143,
+    "is_returning": 105,
+    "is_renting": 100,
+    "coordonnees_geo_0": 169,
+    "coordonnees_geo_1": 169,
+    "mechanical": 100,
+    "stationcode": 100,
+    "capacity": 100,
+    "numbikesavailable": 143,
+    "is_installed": 105,
+    "code_insee_commune": 150,
+    "duedate": 190,
+    "name": 300,
+    "ebike": 100,
+    "nom_arrondissement_communes": 218,
+    "coordonnees_geo": 281
+  },
   "sorting": [],
   "globalSearchQuery": "",
   "coloring": {
