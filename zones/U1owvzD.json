@@ -1,7 +1,28 @@
 {
   "name": "Eval LLM",
   "color": "#31439C",
-  "items": [],
+  "items": [
+    {
+      "objectId": "qa_answer_output",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "qa_metrics",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "0BFqvmDm",
+      "objectType": "MODEL_EVALUATION_STORE"
+    },
+    {
+      "objectId": "evaluate_Conversation_History_Data",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "Conversation_History_Data",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "tags": [],
