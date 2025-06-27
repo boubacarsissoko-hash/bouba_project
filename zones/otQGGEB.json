@@ -25,6 +25,14 @@
     {
       "objectId": "Bike_trip_histories_2023_prepared",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_velib_disponibilite_en_temps_reel_copy",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "velib_disponibilite_en_temps_reel_copy",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
