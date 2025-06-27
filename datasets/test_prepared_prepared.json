@@ -70,7 +70,7 @@
   },
   "schema": {
     "columns": [
-      {"name":"new_column_0","type":"string","maxLength":16200}
+      {"name":"Alphabet","type":"string","maxLength":16200}
     ],
     "userModified": true
   },
