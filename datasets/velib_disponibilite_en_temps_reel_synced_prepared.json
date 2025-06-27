@@ -82,6 +82,8 @@
       {"name":"is_returning","type":"string","maxLength":16200},
       {"name":"duedate","type":"string","maxLength":16200},
       {"name":"coordonnees_geo","type":"string","maxLength":16200},
+      {"name":"coordonnees_geo_0","type":"double"},
+      {"name":"coordonnees_geo_1","type":"string","maxLength":16200},
       {"name":"nom_arrondissement_communes","type":"string","maxLength":16200},
       {"name":"code_insee_commune","type":"string","maxLength":16200}
     ],
