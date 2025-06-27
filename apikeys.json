@@ -106,5 +106,41 @@
     "key": "sha256:og6H64QP:a3a9f97e308ef6b616eab621ea26895dbbaacdc73993c0b6fcfa303fcf5f8f7f",
     "label": "Key for Web app Traces(Rh1osNG)",
     "createdOn": 1747752204039
+  },
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": true,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "CJURk9B",
+    "expiresOn": 0,
+    "id": "RNM9cauac3zqwKXe",
+    "key": "sha256:ZcgXSzjY:eb0ae40b09923943b716ca9c0d307afd9354def2d773cd2f5e4881d7ae33b6e9",
+    "label": "Key for Web app Plugin chart(CJURk9B)",
+    "createdOn": 1751020766745
   }
 ]
