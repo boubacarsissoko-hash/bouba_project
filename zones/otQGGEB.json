@@ -41,6 +41,10 @@
     {
       "objectId": "velib_route",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_velib_route",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
