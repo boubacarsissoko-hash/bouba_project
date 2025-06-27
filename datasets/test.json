@@ -53,7 +53,9 @@
     "importSourceType": "NONE"
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"new_column_0","type":"string"}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
