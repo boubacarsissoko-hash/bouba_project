@@ -33,6 +33,10 @@
     {
       "objectId": "velib_disponibilite_en_temps_reel_copy",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "velib_disponibilite_en_temps_reel_synced",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
