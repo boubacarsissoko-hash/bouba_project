@@ -72,7 +72,7 @@
     "main": {
       "items": [
         {
-          "ref": "velib_disponibilite_en_temps_reel_copy",
+          "ref": "velib_disponibilite_en_temps_reel_synced",
           "appendMode": false
         }
       ]
