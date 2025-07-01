@@ -1,0 +1,253 @@
+{
+  "script": {
+    "steps": [],
+    "maxProcessedMemTableBytes": -1,
+    "columnsSelection": {
+      "mode": "ALL",
+      "list": [
+        {
+          "name": "tempmax",
+          "d": true
+        },
+        {
+          "name": "datetime_parsed",
+          "d": true
+        },
+        {
+          "name": "tempmin",
+          "d": true
+        },
+        {
+          "name": "temp",
+          "d": true
+        },
+        {
+          "name": "feelslikemax",
+          "d": true
+        },
+        {
+          "name": "feelslikemin",
+          "d": true
+        },
+        {
+          "name": "feelslike",
+          "d": true
+        },
+        {
+          "name": "dew",
+          "d": true
+        },
+        {
+          "name": "humidity",
+          "d": true
+        },
+        {
+          "name": "precip",
+          "d": true
+        },
+        {
+          "name": "precipprob",
+          "d": true
+        },
+        {
+          "name": "precipcover",
+          "d": true
+        },
+        {
+          "name": "preciptype",
+          "d": true
+        },
+        {
+          "name": "snow",
+          "d": true
+        },
+        {
+          "name": "snowdepth",
+          "d": true
+        },
+        {
+          "name": "windgust",
+          "d": true
+        },
+        {
+          "name": "windspeed",
+          "d": true
+        },
+        {
+          "name": "winddir",
+          "d": true
+        },
+        {
+          "name": "sealevelpressure",
+          "d": true
+        },
+        {
+          "name": "cloudcover",
+          "d": true
+        },
+        {
+          "name": "visibility",
+          "d": true
+        },
+        {
+          "name": "solarradiation",
+          "d": true
+        },
+        {
+          "name": "solarenergy",
+          "d": true
+        },
+        {
+          "name": "uvindex",
+          "d": true
+        },
+        {
+          "name": "severerisk",
+          "d": true
+        },
+        {
+          "name": "sunrise",
+          "d": true
+        },
+        {
+          "name": "sunset",
+          "d": true
+        },
+        {
+          "name": "moonphase",
+          "d": true
+        },
+        {
+          "name": "conditions",
+          "d": true
+        },
+        {
+          "name": "description",
+          "d": true
+        },
+        {
+          "name": "icon",
+          "d": true
+        },
+        {
+          "name": "stations",
+          "d": true
+        }
+      ]
+    },
+    "columnOrder": [
+      {
+        "reorderAction": "AFTER_COLUMN",
+        "movedColumn": "datetime_parsed",
+        "referenceColumn": "tempmax"
+      },
+      {
+        "reorderAction": "AT_START",
+        "movedColumn": "datetime_parsed"
+      }
+    ],
+    "columnWidthsByName": {
+      "datetime_parsed": 183,
+      "tempmax": 134,
+      "tempmin": 134,
+      "temp": 134,
+      "feelslikemax": 134,
+      "feelslikemin": 134,
+      "feelslike": 134,
+      "dew": 134,
+      "humidity": 134,
+      "precip": 134,
+      "precipprob": 100,
+      "precipcover": 134,
+      "preciptype": 100,
+      "snow": 134,
+      "snowdepth": 134,
+      "windgust": 134,
+      "windspeed": 134,
+      "winddir": 134,
+      "sealevelpressure": 135,
+      "cloudcover": 134,
+      "visibility": 134,
+      "solarradiation": 134,
+      "solarenergy": 134,
+      "uvindex": 100,
+      "severerisk": 100,
+      "sunrise": 148,
+      "sunset": 148,
+      "moonphase": 134,
+      "conditions": 211,
+      "description": 300,
+      "icon": 134,
+      "stations": 300
+    },
+    "columnUseScientificNotationByName": {},
+    "coloring": {
+      "scheme": "MEANING_AND_STATUS",
+      "individualColumns": [],
+      "individualColumnsRules": [],
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
+    },
+    "sorting": [],
+    "analysisColumnData": {},
+    "explorationSampling": {
+      "selection": {
+        "maxRecordsForDisplay": -1,
+        "maxStoredBytes": 104857600,
+        "timeout": -1,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "maxRecords": 10000,
+        "targetRatio": 0.02,
+        "ascending": true,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 0
+    },
+    "vizSampling": {
+      "selection": {
+        "useMemTable": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "FULL",
+        "maxRecords": -1,
+        "targetRatio": 0.02,
+        "ascending": true,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 0
+    },
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
+    "globalSearchQuery": "",
+    "explorationFilters": [],
+    "previewMode": "ALL_ROWS"
+  },
+  "charts": [],
+  "interactiveSearch": {
+    "savedQueries": []
+  },
+  "customMeasures": []
+}
