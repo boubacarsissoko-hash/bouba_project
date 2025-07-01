@@ -5,13 +5,15 @@
     "columnsSelection": {
       "mode": "ALL"
     },
+    "columnOrder": [],
     "columnWidthsByName": {},
     "columnUseScientificNotationByName": {},
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
       "individualColumns": [],
       "individualColumnsRules": [],
-      "valueColoringMode": "HASH"
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
     },
     "sorting": [],
     "analysisColumnData": {},
@@ -75,14 +77,152 @@
       "def": {
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "New chart",
+        "name": "Count by started_at_parsed and ended_at_parsed",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
-        "genericDimension0": [],
-        "genericDimension1": [],
+        "genericDimension0": [
+          {
+            "column": "started_at_parsed",
+            "type": "DATE",
+            "numParams": {
+              "emptyBinsMode": "AVERAGE"
+            },
+            "dateParams": {
+              "mode": "AUTOMATIC"
+            },
+            "maxValues": 0,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count of records, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count of records, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
+        "genericDimension1": [
+          {
+            "column": "ended_at_parsed",
+            "type": "DATE",
+            "numParams": {
+              "emptyBinsMode": "AVERAGE"
+            },
+            "dateParams": {
+              "mode": "AUTOMATIC"
+            },
+            "maxValues": 0,
+            "generateOthersCategory": true,
+            "forceLastPositionOthers": false,
+            "oneTickPerBin": "AUTO",
+            "filters": [],
+            "isA": "dimension",
+            "possibleSorts": [
+              {
+                "type": "NATURAL",
+                "label": "Natural ordering",
+                "sortAscending": true
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count of records, descending"
+              },
+              {
+                "type": "AGGREGATION",
+                "measureIdx": 0,
+                "label": "Count of records, ascending",
+                "sortAscending": true
+              }
+            ],
+            "sort": {
+              "type": "NATURAL",
+              "label": "Natural ordering",
+              "sortAscending": true
+            },
+            "multiplier": "Auto",
+            "hideTrailingZeros": true,
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false
+          }
+        ],
         "facetDimension": [],
         "animationDimension": [],
-        "genericMeasures": [],
+        "genericMeasures": [
+          {
+            "function": "COUNT",
+            "type": "NUMERICAL",
+            "displayed": true,
+            "isA": "measure",
+            "displayAxis": "axis1",
+            "displayType": "column",
+            "computeMode": "NORMAL",
+            "computeModeDim": 0,
+            "multiplier": "Auto",
+            "digitGrouping": "DEFAULT",
+            "useParenthesesForNegativeValues": false,
+            "shouldFormatInPercentage": false,
+            "hideTrailingZeros": true,
+            "showValue": true,
+            "showDisplayLabel": true,
+            "labelPosition": "BOTTOM",
+            "labelFontSize": 16,
+            "percentile": 50.0,
+            "isCustomPercentile": false,
+            "kpiTextAlign": "CENTER",
+            "kpiValueFontSizeMode": "RESPONSIVE",
+            "kpiValueFontSize": 32,
+            "responsiveTextAreaFill": 100,
+            "valueTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "labelTextFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "valuesInChartDisplayOptions": {
+              "displayValues": true,
+              "textFormatting": {
+                "fontSize": 11,
+                "fontColor": "AUTO",
+                "hasBackground": false,
+                "backgroundColor": "#D9D9D9BF"
+              },
+              "addDetails": false,
+              "additionalMeasures": []
+            },
+            "colorRules": []
+          }
+        ],
         "xDimension": [],
         "yDimension": [],
         "uaXDimension": [],
@@ -272,11 +412,24 @@
           "displayPieLabelsOrValues": true,
           "displayMode": "LABELS",
           "overlappingStrategy": "AUTO",
+          "spacing": 2,
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
             "hasBackground": false,
             "backgroundColor": "#D9D9D9BF"
+          }
+        },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
           }
         },
         "chartHeight": 200,
@@ -305,6 +458,7 @@
           },
           "customColors": {}
         },
+        "colorGroups": [],
         "bubblesOptions": {
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
@@ -420,6 +574,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -428,6 +583,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -456,6 +612,7 @@
           },
           "displayPointer": false
         },
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAzZJREFUeF7tmz1oU1EUx89trFW0OlihSyWIDoYQh3awOGWoYunQQRTculQREdxCcHhTHNwdOrROCoqioIJ2SDd16FL8QOwQUASdFBy0TXPlPfKCH03uy8tLaY+/zOee987/d/73vL7eZ4SfagWM6uooTgCsvAkADGDlCigvDwcDWLkCysvDwQBWroDy8nAwgJUroLw8HAxg5QooLw8HA1i5AsrLw8FdAmzni+fC1GasdKtLl3GmBbBTongBdr7wVES2izWvzYlrl+Jl6XzVfwnYensOifTkGg7zvt7vXMo/MwA4aUXbyGev7j4iqdSNYImR28b7NtPG8kihAG4h04PnX86u2dpRP8QaeXh6dPBlJFUjBgE4olDdCvMB16R2wc9fEykAOL7Sm3IGAzg+0L9XApgZnFw3Rc2Eg6Mq5Y7DwTjY3SVJR+Dg5BTFwVvUwbm53LGwDZamll40awkAb1HA2ZvZ6yIy4oMdqAyMLXgL1fUgAxjAyc2DqJmYwW6lcHALjTS8qgQwgOv/S3HvBhsewRbtlhwH4+D4Dh4qPsqG+n0oTbxy91t7ETjYrVdXHXyg8LhkrB31b8Ps3HWq4uV/uG8pegSA3VoBmC06/haNg90O6/aRHRyMg3FwXYEteegOB+NgHIyDm7iAhywestwKtIjg72C3fMxgZjAzmBnMDHbvlU0ieNHBDI7dPP5CZjAzmBnMDGYGx95GmcHM4NjNwwx2SMepSodAv7+qPHlwcHJyaG9womN8/PDPjtqyvnhD32T19t2V4xdng0v3f1ozIzOrSdQQbtGrNfs28+7elTDn8uXlRDTq6lN02ivv8G94n/T3TE9IQ5Dp4eGqMcZ2KtCT97bv88dK8NVFWtLVfN6s+1lG3OvYO5KSN9IbrN+f2SaZM40jRybvJXItW/YCjZ6tfE8VK+WV8F4Xzy8m0kDpuXSQ3/9VpipNj0xtyk9X4oJj3b8KAFh5VwAYwMoVUF4eDgawcgWUl4eDAaxcAeXl4WAAK1dAeXk4GMDKFVBeHg4GsHIFlJeHgwGsXAHl5eFgACtXQHl5OBjAyhVQXh4OBrByBZSXh4MBrFwB5eXhYOWAfwExxxWNqLhHnwAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -465,6 +622,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -477,17 +635,42 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "rowMainHeaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "rowSubheaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "columnMainHeaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "columnSubheaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
