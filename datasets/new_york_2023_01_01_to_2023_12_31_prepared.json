@@ -63,7 +63,7 @@
   "schema": {
     "columns": [
       {"name":"name","type":"string","maxLength":16777216},
-      {"name":"datetime","type":"dateonly"},
+      {"name":"datetime_parsed","type":"date"},
       {"name":"tempmax","type":"double"},
       {"name":"tempmin","type":"double"},
       {"name":"temp","type":"double"},
