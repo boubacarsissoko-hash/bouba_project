@@ -18,6 +18,18 @@
             "table": 1
           },
           "type": "EQ"
+        },
+        {
+          "column1": {
+            "name": "ended_at_parsed",
+            "table": 0
+          },
+          "dateDiffUnit": "SECOND",
+          "column2": {
+            "name": "datetime_parsed",
+            "table": 1
+          },
+          "type": "EQ"
         }
       ]
     }
