@@ -2,7 +2,26 @@
   "type": "CustomCode_open-weather-map-recipe",
   "neverRecomputeExistingPartitions": false,
   "params": {
-    "customConfig": {},
+    "customConfig": {
+      "date_mode": "custom",
+      "advanced_mode": false,
+      "units": "default",
+      "lang": "default",
+      "cache_enabled": true,
+      "parse_output": true,
+      "preset_config": {
+        "mode": "INLINE",
+        "inlinedConfig": {
+          "units": "metric",
+          "lang": "fr",
+          "api_key": "d1203e701d598e443663016db13dbe21"
+        },
+        "inlinedPluginConfig": {}
+      },
+      "latitude_column": "start_lat",
+      "longitude_column": "start_lng",
+      "date_column": "started_at_parsed"
+    },
     "containerSelection": {
       "containerMode": "INHERIT"
     }
