@@ -176,16 +176,14 @@
       "type": "DateParser",
       "params": {
         "formats": [
-          "yyyy-MM-dd"
+          ""
         ],
         "columns": [
-          "datetime",
-          "sunrise",
-          "sunset"
+          "datetime"
         ],
         "timezone_id": "UTC",
-        "appliesTo": "COLUMNS",
-        "lang": "fr_FR",
+        "appliesTo": "SINGLE_COLUMN",
+        "lang": "en_US",
         "outType": {
           "name": "out",
           "type": "date"
