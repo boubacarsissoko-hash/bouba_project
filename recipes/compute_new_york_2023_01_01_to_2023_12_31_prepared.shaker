@@ -4,14 +4,6 @@
     "list": [
       {
         "d": true,
-        "name": "name"
-      },
-      {
-        "d": true,
-        "name": "datetime"
-      },
-      {
-        "d": true,
         "name": "datetime_parsed"
       },
       {
@@ -198,13 +190,13 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
-      "comment": "Step generated using prompt : supprime le datetime non parsé",
       "type": "ColumnsSelector",
       "params": {
         "columns": [
+          "name",
           "datetime"
         ],
         "keep": false,
