@@ -12,6 +12,10 @@
       },
       {
         "d": true,
+        "name": "datetime_parsed"
+      },
+      {
+        "d": true,
         "name": "tempmax"
       },
       {
@@ -170,13 +174,15 @@
   },
   "steps": [
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
+      "comment": "Step generated using prompt : parse la colonne datetime",
       "type": "DateParser",
       "params": {
+        "outCol": "datetime_parsed",
         "formats": [
-          ""
+          "yyyy-MM-dd"
         ],
         "columns": [
           "datetime"
@@ -188,6 +194,21 @@
           "name": "out",
           "type": "date"
         }
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "comment": "Step generated using prompt : supprime le datetime non parsé",
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "datetime"
+        ],
+        "keep": false,
+        "appliesTo": "COLUMNS"
       },
       "alwaysShowComment": false
     }
@@ -234,6 +255,7 @@
     "humidity": 134,
     "precipprob": 100,
     "precipcover": 134,
+    "datetime_parsed": 183,
     "tempmin": 134,
     "temp": 134,
     "feelslikemax": 134,
