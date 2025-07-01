@@ -10,13 +10,7 @@
       "cache_enabled": true,
       "parse_output": true,
       "preset_config": {
-        "mode": "INLINE",
-        "inlinedConfig": {
-          "units": "metric",
-          "lang": "fr",
-          "api_key": "d1203e701d598e443663016db13dbe21"
-        },
-        "inlinedPluginConfig": {}
+        "mode": "NONE"
       },
       "latitude_column": "start_lat",
       "longitude_column": "start_lng",
