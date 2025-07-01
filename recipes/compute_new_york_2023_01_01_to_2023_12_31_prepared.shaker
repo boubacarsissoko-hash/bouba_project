@@ -1,6 +1,140 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "name"
+      },
+      {
+        "d": true,
+        "name": "datetime"
+      },
+      {
+        "d": true,
+        "name": "tempmax"
+      },
+      {
+        "d": true,
+        "name": "tempmin"
+      },
+      {
+        "d": true,
+        "name": "temp"
+      },
+      {
+        "d": true,
+        "name": "feelslikemax"
+      },
+      {
+        "d": true,
+        "name": "feelslikemin"
+      },
+      {
+        "d": true,
+        "name": "feelslike"
+      },
+      {
+        "d": true,
+        "name": "dew"
+      },
+      {
+        "d": true,
+        "name": "humidity"
+      },
+      {
+        "d": true,
+        "name": "precip"
+      },
+      {
+        "d": true,
+        "name": "precipprob"
+      },
+      {
+        "d": true,
+        "name": "precipcover"
+      },
+      {
+        "d": true,
+        "name": "preciptype"
+      },
+      {
+        "d": true,
+        "name": "snow"
+      },
+      {
+        "d": true,
+        "name": "snowdepth"
+      },
+      {
+        "d": true,
+        "name": "windgust"
+      },
+      {
+        "d": true,
+        "name": "windspeed"
+      },
+      {
+        "d": true,
+        "name": "winddir"
+      },
+      {
+        "d": true,
+        "name": "sealevelpressure"
+      },
+      {
+        "d": true,
+        "name": "cloudcover"
+      },
+      {
+        "d": true,
+        "name": "visibility"
+      },
+      {
+        "d": true,
+        "name": "solarradiation"
+      },
+      {
+        "d": true,
+        "name": "solarenergy"
+      },
+      {
+        "d": true,
+        "name": "uvindex"
+      },
+      {
+        "d": true,
+        "name": "severerisk"
+      },
+      {
+        "d": true,
+        "name": "sunrise"
+      },
+      {
+        "d": true,
+        "name": "sunset"
+      },
+      {
+        "d": true,
+        "name": "moonphase"
+      },
+      {
+        "d": true,
+        "name": "conditions"
+      },
+      {
+        "d": true,
+        "name": "description"
+      },
+      {
+        "d": true,
+        "name": "icon"
+      },
+      {
+        "d": true,
+        "name": "stations"
+      }
+    ]
   },
   "explorationSampling": {
     "_refreshTrigger": 0,
@@ -30,8 +164,36 @@
   "explorationFilters": [],
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
-  "exploreUIParams": {},
-  "steps": [],
+  "origin": "PREPARE_RECIPE",
+  "exploreUIParams": {
+    "autoRefresh": true
+  },
+  "steps": [
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateParser",
+      "params": {
+        "formats": [
+          "yyyy-MM-dd"
+        ],
+        "columns": [
+          "datetime",
+          "sunrise",
+          "sunset"
+        ],
+        "timezone_id": "UTC",
+        "appliesTo": "COLUMNS",
+        "lang": "fr_FR",
+        "outType": {
+          "name": "out",
+          "type": "date"
+        }
+      },
+      "alwaysShowComment": false
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
@@ -58,7 +220,41 @@
     "autoRefreshSample": false
   },
   "analysisColumnData": {},
-  "columnWidthsByName": {},
+  "columnWidthsByName": {
+    "uvindex": 100,
+    "sunrise": 148,
+    "icon": 134,
+    "preciptype": 100,
+    "description": 300,
+    "feelslikemin": 134,
+    "cloudcover": 134,
+    "datetime": 106,
+    "precip": 134,
+    "solarradiation": 134,
+    "windgust": 134,
+    "dew": 134,
+    "humidity": 134,
+    "precipprob": 100,
+    "precipcover": 134,
+    "tempmin": 134,
+    "temp": 134,
+    "feelslikemax": 134,
+    "visibility": 134,
+    "feelslike": 134,
+    "severerisk": 100,
+    "winddir": 134,
+    "solarenergy": 134,
+    "stations": 300,
+    "tempmax": 134,
+    "moonphase": 134,
+    "snowdepth": 134,
+    "sealevelpressure": 135,
+    "snow": 134,
+    "sunset": 148,
+    "name": 100,
+    "windspeed": 134,
+    "conditions": 211
+  },
   "sorting": [],
   "globalSearchQuery": "",
   "coloring": {
