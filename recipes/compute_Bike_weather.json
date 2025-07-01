@@ -23,7 +23,7 @@
       "date_column": "started_at_parsed"
     },
     "containerSelection": {
-      "containerMode": "INHERIT"
+      "containerMode": "NONE"
     }
   },
   "customMeta": {
