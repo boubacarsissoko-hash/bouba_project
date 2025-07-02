@@ -3,10 +3,123 @@
     "steps": [],
     "maxProcessedMemTableBytes": -1,
     "columnsSelection": {
-      "mode": "ALL"
+      "mode": "ALL",
+      "list": [
+        {
+          "name": "ride_id",
+          "d": true
+        },
+        {
+          "name": "Bike_type",
+          "d": true
+        },
+        {
+          "name": "started_at_parsed",
+          "d": true
+        },
+        {
+          "name": "weekday_rank",
+          "d": true
+        },
+        {
+          "name": "Day_type",
+          "d": true
+        },
+        {
+          "name": "weekdays",
+          "d": true
+        },
+        {
+          "name": "Started_at_hour",
+          "d": true
+        },
+        {
+          "name": "Day_period",
+          "d": true
+        },
+        {
+          "name": "ended_at_parsed",
+          "d": true
+        },
+        {
+          "name": "duration_time",
+          "d": true
+        },
+        {
+          "name": "start_station_name",
+          "d": true
+        },
+        {
+          "name": "start_station_id",
+          "d": true
+        },
+        {
+          "name": "end_station_name",
+          "d": true
+        },
+        {
+          "name": "end_station_id",
+          "d": true
+        },
+        {
+          "name": "start_lat",
+          "d": true
+        },
+        {
+          "name": "start_lng",
+          "d": true
+        },
+        {
+          "name": "end_lat",
+          "d": true
+        },
+        {
+          "name": "end_lng",
+          "d": true
+        },
+        {
+          "name": "member_casual",
+          "d": true
+        },
+        {
+          "name": "start_geopoint",
+          "d": true
+        },
+        {
+          "name": "end_geopoint",
+          "d": true
+        },
+        {
+          "name": "Distance",
+          "d": true
+        }
+      ]
     },
     "columnOrder": [],
-    "columnWidthsByName": {},
+    "columnWidthsByName": {
+      "ride_id": 127,
+      "Bike_type": 113,
+      "started_at_parsed": 183,
+      "weekday_rank": 105,
+      "Day_type": 106,
+      "weekdays": 106,
+      "Started_at_hour": 128,
+      "Day_period": 120,
+      "ended_at_parsed": 183,
+      "duration_time": 113,
+      "start_station_name": 246,
+      "start_station_id": 135,
+      "end_station_name": 253,
+      "end_station_id": 120,
+      "start_lat": 141,
+      "start_lng": 141,
+      "end_lat": 141,
+      "end_lng": 141,
+      "member_casual": 113,
+      "start_geopoint": 300,
+      "end_geopoint": 300,
+      "Distance": 134
+    },
     "columnUseScientificNotationByName": {},
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
@@ -65,7 +178,9 @@
       "autoRefreshSample": false,
       "_refreshTrigger": 0
     },
-    "exploreUIParams": {},
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
     "globalSearchQuery": "",
     "explorationFilters": [],
     "previewMode": "ALL_ROWS"
