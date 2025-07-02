@@ -8,6 +8,10 @@
       },
       {
         "d": true,
+        "name": "datetime_parsed_formatted"
+      },
+      {
+        "d": true,
         "name": "tempmax"
       },
       {
@@ -203,6 +207,20 @@
         "appliesTo": "COLUMNS"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateFormatter",
+      "params": {
+        "inCol": "datetime_parsed",
+        "outCol": "datetime_parsed_formatted",
+        "format": "yyyy-MM-dd",
+        "timezone_id": "UTC",
+        "lang": "en_US"
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -240,6 +258,7 @@
     "feelslikemin": 134,
     "cloudcover": 134,
     "datetime": 106,
+    "datetime_parsed_formatted": 203,
     "precip": 134,
     "solarradiation": 134,
     "windgust": 134,
