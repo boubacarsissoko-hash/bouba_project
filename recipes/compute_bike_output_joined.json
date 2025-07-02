@@ -33,12 +33,7 @@
       ]
     },
     "unmatchedRight": {
-      "items": [
-        {
-          "ref": "Unmatched",
-          "appendMode": false
-        }
-      ]
+      "items": []
     }
   },
   "labels": [],
