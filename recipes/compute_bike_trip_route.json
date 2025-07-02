@@ -3,12 +3,13 @@
   "neverRecomputeExistingPartitions": false,
   "params": {
     "customConfig": {
-      "transport_mode": "bicycle",
+      "transport_mode": "parse_col",
       "distance_unit": "meters",
       "get_itinerary": true,
       "use_cache": false,
       "from_column": "start_geopoint",
-      "to_column": "end_geopoint"
+      "to_column": "end_geopoint",
+      "transport_mode_column": "Bike_type"
     },
     "containerSelection": {
       "containerMode": "NONE"
