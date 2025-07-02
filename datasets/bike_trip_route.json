@@ -12,7 +12,8 @@
   "flowOptions": {
     "virtualizable": true,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "readWriteOptions": {
     "preserveOrder": false,
@@ -83,8 +84,8 @@
       {"name":"start_geopoint","type":"string","maxLength":16777216},
       {"name":"end_geopoint","type":"string","maxLength":16777216},
       {"name":"Distance","type":"double"},
-      {"name":"time","type":"bigint"},
-      {"name":"distance","type":"double"},
+      {"name":"time","type":"string","maxLength":16777216},
+      {"name":"distance","type":"string","maxLength":16777216},
       {"name":"itinerary","type":"string","maxLength":16777216},
       {"name":"output_error_message","type":"string","maxLength":16777216},
       {"name":"output_error_type","type":"string","maxLength":16777216},
