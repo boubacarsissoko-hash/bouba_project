@@ -1,6 +1,112 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "ride_id"
+      },
+      {
+        "d": true,
+        "name": "Bike_type"
+      },
+      {
+        "d": true,
+        "name": "started_at_parsed"
+      },
+      {
+        "d": true,
+        "name": "start date matching key"
+      },
+      {
+        "d": true,
+        "name": "Season"
+      },
+      {
+        "d": true,
+        "name": "weekday_rank"
+      },
+      {
+        "d": true,
+        "name": "Day_type"
+      },
+      {
+        "d": true,
+        "name": "weekdays"
+      },
+      {
+        "d": true,
+        "name": "Started_at_hour"
+      },
+      {
+        "d": true,
+        "name": "Day_period"
+      },
+      {
+        "d": true,
+        "name": "ended_at_parsed"
+      },
+      {
+        "d": true,
+        "name": "start_station_name"
+      },
+      {
+        "d": true,
+        "name": "start_station_id"
+      },
+      {
+        "d": true,
+        "name": "end_station_name"
+      },
+      {
+        "d": true,
+        "name": "end_station_id"
+      },
+      {
+        "d": true,
+        "name": "start_lat"
+      },
+      {
+        "d": true,
+        "name": "start_lng"
+      },
+      {
+        "d": true,
+        "name": "end_lat"
+      },
+      {
+        "d": true,
+        "name": "end_lng"
+      },
+      {
+        "d": true,
+        "name": "member_casual"
+      },
+      {
+        "d": true,
+        "name": "start_geopoint"
+      },
+      {
+        "d": true,
+        "name": "end_geopoint"
+      },
+      {
+        "d": true,
+        "name": "Distance_in_km"
+      },
+      {
+        "d": true,
+        "name": "Time_in_min"
+      },
+      {
+        "d": true,
+        "name": "Speed"
+      },
+      {
+        "d": true,
+        "name": "itinerary"
+      }
+    ]
   },
   "explorationSampling": {
     "_refreshTrigger": 0,
@@ -28,6 +134,7 @@
     "autoRefreshSample": false
   },
   "explorationFilters": [],
+  "columnOrder": [],
   "columnUseScientificNotationByName": {},
   "origin": "PREPARE_RECIPE",
   "exploreUIParams": {
@@ -283,7 +390,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "FillEmptyWithValue",
@@ -293,6 +400,29 @@
         ],
         "appliesTo": "SINGLE_COLUMN",
         "value": "Winter"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "DateParser",
+      "params": {
+        "outCol": "start date matching key",
+        "formats": [
+          "yyyy-mm-dd"
+        ],
+        "columns": [
+          "started_at_parsed"
+        ],
+        "timezone_id": "UTC",
+        "appliesTo": "SINGLE_COLUMN",
+        "lang": "en_US",
+        "outType": {
+          "name": "out",
+          "type": "date"
+        }
       },
       "alwaysShowComment": false
     }
@@ -327,17 +457,21 @@
     "Distance_in_km": 134,
     "start_station_name": 246,
     "end_lat": 141,
+    "started_at_parsed_year": 180,
     "distance": 134,
     "output_error_type": 143,
     "itinerary": 300,
     "speed": 141,
     "start_station_id": 135,
+    "start date": 183,
     "ended_at_parsed": 183,
     "start_lng": 141,
     "Day_period": 120,
     "start_geopoint": 300,
+    "start date matching key": 211,
     "start_lat": 141,
     "output_error_message": 165,
+    "started_at_parsed_day": 173,
     "end_station_id": 134,
     "Season": 100,
     "weekday_rank": 105,
@@ -348,6 +482,7 @@
     "Day_type": 106,
     "weekdays": 106,
     "output_error_raw": 135,
+    "started_at_parsed_month": 188,
     "Started_at_hour": 128,
     "Time_in_min": 157,
     "started_at_parsed": 183,
@@ -363,6 +498,7 @@
   "coloring": {
     "scheme": "MEANING_AND_STATUS",
     "individualColumns": [],
+    "coloringGroups": [],
     "valueColoringMode": "HASH",
     "individualColumnsRules": []
   }
