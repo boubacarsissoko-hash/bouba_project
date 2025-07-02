@@ -76,6 +76,10 @@
       },
       {
         "d": true,
+        "name": "coord_status"
+      },
+      {
+        "d": true,
         "name": "member_casual"
       },
       {
@@ -130,7 +134,7 @@
   },
   "steps": [
     {
-      "preview": true,
+      "preview": false,
       "metaType": "GROUP",
       "disabled": false,
       "comment": "Steps generated using prompt : Ajoute une colonne row_check \u003d 1.\n\nAjoute une étape \"Filtrer les lignes invalides\" (ex : lat/lon nulls ou hors plage).\n\nFais un “Group by” → COUNT de row_check pour voir combien de lignes sont valides.",
@@ -220,6 +224,18 @@
         }
       ],
       "alwaysShowComment": true
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "comment": "Step generated using prompt : ajoute une colonne coord_status :",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "if (val(\"start_lat\") !\u003d null \u0026\u0026 val(\"start_lng\") !\u003d null \u0026\u0026 val(\"end_lat\") !\u003d null \u0026\u0026 val(\"end_lng\") !\u003d null, \"valid\", \"invalid\")",
+        "column": "coord_status"
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -270,6 +286,7 @@
     "end_station_id": 120,
     "Bike_type": 113,
     "weekday_rank": 105,
+    "coord_status": 105,
     "Distance": 134,
     "member_casual": 113
   },
