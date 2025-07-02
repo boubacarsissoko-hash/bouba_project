@@ -16,7 +16,7 @@
       },
       {
         "d": true,
-        "name": "start date matching key"
+        "name": "started_at_parsed_formatted"
       },
       {
         "d": true,
@@ -404,25 +404,16 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
-      "type": "DateParser",
+      "type": "DateFormatter",
       "params": {
-        "outCol": "start date matching key",
-        "formats": [
-          "yyyy-mm-dd"
-        ],
-        "columns": [
-          "started_at_parsed"
-        ],
+        "inCol": "started_at_parsed",
+        "outCol": "started_at_parsed_formatted",
+        "format": "yyyy-MM-dd",
         "timezone_id": "UTC",
-        "appliesTo": "SINGLE_COLUMN",
-        "lang": "en_US",
-        "outType": {
-          "name": "out",
-          "type": "date"
-        }
+        "lang": "en_US"
       },
       "alwaysShowComment": false
     }
@@ -455,6 +446,7 @@
   "analysisColumnData": {},
   "columnWidthsByName": {
     "Distance_in_km": 134,
+    "started_at_parsed_formatted": 239,
     "start_station_name": 246,
     "end_lat": 141,
     "started_at_parsed_year": 180,
@@ -479,6 +471,7 @@
     "ride_id": 127,
     "Speed": 162,
     "end_geopoint": 300,
+    "test": 100,
     "Day_type": 106,
     "weekdays": 106,
     "output_error_raw": 135,
