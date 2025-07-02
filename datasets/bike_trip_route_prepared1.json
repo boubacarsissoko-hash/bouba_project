@@ -65,7 +65,7 @@
       {"name":"ride_id","type":"string","maxLength":16777216},
       {"name":"Bike_type","type":"string","maxLength":16777216},
       {"name":"started_at_parsed","type":"date"},
-      {"name":"matching_key_date","type":"date"},
+      {"name":"matching_key_date","type":"date","meaning":"Date"},
       {"name":"weekday_rank","type":"bigint"},
       {"name":"Day_type","type":"string","maxLength":16777216},
       {"name":"weekdays","type":"string","maxLength":16777216},
