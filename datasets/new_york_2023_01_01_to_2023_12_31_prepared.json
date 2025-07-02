@@ -63,6 +63,7 @@
   "schema": {
     "columns": [
       {"name":"datetime_parsed","type":"date"},
+      {"name":"datetime_parsed_formatted","type":"dateonly"},
       {"name":"tempmax","type":"double"},
       {"name":"tempmin","type":"double"},
       {"name":"temp","type":"double"},
