@@ -6,120 +6,187 @@
       "conditionsMode": "AND",
       "type": "LEFT",
       "outerJoinOnTheLeft": true,
-      "on": []
+      "on": [
+        {
+          "column1": {
+            "name": "ride_id",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "ride_id",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        },
+        {
+          "column1": {
+            "name": "Bike_type",
+            "table": 0
+          },
+          "dateDiffUnit": "DAY",
+          "windowFrom": 0,
+          "column2": {
+            "name": "Bike_type",
+            "table": 1
+          },
+          "maxMatches": 1,
+          "caseInsensitive": false,
+          "maxDistance": 0,
+          "normalizeText": false,
+          "type": "EQ",
+          "strict": false,
+          "windowTo": 0
+        }
+      ]
     }
   ],
   "selectedColumns": [
     {
       "name": "ride_id",
+      "type": "string",
       "table": 0
     },
     {
       "name": "Bike_type",
+      "type": "string",
       "table": 0
     },
     {
       "name": "started_at_parsed",
+      "type": "date",
       "table": 0
     },
     {
       "name": "weekday_rank",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "Day_type",
+      "type": "string",
       "table": 0
     },
     {
       "name": "weekdays",
+      "type": "string",
       "table": 0
     },
     {
       "name": "Started_at_hour",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "Day_period",
+      "type": "string",
       "table": 0
     },
     {
       "name": "ended_at_parsed",
+      "type": "date",
       "table": 0
     },
     {
       "name": "duration_time",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "start_station_name",
+      "type": "string",
       "table": 0
     },
     {
       "name": "start_station_id",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "end_station_name",
+      "type": "string",
       "table": 0
     },
     {
       "name": "end_station_id",
+      "type": "bigint",
       "table": 0
     },
     {
       "name": "start_lat",
+      "type": "double",
       "table": 0
     },
     {
       "name": "start_lng",
+      "type": "double",
       "table": 0
     },
     {
       "name": "end_lat",
+      "type": "double",
       "table": 0
     },
     {
       "name": "end_lng",
+      "type": "double",
       "table": 0
     },
     {
       "name": "member_casual",
+      "type": "string",
       "table": 0
     },
     {
       "name": "start_geopoint",
+      "type": "string",
       "table": 0
     },
     {
       "name": "end_geopoint",
+      "type": "string",
       "table": 0
     },
     {
       "name": "Distance",
+      "type": "double",
       "table": 0
     },
     {
       "name": "time",
+      "type": "bigint",
       "table": 1
     },
     {
       "name": "distance",
+      "type": "double",
       "table": 1
     },
     {
       "name": "itinerary",
+      "type": "string",
       "table": 1
     },
     {
       "name": "output_error_message",
+      "type": "string",
       "table": 1
     },
     {
       "name": "output_error_type",
+      "type": "string",
       "table": 1
     },
     {
       "name": "output_error_raw",
+      "type": "string",
       "table": 1
     }
   ],
@@ -183,5 +250,142 @@
       "computedColumns": []
     }
   ],
+  "computedColumns": [],
+  "postFilter": {
+    "$status": {
+      "schema": {
+        "columns": [
+          {
+            "name": "ride_id",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "Bike_type",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "started_at_parsed",
+            "type": "date"
+          },
+          {
+            "name": "weekday_rank",
+            "type": "bigint"
+          },
+          {
+            "name": "Day_type",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "weekdays",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "Started_at_hour",
+            "type": "bigint"
+          },
+          {
+            "name": "Day_period",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "ended_at_parsed",
+            "type": "date"
+          },
+          {
+            "name": "duration_time",
+            "type": "bigint"
+          },
+          {
+            "name": "start_station_name",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "start_station_id",
+            "type": "bigint"
+          },
+          {
+            "name": "end_station_name",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "end_station_id",
+            "type": "bigint",
+            "maxLength": 16777216
+          },
+          {
+            "name": "start_lat",
+            "type": "double"
+          },
+          {
+            "name": "start_lng",
+            "type": "double"
+          },
+          {
+            "name": "end_lat",
+            "type": "double"
+          },
+          {
+            "name": "end_lng",
+            "type": "double"
+          },
+          {
+            "name": "member_casual",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "start_geopoint",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "end_geopoint",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "Distance",
+            "type": "double"
+          },
+          {
+            "name": "time",
+            "type": "bigint"
+          },
+          {
+            "name": "distance",
+            "type": "double"
+          },
+          {
+            "name": "itinerary",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "output_error_message",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "output_error_type",
+            "type": "string",
+            "maxLength": 16777216
+          },
+          {
+            "name": "output_error_raw",
+            "type": "string",
+            "maxLength": 16777216
+          }
+        ],
+        "userModified": false
+      }
+    }
+  },
   "enableAutoCastInJoinConditions": false
 }
