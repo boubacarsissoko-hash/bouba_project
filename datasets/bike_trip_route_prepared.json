@@ -12,7 +12,8 @@
   "flowOptions": {
     "virtualizable": true,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "readWriteOptions": {
     "preserveOrder": false,
@@ -64,6 +65,7 @@
       {"name":"ride_id","type":"string","comment":"L\u0027identifiant d\u0027un velo","maxLength":16777216},
       {"name":"Bike_type","type":"string","maxLength":16777216},
       {"name":"started_at_parsed","type":"date"},
+      {"name":"start date matching key","type":"date"},
       {"name":"Season","type":"string","maxLength":16777216},
       {"name":"weekday_rank","type":"bigint"},
       {"name":"Day_type","type":"string","maxLength":16777216},
