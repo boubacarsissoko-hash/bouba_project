@@ -1,0 +1,311 @@
+{
+  "joins": [
+    {
+      "table2": 1,
+      "table1": 0,
+      "conditionsMode": "AND",
+      "type": "LEFT",
+      "outerJoinOnTheLeft": true,
+      "on": []
+    }
+  ],
+  "selectedColumns": [
+    {
+      "name": "ride_id",
+      "table": 0
+    },
+    {
+      "name": "Bike_type",
+      "table": 0
+    },
+    {
+      "name": "started_at_parsed",
+      "table": 0
+    },
+    {
+      "name": "started_at_parsed_formatted",
+      "table": 0
+    },
+    {
+      "name": "Season",
+      "table": 0
+    },
+    {
+      "name": "weekday_rank",
+      "table": 0
+    },
+    {
+      "name": "Day_type",
+      "table": 0
+    },
+    {
+      "name": "weekdays",
+      "table": 0
+    },
+    {
+      "name": "Started_at_hour",
+      "table": 0
+    },
+    {
+      "name": "Day_period",
+      "table": 0
+    },
+    {
+      "name": "ended_at_parsed",
+      "table": 0
+    },
+    {
+      "name": "start_station_name",
+      "table": 0
+    },
+    {
+      "name": "start_station_id",
+      "table": 0
+    },
+    {
+      "name": "end_station_name",
+      "table": 0
+    },
+    {
+      "name": "end_station_id",
+      "table": 0
+    },
+    {
+      "name": "start_lat",
+      "table": 0
+    },
+    {
+      "name": "start_lng",
+      "table": 0
+    },
+    {
+      "name": "end_lat",
+      "table": 0
+    },
+    {
+      "name": "end_lng",
+      "table": 0
+    },
+    {
+      "name": "member_casual",
+      "table": 0
+    },
+    {
+      "name": "start_geopoint",
+      "table": 0
+    },
+    {
+      "name": "end_geopoint",
+      "table": 0
+    },
+    {
+      "name": "Distance_in_km",
+      "table": 0
+    },
+    {
+      "name": "Time_in_min",
+      "table": 0
+    },
+    {
+      "name": "Speed",
+      "table": 0
+    },
+    {
+      "name": "itinerary",
+      "table": 0
+    },
+    {
+      "name": "datetime_parsed",
+      "table": 1
+    },
+    {
+      "name": "datetime_parsed_formatted",
+      "table": 1
+    },
+    {
+      "name": "tempmax",
+      "table": 1
+    },
+    {
+      "name": "tempmin",
+      "table": 1
+    },
+    {
+      "name": "temp",
+      "table": 1
+    },
+    {
+      "name": "feelslikemax",
+      "table": 1
+    },
+    {
+      "name": "feelslikemin",
+      "table": 1
+    },
+    {
+      "name": "feelslike",
+      "table": 1
+    },
+    {
+      "name": "dew",
+      "table": 1
+    },
+    {
+      "name": "humidity",
+      "table": 1
+    },
+    {
+      "name": "precip",
+      "table": 1
+    },
+    {
+      "name": "precipprob",
+      "table": 1
+    },
+    {
+      "name": "precipcover",
+      "table": 1
+    },
+    {
+      "name": "preciptype",
+      "table": 1
+    },
+    {
+      "name": "snow",
+      "table": 1
+    },
+    {
+      "name": "snowdepth",
+      "table": 1
+    },
+    {
+      "name": "windgust",
+      "table": 1
+    },
+    {
+      "name": "windspeed",
+      "table": 1
+    },
+    {
+      "name": "winddir",
+      "table": 1
+    },
+    {
+      "name": "sealevelpressure",
+      "table": 1
+    },
+    {
+      "name": "cloudcover",
+      "table": 1
+    },
+    {
+      "name": "visibility",
+      "table": 1
+    },
+    {
+      "name": "solarradiation",
+      "table": 1
+    },
+    {
+      "name": "solarenergy",
+      "table": 1
+    },
+    {
+      "name": "uvindex",
+      "table": 1
+    },
+    {
+      "name": "severerisk",
+      "table": 1
+    },
+    {
+      "name": "sunrise",
+      "table": 1
+    },
+    {
+      "name": "sunset",
+      "table": 1
+    },
+    {
+      "name": "moonphase",
+      "table": 1
+    },
+    {
+      "name": "conditions",
+      "table": 1
+    },
+    {
+      "name": "description",
+      "table": 1
+    },
+    {
+      "name": "icon",
+      "table": 1
+    },
+    {
+      "name": "stations",
+      "table": 1
+    }
+  ],
+  "resolvedSelectedColumns": [],
+  "engineParams": {
+    "hive": {
+      "skipPrerunValidate": false,
+      "hiveconf": [],
+      "inheritConf": "default",
+      "addDkuUdf": false,
+      "executionEngine": "HIVESERVER2"
+    },
+    "sqlPipelineParams": {
+      "pipelineAllowMerge": true,
+      "pipelineAllowStart": true
+    },
+    "impala": {
+      "forceStreamMode": true
+    },
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    },
+    "lowerCaseSchemaIfEngineRequiresIt": true,
+    "sparkSQL": {
+      "skipPrerunValidate": false,
+      "pipelineAllowMerge": true,
+      "useGlobalMetastore": false,
+      "pipelineAllowStart": true,
+      "readParams": {
+        "mode": "AUTO",
+        "autoModeRepartitionInto": 10,
+        "map": {}
+      },
+      "overwriteOutputSchema": false,
+      "executionEngine": "SPARK_SUBMIT",
+      "sparkConfig": {
+        "inheritConf": "spark-XS-2-workers-of-1-CPU-3Gb-Ram",
+        "conf": []
+      }
+    }
+  },
+  "virtualInputs": [
+    {
+      "outputColumnsSelectionMode": "AUTO_NON_CONFLICTING",
+      "preFilter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "originLabel": "bike_trip_route_prepared",
+      "index": 0,
+      "computedColumns": []
+    },
+    {
+      "outputColumnsSelectionMode": "AUTO_NON_CONFLICTING",
+      "preFilter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "originLabel": "new_york_2023_01_01_to_2023_12_31_prepared",
+      "index": 1,
+      "computedColumns": []
+    }
+  ],
+  "enableAutoCastInJoinConditions": false
+}
