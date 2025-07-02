@@ -34,6 +34,14 @@
     },
     "unmatchedRight": {
       "items": []
+    },
+    "unmatchedLeft": {
+      "items": [
+        {
+          "ref": "Unmatched_v2",
+          "appendMode": false
+        }
+      ]
     }
   },
   "labels": [],
