@@ -168,7 +168,7 @@
         ],
         "timezone_id": "UTC",
         "appliesTo": "SINGLE_COLUMN",
-        "lang": "auto",
+        "lang": "en_US",
         "outType": {
           "name": "out",
           "type": "date"
