@@ -1,6 +1,100 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "ride_id"
+      },
+      {
+        "d": true,
+        "name": "Bike_type"
+      },
+      {
+        "d": true,
+        "name": "started_at_parsed"
+      },
+      {
+        "d": true,
+        "name": "weekday_rank"
+      },
+      {
+        "d": true,
+        "name": "Day_type"
+      },
+      {
+        "d": true,
+        "name": "weekdays"
+      },
+      {
+        "d": true,
+        "name": "Started_at_hour"
+      },
+      {
+        "d": true,
+        "name": "Day_period"
+      },
+      {
+        "d": true,
+        "name": "ended_at_parsed"
+      },
+      {
+        "d": true,
+        "name": "duration_time"
+      },
+      {
+        "d": true,
+        "name": "start_station_name"
+      },
+      {
+        "d": true,
+        "name": "start_station_id"
+      },
+      {
+        "d": true,
+        "name": "end_station_name"
+      },
+      {
+        "d": true,
+        "name": "end_station_id"
+      },
+      {
+        "d": true,
+        "name": "start_lat"
+      },
+      {
+        "d": true,
+        "name": "start_lng"
+      },
+      {
+        "d": true,
+        "name": "end_lat"
+      },
+      {
+        "d": true,
+        "name": "end_lng"
+      },
+      {
+        "d": true,
+        "name": "member_casual"
+      },
+      {
+        "d": true,
+        "name": "start_geopoint"
+      },
+      {
+        "d": true,
+        "name": "end_geopoint"
+      },
+      {
+        "d": true,
+        "name": "Distance"
+      },
+      {
+        "d": true,
+        "name": "row_check"
+      }
+    ]
   },
   "explorationSampling": {
     "_refreshTrigger": 0,
@@ -30,8 +124,104 @@
   "explorationFilters": [],
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
-  "exploreUIParams": {},
-  "steps": [],
+  "origin": "PREPARE_RECIPE",
+  "exploreUIParams": {
+    "autoRefresh": true
+  },
+  "steps": [
+    {
+      "preview": true,
+      "metaType": "GROUP",
+      "disabled": false,
+      "comment": "Steps generated using prompt : Ajoute une colonne row_check \u003d 1.\n\nAjoute une étape \"Filtrer les lignes invalides\" (ex : lat/lon nulls ou hors plage).\n\nFais un “Group by” → COUNT de row_check pour voir combien de lignes sont valides.",
+      "steps": [
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": false,
+          "type": "CreateColumnWithGREL",
+          "params": {
+            "expression": "1",
+            "column": "row_check"
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": false,
+          "type": "FilterOnNumericalRange",
+          "params": {
+            "min": -90.0,
+            "max": 90.0,
+            "booleanMode": "AND",
+            "columns": [
+              "start_lat"
+            ],
+            "action": "KEEP_ROW",
+            "appliesTo": "SINGLE_COLUMN",
+            "includeEmptyValues": false
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": false,
+          "type": "FilterOnNumericalRange",
+          "params": {
+            "min": -180.0,
+            "max": 180.0,
+            "booleanMode": "AND",
+            "columns": [
+              "start_lng"
+            ],
+            "action": "KEEP_ROW",
+            "appliesTo": "SINGLE_COLUMN",
+            "includeEmptyValues": false
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": false,
+          "type": "FilterOnNumericalRange",
+          "params": {
+            "min": -90.0,
+            "max": 90.0,
+            "booleanMode": "AND",
+            "columns": [
+              "end_lat"
+            ],
+            "action": "KEEP_ROW",
+            "appliesTo": "SINGLE_COLUMN",
+            "includeEmptyValues": false
+          },
+          "alwaysShowComment": false
+        },
+        {
+          "preview": false,
+          "metaType": "PROCESSOR",
+          "disabled": false,
+          "type": "FilterOnNumericalRange",
+          "params": {
+            "min": -180.0,
+            "max": 180.0,
+            "booleanMode": "AND",
+            "columns": [
+              "end_lng"
+            ],
+            "action": "KEEP_ROW",
+            "appliesTo": "SINGLE_COLUMN",
+            "includeEmptyValues": false
+          },
+          "alwaysShowComment": false
+        }
+      ],
+      "alwaysShowComment": true
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
@@ -58,7 +248,31 @@
     "autoRefreshSample": false
   },
   "analysisColumnData": {},
-  "columnWidthsByName": {},
+  "columnWidthsByName": {
+    "ride_id": 127,
+    "start_station_name": 246,
+    "row_check": 100,
+    "end_lat": 141,
+    "end_geopoint": 300,
+    "Day_type": 106,
+    "weekdays": 106,
+    "start_station_id": 135,
+    "Started_at_hour": 128,
+    "ended_at_parsed": 183,
+    "start_lng": 141,
+    "started_at_parsed": 183,
+    "Day_period": 120,
+    "start_geopoint": 300,
+    "end_station_name": 253,
+    "start_lat": 141,
+    "end_lng": 141,
+    "duration_time": 113,
+    "end_station_id": 120,
+    "Bike_type": 113,
+    "weekday_rank": 105,
+    "Distance": 134,
+    "member_casual": 113
+  },
   "sorting": [],
   "globalSearchQuery": "",
   "coloring": {
