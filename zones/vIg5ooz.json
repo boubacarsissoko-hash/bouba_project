@@ -1,7 +1,24 @@
 {
   "name": "Test",
   "color": "#C82423",
-  "items": [],
+  "items": [
+    {
+      "objectId": "compute_bike_output_prepared_row_check",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "bike_output_prepared_row_check",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "compute_Geo_coders",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "Geo_coders",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "tags": [],
