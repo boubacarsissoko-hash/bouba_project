@@ -1,0 +1,214 @@
+{
+  "script": {
+    "steps": [],
+    "maxProcessedMemTableBytes": -1,
+    "columnsSelection": {
+      "mode": "ALL",
+      "list": [
+        {
+          "name": "ride_id",
+          "d": true
+        },
+        {
+          "name": "Bike_type",
+          "d": true
+        },
+        {
+          "name": "started_at_parsed",
+          "d": true
+        },
+        {
+          "name": "weekday_rank",
+          "d": true
+        },
+        {
+          "name": "Day_type",
+          "d": true
+        },
+        {
+          "name": "weekdays",
+          "d": true
+        },
+        {
+          "name": "Started_at_hour",
+          "d": true
+        },
+        {
+          "name": "Day_period",
+          "d": true
+        },
+        {
+          "name": "ended_at_parsed",
+          "d": true
+        },
+        {
+          "name": "duration_time",
+          "d": true
+        },
+        {
+          "name": "start_station_name",
+          "d": true
+        },
+        {
+          "name": "start_station_id",
+          "d": true
+        },
+        {
+          "name": "end_station_name",
+          "d": true
+        },
+        {
+          "name": "end_station_id",
+          "d": true
+        },
+        {
+          "name": "start_lat",
+          "d": true
+        },
+        {
+          "name": "start_lng",
+          "d": true
+        },
+        {
+          "name": "end_lat",
+          "d": true
+        },
+        {
+          "name": "end_lng",
+          "d": true
+        },
+        {
+          "name": "coord_status",
+          "d": true
+        },
+        {
+          "name": "member_casual",
+          "d": true
+        },
+        {
+          "name": "start_geopoint",
+          "d": true
+        },
+        {
+          "name": "end_geopoint",
+          "d": true
+        },
+        {
+          "name": "Distance",
+          "d": true
+        },
+        {
+          "name": "row_check",
+          "d": true
+        },
+        {
+          "name": "Bike",
+          "d": true
+        }
+      ]
+    },
+    "columnOrder": [
+      {
+        "reorderAction": "BEFORE_COLUMN",
+        "movedColumn": "Bike",
+        "referenceColumn": "Bike_type"
+      }
+    ],
+    "columnWidthsByName": {
+      "ride_id": 127,
+      "Bike_type": 113,
+      "started_at_parsed": 183,
+      "weekday_rank": 105,
+      "Day_type": 106,
+      "weekdays": 106,
+      "Started_at_hour": 128,
+      "Day_period": 120,
+      "ended_at_parsed": 183,
+      "duration_time": 113,
+      "start_station_name": 239,
+      "start_station_id": 135,
+      "end_station_name": 239,
+      "end_station_id": 120,
+      "start_lat": 141,
+      "start_lng": 141,
+      "end_lat": 141,
+      "end_lng": 141,
+      "coord_status": 105,
+      "member_casual": 113,
+      "start_geopoint": 300,
+      "end_geopoint": 300,
+      "Distance": 134,
+      "row_check": 100,
+      "Bike": 100
+    },
+    "columnUseScientificNotationByName": {},
+    "coloring": {
+      "scheme": "MEANING_AND_STATUS",
+      "individualColumns": [],
+      "individualColumnsRules": [],
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
+    },
+    "sorting": [],
+    "analysisColumnData": {},
+    "explorationSampling": {
+      "selection": {
+        "maxRecordsForDisplay": -1,
+        "maxStoredBytes": 104857600,
+        "timeout": -1,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "HEAD_SEQUENTIAL",
+        "maxRecords": 10000,
+        "targetRatio": 0.02,
+        "ascending": true,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 0
+    },
+    "vizSampling": {
+      "selection": {
+        "useMemTable": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "partitionSelectionMethod": "ALL",
+        "latestPartitionsN": 1,
+        "ordering": {
+          "enabled": false,
+          "rules": []
+        },
+        "samplingMethod": "FULL",
+        "maxRecords": -1,
+        "targetRatio": 0.02,
+        "ascending": true,
+        "withinFirstN": -1,
+        "maxReadUncompressedBytes": -1
+      },
+      "autoRefreshSample": false,
+      "_refreshTrigger": 0
+    },
+    "exploreUIParams": {
+      "autoRefresh": true
+    },
+    "globalSearchQuery": "",
+    "explorationFilters": [],
+    "previewMode": "ALL_ROWS"
+  },
+  "charts": [],
+  "interactiveSearch": {
+    "savedQueries": []
+  },
+  "customMeasures": []
+}
