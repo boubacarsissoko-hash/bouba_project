@@ -3,7 +3,7 @@
   "neverRecomputeExistingPartitions": false,
   "params": {
     "customConfig": {
-      "transport_mode": "car",
+      "transport_mode": "bicycle",
       "distance_unit": "meters",
       "get_itinerary": true,
       "use_cache": false,
