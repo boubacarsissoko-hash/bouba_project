@@ -248,7 +248,7 @@
       "comment": "Step generated using prompt : create a new column with \u0027bike\u0027 as only value",
       "type": "CreateColumnWithGREL",
       "params": {
-        "expression": "\u0027bike\u0027",
+        "expression": "\u0027bicycle\u0027",
         "column": "Bike"
       },
       "alwaysShowComment": false
