@@ -1,6 +1,100 @@
 {
   "columnsSelection": {
-    "mode": "ALL"
+    "mode": "ALL",
+    "list": [
+      {
+        "d": true,
+        "name": "ride_id"
+      },
+      {
+        "d": true,
+        "name": "Bike_type"
+      },
+      {
+        "d": true,
+        "name": "Bicycle_type"
+      },
+      {
+        "d": true,
+        "name": "started_at_parsed"
+      },
+      {
+        "d": true,
+        "name": "weekday_rank"
+      },
+      {
+        "d": true,
+        "name": "Day_type"
+      },
+      {
+        "d": true,
+        "name": "weekdays"
+      },
+      {
+        "d": true,
+        "name": "Started_at_hour"
+      },
+      {
+        "d": true,
+        "name": "Day_period"
+      },
+      {
+        "d": true,
+        "name": "ended_at_parsed"
+      },
+      {
+        "d": true,
+        "name": "duration_time"
+      },
+      {
+        "d": true,
+        "name": "start_station_name"
+      },
+      {
+        "d": true,
+        "name": "start_station_id"
+      },
+      {
+        "d": true,
+        "name": "end_station_name"
+      },
+      {
+        "d": true,
+        "name": "end_station_id"
+      },
+      {
+        "d": true,
+        "name": "start_lat"
+      },
+      {
+        "d": true,
+        "name": "start_lng"
+      },
+      {
+        "d": true,
+        "name": "end_lat"
+      },
+      {
+        "d": true,
+        "name": "end_lng"
+      },
+      {
+        "d": true,
+        "name": "member_casual"
+      },
+      {
+        "d": true,
+        "name": "start_geopoint"
+      },
+      {
+        "d": true,
+        "name": "end_geopoint"
+      },
+      {
+        "d": true,
+        "name": "Distance"
+      }
+    ]
   },
   "explorationSampling": {
     "_refreshTrigger": 1738836215826,
@@ -28,6 +122,7 @@
     "autoRefreshSample": false
   },
   "explorationFilters": [],
+  "columnOrder": [],
   "columnUseScientificNotationByName": {},
   "origin": "PREPARE_RECIPE",
   "exploreUIParams": {
@@ -288,7 +383,11 @@
         ],
         "timezone_id": "UTC",
         "appliesTo": "SINGLE_COLUMN",
-        "lang": "auto"
+        "lang": "auto",
+        "outType": {
+          "name": "out",
+          "type": "date"
+        }
       },
       "alwaysShowComment": false
     },
@@ -307,7 +406,11 @@
         ],
         "timezone_id": "UTC",
         "appliesTo": "SINGLE_COLUMN",
-        "lang": "auto"
+        "lang": "auto",
+        "outType": {
+          "name": "out",
+          "type": "date"
+        }
       },
       "alwaysShowComment": false
     },
@@ -518,6 +621,7 @@
         "timezone_id": "UTC",
         "action": "KEEP_ROW",
         "appliesTo": "SINGLE_COLUMN",
+        "includeEmptyValues": false,
         "filterType": "RANGE",
         "option": {
           "next": 0,
@@ -548,6 +652,7 @@
       "type": "FindReplace",
       "params": {
         "output": "weekdays",
+        "useDatasetForMapping": false,
         "mapping": [
           {
             "from": "1",
@@ -589,7 +694,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "VisualIfRule",
@@ -657,6 +762,21 @@
         }
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "Bike_type",
+            "to": "Bicycle_type"
+          }
+        ]
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -693,6 +813,7 @@
     "end_lat": 141,
     "reservation_date": 162,
     "started_at_parsed_year": 180,
+    "Bicycle_type": 134,
     "started_at_0": 134,
     "started_at_1": 134,
     "weekday": 100,
@@ -719,6 +840,7 @@
     "Day_type": 100,
     "weekdays": 100,
     "start": 100,
+    "Bicycle": 106,
     "Start_geopoint": 274,
     "ended_at_0": 120,
     "started_at_parsed_month": 188,
@@ -738,6 +860,7 @@
   "coloring": {
     "scheme": "MEANING_AND_STATUS",
     "individualColumns": [],
+    "coloringGroups": [],
     "valueColoringMode": "HASH",
     "individualColumnsRules": []
   }
