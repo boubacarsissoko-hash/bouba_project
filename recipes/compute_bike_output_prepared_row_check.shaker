@@ -97,6 +97,10 @@
       {
         "d": true,
         "name": "row_check"
+      },
+      {
+        "d": true,
+        "name": "Bike"
       }
     ]
   },
@@ -236,6 +240,18 @@
         "column": "coord_status"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "comment": "Step generated using prompt : create a new column with \u0027bike\u0027 as only value",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "\u0027bike\u0027",
+        "column": "Bike"
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -265,29 +281,32 @@
   },
   "analysisColumnData": {},
   "columnWidthsByName": {
-    "ride_id": 127,
     "start_station_name": 246,
     "row_check": 100,
     "end_lat": 141,
-    "end_geopoint": 300,
-    "Day_type": 106,
-    "weekdays": 106,
     "start_station_id": 135,
-    "Started_at_hour": 128,
     "ended_at_parsed": 183,
     "start_lng": 141,
-    "started_at_parsed": 183,
     "Day_period": 120,
     "start_geopoint": 300,
-    "end_station_name": 253,
     "start_lat": 141,
-    "end_lng": 141,
-    "duration_time": 113,
     "end_station_id": 120,
-    "Bike_type": 113,
     "weekday_rank": 105,
     "coord_status": 105,
     "Distance": 134,
+    "Bike": 100,
+    "ride_id": 127,
+    "end_geopoint": 300,
+    "Day_type": 106,
+    "weekdays": 106,
+    "Bike_type_0": 127,
+    "Started_at_hour": 128,
+    "started_at_parsed": 183,
+    "end_station_name": 253,
+    "end_lng": 141,
+    "duration_time": 113,
+    "new_column": 100,
+    "Bike_type": 113,
     "member_casual": 113
   },
   "sorting": [],
