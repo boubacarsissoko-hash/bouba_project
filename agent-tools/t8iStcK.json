@@ -16,6 +16,7 @@
     "context": {}
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "Ce tool évalue la probabilité d’utilisation d’un vélo sur un créneau donné en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions météo, station de départ, type de vélo, et comportements historiques similaires. Il fournit un score d’usage (0 à 100), une analyse explicative des principaux facteurs influents, ainsi qu’une recommandation concrète pour guider les décisions opérationnelles (ex : ajustement de la flotte, alerte, etc.). Ce système est conçu pour anticiper la demande et optimiser la disponibilité des vélos.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
