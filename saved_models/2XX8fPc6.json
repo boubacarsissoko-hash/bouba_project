@@ -51,6 +51,10 @@
           {
             "toolRef": "xNtmFsH",
             "additionalDescription": "Ce tool te permet de faire des recherches sur Google. Utilise-le chaque fois qu’on te demande de générer des **liens vers Google Maps**, en t’appuyant sur les **coordonnées géographiques** (latitude et longitude) ou tout champ contenant des **geopoints** présents dans le dataset.\n\nTu dois automatiquement détecter la présence de coordonnées et, si une requête est liée à un lieu, un trajet ou une visualisation cartographique, générer un lien cliquable vers Google Maps correspondant à :\n- un point géographique précis (ex. : une station, une adresse, un croisement),\n- un itinéraire entre deux coordonnées si deux geopoints sont fournis.\n\nNe fournis ces liens que lorsque c’est pertinent pour la question. Assure-toi que les données utilisées proviennent du dataset actif et n’invente jamais de coordonnées.\n\nExemples d\u0027utilisation du tool :\n- Générer un lien vers une station à partir de ses coordonnées.\n- Créer un lien d’itinéraire Google Maps entre deux points d’un trajet.\n- Proposer une visualisation d’un lieu mentionné dans une requête utilisateur, à partir de son geopoint.\n\nCe tool est activé uniquement quand une action liée à Google Maps est demandée **et** que des données géographiques sont disponibles dans le projet.\n\nDans ta recherche sur google maps active directement et uniquement  l’itinéraire  en mode vélo"
+          },
+          {
+            "toolRef": "t8iStcK",
+            "additionalDescription": "Ce tool évalue la probabilité d’utilisation d’un vélo sur un créneau donné en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions météo, station de départ, type de vélo, et comportements historiques similaires. Il fournit un score d’usage (0 à 100), une analyse explicative des principaux facteurs influents, ainsi qu’une recommandation concrète pour guider les décisions opérationnelles (ex : ajustement de la flotte, alerte, etc.). Ce système est conçu pour anticiper la demande et optimiser la disponibilité des vélos."
           }
         ],
         "llmId": "openai:OpenAI:gpt-4o-mini",
