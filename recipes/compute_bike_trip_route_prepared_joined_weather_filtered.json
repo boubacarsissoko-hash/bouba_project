@@ -14,7 +14,7 @@
         "enabled": false,
         "rules": []
       },
-      "samplingMethod": "FULL",
+      "samplingMethod": "RANDOM_FIXED_RATIO",
       "maxRecords": -1,
       "targetRatio": 0.02,
       "ascending": true,
