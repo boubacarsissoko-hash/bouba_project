@@ -115,7 +115,7 @@
       {"name":"uvindex","type":"bigint","comment":"indice UV","isColumnEdited":true},
       {"name":"severerisk","type":"bigint"},
       {"name":"sunrise","type":"string","comment":"heure de levée de soleil","isColumnEdited":true,"maxLength":16777216},
-      {"name":"sunset","type":"string","maxLength":16777216},
+      {"name":"sunset","type":"string","comment":"heure du couché de soleil","isColumnEdited":true,"maxLength":16777216},
       {"name":"moonphase","type":"double"},
       {"name":"conditions","type":"string","maxLength":16777216},
       {"name":"description","type":"string","maxLength":16777216},
