@@ -102,37 +102,13 @@
     "custom_has_k": false,
     "algorithm": "KMEANS"
   },
-  "generatingModelId": "A-BIKE-RGChpeiN-64Xarffk-s3-pp1-m1",
+  "generatingModelId": "A-BIKE-RGChpeiN-64Xarffk-s4-pp1-m1",
   "preprocessing": {
     "reduce": {
       "kept_variance": 0.0,
       "enabled": false
     },
     "per_feature": {
-      "Distance_in_km": {
-        "rescaling": "AVGSTD",
-        "missing_impute_with": "MEAN",
-        "role": "INPUT",
-        "sendToInput": "main",
-        "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
-        "type": "NUMERIC",
-        "binarize_threshold_mode": "MEDIAN",
-        "datetime_cyclical_periods": [],
-        "customProcessorWantsMatrix": false,
-        "quantile_bin_nb_bins": 4,
-        "generate_derivative": false,
-        "missing_handling": "IMPUTE",
-        "keep_regular": false,
-        "numerical_handling": "REGULAR",
-        "monotonic": "NONE",
-        "state": {
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning",
-          "userModified": false
-        },
-        "impute_constant_value": 0.0
-      },
       "started_at_parsed_formatted": {
         "rescaling": "AVGSTD",
         "role": "INPUT",
@@ -158,34 +134,6 @@
         },
         "impute_constant_value": 0.0
       },
-      "start_station_name": {
-        "minRowsRatio": 0.001,
-        "text_handling": "TOKENIZE_HASHING_SVD",
-        "sentenceEmbeddingBatchSize": 32,
-        "ngramMaxSize": 1,
-        "role": "REJECT",
-        "stopWordsMode": "NONE",
-        "maxWords": 0,
-        "useCustomVectorizer": false,
-        "sendToInput": "main",
-        "customHandlingCode": "",
-        "type": "TEXT",
-        "maxSequenceLength": 128,
-        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
-        "customProcessorWantsMatrix": false,
-        "ngramMinSize": 1,
-        "maxRowsRatio": 0.8,
-        "hashSVDSVDComponents": 100,
-        "name": "start_station_name",
-        "isStructuredRef": false,
-        "hashSize": 200000,
-        "hashSVDSVDLimit": 50000,
-        "state": {
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "FreeText",
-          "userModified": false
-        }
-      },
       "end_lat": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
@@ -210,13 +158,13 @@
         },
         "impute_constant_value": 0.0
       },
-      "Bicycle_type": {
+      "preciptype": {
         "nb_bins_hashing": 1048576,
         "ordinal_default_mode": "HIGHEST",
         "min_samples": 10,
         "impact_method": "M_ESTIMATOR",
         "missing_impute_with": "MODE",
-        "role": "INPUT",
+        "role": "REJECT",
         "dummy_clip": "MAX_NB_CATEGORIES",
         "cumulative_proportion": 0.95,
         "customHandlingCode": "",
@@ -240,6 +188,7 @@
         "sendToInput": "main",
         "ordinal_order": "COUNT",
         "impact_kfold_k": 5,
+        "autoReason": "REJECT_ZERO_VARIANCE",
         "customProcessorWantsMatrix": false,
         "impact_m": 10,
         "category_handling": "DUMMIFY",
@@ -281,6 +230,852 @@
         "category_handling": "DUMMIFY",
         "frequency_default_mode": "EXPLICIT"
       },
+      "ended_at_parsed": {
+        "rescaling": "AVGSTD",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [
+          "DAY",
+          "WEEK",
+          "HOUR",
+          "MINUTE"
+        ],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "DROP_ROW",
+        "keep_regular": false,
+        "numerical_handling": "DATETIME_CYCLICAL",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Date",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "datetime_parsed_formatted": {
+        "rescaling": "AVGSTD",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [
+          "WEEK"
+        ],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "DROP_ROW",
+        "keep_regular": false,
+        "numerical_handling": "DATETIME_CYCLICAL",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DateOnly",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "start_geopoint": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "REJECT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "GeoPoint",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "autoReason": "REJECT_CARDINALITY",
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "dew": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "humidity": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "precipprob": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "LongMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "weekday_rank": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "LongMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "tempmin": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "ride_id": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "REJECT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "autoReason": "REJECT_IDENTIFIER",
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "feelslikemax": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "visibility": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "weekdays": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "severerisk": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "LongMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "stations": {
+        "minRowsRatio": 0.001,
+        "text_handling": "TOKENIZE_HASHING_SVD",
+        "sentenceEmbeddingBatchSize": 32,
+        "ngramMaxSize": 1,
+        "role": "REJECT",
+        "stopWordsMode": "NONE",
+        "maxWords": 0,
+        "useCustomVectorizer": false,
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "type": "TEXT",
+        "maxSequenceLength": 128,
+        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+        "customProcessorWantsMatrix": false,
+        "ngramMinSize": 1,
+        "maxRowsRatio": 0.8,
+        "hashSVDSVDComponents": 100,
+        "name": "stations",
+        "isStructuredRef": false,
+        "hashSize": 200000,
+        "hashSVDSVDLimit": 50000,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "FreeText",
+          "userModified": false
+        }
+      },
+      "Time_in_min": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "LongMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "moonphase": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "started_at_parsed": {
+        "role": "REJECT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "autoReason": "REJECT_IDENTIFIER",
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "keep_regular": false,
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Date",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "snowdepth": {
+        "role": "REJECT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "autoReason": "REJECT_ZERO_VARIANCE",
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "keep_regular": false,
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "snow": {
+        "role": "REJECT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "autoReason": "REJECT_ZERO_VARIANCE",
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "keep_regular": false,
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "end_station_name": {
+        "minRowsRatio": 0.001,
+        "text_handling": "TOKENIZE_HASHING_SVD",
+        "sentenceEmbeddingBatchSize": 32,
+        "ngramMaxSize": 1,
+        "role": "REJECT",
+        "stopWordsMode": "NONE",
+        "maxWords": 0,
+        "useCustomVectorizer": false,
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "type": "TEXT",
+        "maxSequenceLength": 128,
+        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+        "customProcessorWantsMatrix": false,
+        "ngramMinSize": 1,
+        "maxRowsRatio": 0.8,
+        "hashSVDSVDComponents": 100,
+        "name": "end_station_name",
+        "isStructuredRef": false,
+        "hashSize": 200000,
+        "hashSVDSVDLimit": 50000,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "FreeText",
+          "userModified": false
+        }
+      },
+      "conditions": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "member_casual": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "Distance_in_km": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "uvindex": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "LongMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "start_station_name": {
+        "minRowsRatio": 0.001,
+        "text_handling": "TOKENIZE_HASHING_SVD",
+        "sentenceEmbeddingBatchSize": 32,
+        "ngramMaxSize": 1,
+        "role": "REJECT",
+        "stopWordsMode": "NONE",
+        "maxWords": 0,
+        "useCustomVectorizer": false,
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "type": "TEXT",
+        "maxSequenceLength": 128,
+        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+        "customProcessorWantsMatrix": false,
+        "ngramMinSize": 1,
+        "maxRowsRatio": 0.8,
+        "hashSVDSVDComponents": 100,
+        "name": "start_station_name",
+        "isStructuredRef": false,
+        "hashSize": 200000,
+        "hashSVDSVDLimit": 50000,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "FreeText",
+          "userModified": false
+        }
+      },
+      "sunrise": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DateSource",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "Bicycle_type": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "icon": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "customHandlingCode": "",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text",
+          "userModified": false
+        },
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
+        "sendToInput": "main",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
+        "customProcessorWantsMatrix": false,
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
+      },
+      "description": {
+        "minRowsRatio": 0.001,
+        "text_handling": "TOKENIZE_HASHING_SVD",
+        "sentenceEmbeddingBatchSize": 32,
+        "ngramMaxSize": 1,
+        "role": "REJECT",
+        "stopWordsMode": "NONE",
+        "maxWords": 0,
+        "useCustomVectorizer": false,
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "type": "TEXT",
+        "maxSequenceLength": 128,
+        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+        "customProcessorWantsMatrix": false,
+        "ngramMinSize": 1,
+        "maxRowsRatio": 0.8,
+        "hashSVDSVDComponents": 100,
+        "name": "description",
+        "isStructuredRef": false,
+        "hashSize": 200000,
+        "hashSVDSVDLimit": 50000,
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "FreeText",
+          "userModified": false
+        }
+      },
+      "feelslikemin": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "cloudcover": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
       "start_station_id": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
@@ -305,28 +1100,55 @@
         },
         "impute_constant_value": 0.0
       },
-      "ended_at_parsed": {
-        "role": "REJECT",
+      "start_lng": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
         "sendToInput": "main",
         "customHandlingCode": "",
         "binarize_constant_threshold": 0.0,
         "type": "NUMERIC",
         "binarize_threshold_mode": "MEDIAN",
         "datetime_cyclical_periods": [],
-        "autoReason": "REJECT_IDENTIFIER",
         "customProcessorWantsMatrix": false,
         "quantile_bin_nb_bins": 4,
         "generate_derivative": false,
+        "missing_handling": "IMPUTE",
         "keep_regular": false,
+        "numerical_handling": "REGULAR",
         "monotonic": "NONE",
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "Date",
+          "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
         "impute_constant_value": 0.0
       },
-      "start_lng": {
+      "precip": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "solarradiation": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
         "role": "INPUT",
@@ -385,41 +1207,29 @@
         "category_handling": "DUMMIFY",
         "frequency_default_mode": "EXPLICIT"
       },
-      "start_geopoint": {
-        "nb_bins_hashing": 1048576,
-        "ordinal_default_mode": "HIGHEST",
-        "min_samples": 10,
-        "impact_method": "M_ESTIMATOR",
-        "missing_impute_with": "MODE",
-        "role": "REJECT",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
+      "windgust": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
         "customHandlingCode": "",
-        "type": "CATEGORY",
-        "impact_kfold": true,
-        "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
-        "impact_kfold_seed": 1337,
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "GeoPoint",
+          "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "ordinal_ascending": false,
-        "hash_whole_categories": true,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "dummy_drop": "NONE",
-        "frequency_normalized": true,
-        "ordinal_default_value": 0,
-        "sendToInput": "main",
-        "ordinal_order": "COUNT",
-        "impact_kfold_k": 5,
-        "autoReason": "REJECT_CARDINALITY",
-        "customProcessorWantsMatrix": false,
-        "impact_m": 10,
-        "category_handling": "DUMMIFY",
-        "frequency_default_mode": "EXPLICIT"
+        "impute_constant_value": 0.0
       },
       "start_lat": {
         "rescaling": "AVGSTD",
@@ -446,6 +1256,30 @@
         "impute_constant_value": 0.0
       },
       "end_station_id": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "precipcover": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
         "role": "INPUT",
@@ -504,7 +1338,32 @@
         "category_handling": "DUMMIFY",
         "frequency_default_mode": "EXPLICIT"
       },
-      "weekday_rank": {
+      "datetime_parsed": {
+        "rescaling": "AVGSTD",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [
+          "WEEK"
+        ],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "DROP_ROW",
+        "keep_regular": false,
+        "numerical_handling": "DATETIME_CYCLICAL",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Date",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "Speed": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
         "role": "INPUT",
@@ -523,48 +1382,12 @@
         "monotonic": "NONE",
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning",
+          "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
         "impute_constant_value": 0.0
       },
-      "ride_id": {
-        "nb_bins_hashing": 1048576,
-        "ordinal_default_mode": "HIGHEST",
-        "min_samples": 10,
-        "impact_method": "M_ESTIMATOR",
-        "missing_impute_with": "MODE",
-        "role": "REJECT",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "customHandlingCode": "",
-        "type": "CATEGORY",
-        "impact_kfold": true,
-        "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
-        "impact_kfold_seed": 1337,
-        "state": {
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text",
-          "userModified": false
-        },
-        "ordinal_ascending": false,
-        "hash_whole_categories": true,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "dummy_drop": "NONE",
-        "frequency_normalized": true,
-        "ordinal_default_value": 0,
-        "sendToInput": "main",
-        "ordinal_order": "COUNT",
-        "impact_kfold_k": 5,
-        "autoReason": "REJECT_IDENTIFIER",
-        "customProcessorWantsMatrix": false,
-        "impact_m": 10,
-        "category_handling": "DUMMIFY",
-        "frequency_default_mode": "EXPLICIT"
-      },
-      "Speed": {
+      "temp": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
         "role": "INPUT",
@@ -659,40 +1482,101 @@
         "category_handling": "DUMMIFY",
         "frequency_default_mode": "EXPLICIT"
       },
-      "weekdays": {
-        "nb_bins_hashing": 1048576,
-        "ordinal_default_mode": "HIGHEST",
-        "min_samples": 10,
-        "impact_method": "M_ESTIMATOR",
-        "missing_impute_with": "MODE",
+      "feelslike": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
         "role": "INPUT",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
+        "sendToInput": "main",
         "customHandlingCode": "",
-        "type": "CATEGORY",
-        "impact_kfold": true,
-        "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
-        "impact_kfold_seed": 1337,
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "Text",
+          "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "ordinal_ascending": false,
-        "hash_whole_categories": true,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "dummy_drop": "NONE",
-        "frequency_normalized": true,
-        "ordinal_default_value": 0,
+        "impute_constant_value": 0.0
+      },
+      "winddir": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
         "sendToInput": "main",
-        "ordinal_order": "COUNT",
-        "impact_kfold_k": 5,
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
         "customProcessorWantsMatrix": false,
-        "impact_m": 10,
-        "category_handling": "DUMMIFY",
-        "frequency_default_mode": "EXPLICIT"
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "solarenergy": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
+      },
+      "tempmax": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
+        "role": "INPUT",
+        "sendToInput": "main",
+        "customHandlingCode": "",
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
+        "state": {
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DoubleMeaning",
+          "userModified": false
+        },
+        "impute_constant_value": 0.0
       },
       "Started_at_hour": {
         "rescaling": "AVGSTD",
@@ -718,7 +1602,7 @@
         },
         "impute_constant_value": 0.0
       },
-      "Time_in_min": {
+      "sealevelpressure": {
         "rescaling": "AVGSTD",
         "missing_impute_with": "MEAN",
         "role": "INPUT",
@@ -737,59 +1621,45 @@
         "monotonic": "NONE",
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning",
+          "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
         "impute_constant_value": 0.0
       },
-      "started_at_parsed": {
-        "role": "REJECT",
-        "sendToInput": "main",
+      "sunset": {
+        "nb_bins_hashing": 1048576,
+        "ordinal_default_mode": "HIGHEST",
+        "min_samples": 10,
+        "impact_method": "M_ESTIMATOR",
+        "missing_impute_with": "MODE",
+        "role": "INPUT",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
         "customHandlingCode": "",
-        "binarize_constant_threshold": 0.0,
-        "type": "NUMERIC",
-        "binarize_threshold_mode": "MEDIAN",
-        "datetime_cyclical_periods": [],
-        "autoReason": "REJECT_IDENTIFIER",
-        "customProcessorWantsMatrix": false,
-        "quantile_bin_nb_bins": 4,
-        "generate_derivative": false,
-        "keep_regular": false,
-        "monotonic": "NONE",
+        "type": "CATEGORY",
+        "impact_kfold": true,
+        "missing_handling": "NONE",
+        "frequency_default_value": 0.0,
+        "impact_kfold_seed": 1337,
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "Date",
+          "recordedMeaning": "DateSource",
           "userModified": false
         },
-        "impute_constant_value": 0.0
-      },
-      "end_station_name": {
-        "minRowsRatio": 0.001,
-        "text_handling": "TOKENIZE_HASHING_SVD",
-        "sentenceEmbeddingBatchSize": 32,
-        "ngramMaxSize": 1,
-        "role": "REJECT",
-        "stopWordsMode": "NONE",
-        "maxWords": 0,
-        "useCustomVectorizer": false,
+        "ordinal_ascending": false,
+        "hash_whole_categories": true,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "dummy_drop": "NONE",
+        "frequency_normalized": true,
+        "ordinal_default_value": 0,
         "sendToInput": "main",
-        "customHandlingCode": "",
-        "type": "TEXT",
-        "maxSequenceLength": 128,
-        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+        "ordinal_order": "COUNT",
+        "impact_kfold_k": 5,
         "customProcessorWantsMatrix": false,
-        "ngramMinSize": 1,
-        "maxRowsRatio": 0.8,
-        "hashSVDSVDComponents": 100,
-        "name": "end_station_name",
-        "isStructuredRef": false,
-        "hashSize": 200000,
-        "hashSVDSVDLimit": 50000,
-        "state": {
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "FreeText",
-          "userModified": false
-        }
+        "impact_m": 10,
+        "category_handling": "DUMMIFY",
+        "frequency_default_mode": "EXPLICIT"
       },
       "end_lng": {
         "rescaling": "AVGSTD",
@@ -815,40 +1685,29 @@
         },
         "impute_constant_value": 0.0
       },
-      "member_casual": {
-        "nb_bins_hashing": 1048576,
-        "ordinal_default_mode": "HIGHEST",
-        "min_samples": 10,
-        "impact_method": "M_ESTIMATOR",
-        "missing_impute_with": "MODE",
+      "windspeed": {
+        "rescaling": "AVGSTD",
+        "missing_impute_with": "MEAN",
         "role": "INPUT",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
+        "sendToInput": "main",
         "customHandlingCode": "",
-        "type": "CATEGORY",
-        "impact_kfold": true,
-        "missing_handling": "NONE",
-        "frequency_default_value": 0.0,
-        "impact_kfold_seed": 1337,
+        "binarize_constant_threshold": 0.0,
+        "type": "NUMERIC",
+        "binarize_threshold_mode": "MEDIAN",
+        "datetime_cyclical_periods": [],
+        "customProcessorWantsMatrix": false,
+        "quantile_bin_nb_bins": 4,
+        "generate_derivative": false,
+        "missing_handling": "IMPUTE",
+        "keep_regular": false,
+        "numerical_handling": "REGULAR",
+        "monotonic": "NONE",
         "state": {
           "autoModifiedByDSS": false,
-          "recordedMeaning": "Text",
+          "recordedMeaning": "DoubleMeaning",
           "userModified": false
         },
-        "ordinal_ascending": false,
-        "hash_whole_categories": true,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "dummy_drop": "NONE",
-        "frequency_normalized": true,
-        "ordinal_default_value": 0,
-        "sendToInput": "main",
-        "ordinal_order": "COUNT",
-        "impact_kfold_k": 5,
-        "customProcessorWantsMatrix": false,
-        "impact_m": 10,
-        "category_handling": "DUMMIFY",
-        "frequency_default_mode": "EXPLICIT"
+        "impute_constant_value": 0.0
       }
     },
     "skipPreprocessing": false,
@@ -875,12 +1734,12 @@
       }
     },
     "outliers": {
-      "min_n": 99,
+      "min_n": 100,
       "method": "CLUSTER",
       "min_cum_ratio": 0.01
     }
   },
-  "modelVersionNamePrefix": "KMeans (k\u003d3) (bike joined w/ weather)",
+  "modelVersionNamePrefix": "KMeans (k\u003d3) (weather)",
   "expectedPreparationOutputSchema": {
     "columns": [
       {
@@ -985,6 +1844,138 @@
       },
       {
         "name": "itinerary",
+        "type": "string"
+      },
+      {
+        "name": "datetime_parsed",
+        "type": "date"
+      },
+      {
+        "name": "datetime_parsed_formatted",
+        "type": "dateonly"
+      },
+      {
+        "name": "tempmax",
+        "type": "double"
+      },
+      {
+        "name": "tempmin",
+        "type": "double"
+      },
+      {
+        "name": "temp",
+        "type": "double"
+      },
+      {
+        "name": "feelslikemax",
+        "type": "double"
+      },
+      {
+        "name": "feelslikemin",
+        "type": "double"
+      },
+      {
+        "name": "feelslike",
+        "type": "double"
+      },
+      {
+        "name": "dew",
+        "type": "double"
+      },
+      {
+        "name": "humidity",
+        "type": "double"
+      },
+      {
+        "name": "precip",
+        "type": "double"
+      },
+      {
+        "name": "precipprob",
+        "type": "bigint"
+      },
+      {
+        "name": "precipcover",
+        "type": "double"
+      },
+      {
+        "name": "preciptype",
+        "type": "string"
+      },
+      {
+        "name": "snow",
+        "type": "double"
+      },
+      {
+        "name": "snowdepth",
+        "type": "double"
+      },
+      {
+        "name": "windgust",
+        "type": "double"
+      },
+      {
+        "name": "windspeed",
+        "type": "double"
+      },
+      {
+        "name": "winddir",
+        "type": "double"
+      },
+      {
+        "name": "sealevelpressure",
+        "type": "double"
+      },
+      {
+        "name": "cloudcover",
+        "type": "double"
+      },
+      {
+        "name": "visibility",
+        "type": "double"
+      },
+      {
+        "name": "solarradiation",
+        "type": "double"
+      },
+      {
+        "name": "solarenergy",
+        "type": "double"
+      },
+      {
+        "name": "uvindex",
+        "type": "bigint"
+      },
+      {
+        "name": "severerisk",
+        "type": "bigint"
+      },
+      {
+        "name": "sunrise",
+        "type": "string"
+      },
+      {
+        "name": "sunset",
+        "type": "string"
+      },
+      {
+        "name": "moonphase",
+        "type": "double"
+      },
+      {
+        "name": "conditions",
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "type": "string"
+      },
+      {
+        "name": "icon",
+        "type": "string"
+      },
+      {
+        "name": "stations",
         "type": "string"
       }
     ],

@@ -6,7 +6,7 @@
   "cleanTemporaryVersionsPostJob": false,
   "name": "Clustering on bike_trip_route_prepared",
   "contentType": "clustering/py_memory",
-  "activeVersion": "1751652225108",
+  "activeVersion": "1751653690022",
   "inlineVersions": [],
   "conditionalOutputs": [],
   "partitioning": {
@@ -20,7 +20,7 @@
     "crossProjectBuildBehavior": "DEFAULT",
     "ignoreErrorStatusOnBuild": false
   },
-  "lastExportedFrom": "A-BIKE-RGChpeiN-64Xarffk-s3-pp1-m1",
+  "lastExportedFrom": "A-BIKE-RGChpeiN-64Xarffk-s4-pp1-m1",
   "metrics": {
     "probes": [],
     "engineConfig": {
