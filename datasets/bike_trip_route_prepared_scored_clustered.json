@@ -99,7 +99,7 @@
       {"name":"dew","type":"double","comment":"point de rosée","isColumnEdited":true},
       {"name":"humidity","type":"double","comment":"humidité","isColumnEdited":true},
       {"name":"precip","type":"double","comment":"Précipitation","isColumnEdited":true},
-      {"name":"precipprob","type":"bigint"},
+      {"name":"precipprob","type":"bigint","comment":"Probabilité de precipitation","isColumnEdited":true},
       {"name":"precipcover","type":"double"},
       {"name":"preciptype","type":"string","maxLength":16777216},
       {"name":"snow","type":"double"},
