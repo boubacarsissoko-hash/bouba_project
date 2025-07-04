@@ -104,7 +104,7 @@
       {"name":"preciptype","type":"string","comment":"Type de precipitation","isColumnEdited":true,"maxLength":16777216},
       {"name":"snow","type":"double","comment":"neige","isColumnEdited":true},
       {"name":"snowdepth","type":"double","comment":"niveau de neige","isColumnEdited":true},
-      {"name":"windgust","type":"double"},
+      {"name":"windgust","type":"double","comment":"Rafale de vent","isColumnEdited":true},
       {"name":"windspeed","type":"double"},
       {"name":"winddir","type":"double"},
       {"name":"sealevelpressure","type":"double"},
