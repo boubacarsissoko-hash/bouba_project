@@ -15,7 +15,7 @@
           "enabled": false,
           "rules": []
         },
-        "samplingMethod": "RANDOM_FIXED_RATIO",
+        "samplingMethod": "CLASS_REBALANCE_TARGET_NB_APPROX",
         "maxRecords": 10000,
         "targetRatio": 0.02,
         "ascending": true,
@@ -23,7 +23,7 @@
         "maxReadUncompressedBytes": -1
       },
       "autoRefreshSample": false,
-      "_refreshTrigger": 1751656672468
+      "_refreshTrigger": 1751656760384
     },
     "def": {
       "type": "geom_map",
