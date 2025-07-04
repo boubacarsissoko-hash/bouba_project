@@ -110,7 +110,7 @@
       {"name":"sealevelpressure","type":"double","comment":"pression de niveau de la mer","isColumnEdited":true},
       {"name":"cloudcover","type":"double","comment":"couverture nuageuse","isColumnEdited":true},
       {"name":"visibility","type":"double","comment":"visibilité","isColumnEdited":true},
-      {"name":"solarradiation","type":"double"},
+      {"name":"solarradiation","type":"double","comment":"radiation solaire","isColumnEdited":true},
       {"name":"solarenergy","type":"double"},
       {"name":"uvindex","type":"bigint"},
       {"name":"severerisk","type":"bigint"},
