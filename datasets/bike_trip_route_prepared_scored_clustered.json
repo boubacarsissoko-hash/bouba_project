@@ -95,7 +95,7 @@
       {"name":"temp","type":"double","comment":"Température météo du jour","isColumnEdited":true},
       {"name":"feelslikemax","type":"double","comment":"Température météo ressentie maximale relevée","isColumnEdited":true},
       {"name":"feelslikemin","type":"double","comment":"Température météo minimale ressentie relevée","isColumnEdited":true},
-      {"name":"feelslike","type":"double"},
+      {"name":"feelslike","type":"double","comment":"Température météo ressentie relevée","isColumnEdited":true},
       {"name":"dew","type":"double"},
       {"name":"humidity","type":"double"},
       {"name":"precip","type":"double"},
