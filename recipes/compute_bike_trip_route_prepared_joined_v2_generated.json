@@ -31,7 +31,7 @@
     "main": {
       "items": [
         {
-          "ref": "bike_trip_route_prepared_joined_v2_generated",
+          "ref": "bike_trip_route_prepared_joined_weather_generated",
           "appendMode": false
         }
       ]
