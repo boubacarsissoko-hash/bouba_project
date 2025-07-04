@@ -102,7 +102,7 @@
       {"name":"precipprob","type":"bigint","comment":"Probabilité de precipitation","isColumnEdited":true},
       {"name":"precipcover","type":"double","comment":"Couverture des précipitations","isColumnEdited":true},
       {"name":"preciptype","type":"string","comment":"Type de precipitation","isColumnEdited":true,"maxLength":16777216},
-      {"name":"snow","type":"double","comment":"niveau de neige","isColumnEdited":true},
+      {"name":"snow","type":"double","comment":"neige","isColumnEdited":true},
       {"name":"snowdepth","type":"double"},
       {"name":"windgust","type":"double"},
       {"name":"windspeed","type":"double"},
