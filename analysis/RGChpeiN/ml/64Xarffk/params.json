@@ -600,41 +600,6 @@
         "customProcessorWantsMatrix": false,
         "sendToInput": "main"
       },
-      "Bike_type": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
       "weekday_rank": {
         "generate_derivative": false,
         "numerical_handling": "REGULAR",
@@ -724,6 +689,66 @@
           "userModified": false,
           "autoModifiedByDSS": false,
           "recordedMeaning": "Text"
+        },
+        "customHandlingCode": "",
+        "customProcessorWantsMatrix": false,
+        "sendToInput": "main"
+      },
+      "Bicycle_type": {
+        "category_handling": "DUMMIFY",
+        "missing_handling": "NONE",
+        "missing_impute_with": "MODE",
+        "dummy_clip": "MAX_NB_CATEGORIES",
+        "cumulative_proportion": 0.95,
+        "min_samples": 10,
+        "max_nb_categories": 100,
+        "max_cat_safety": 200,
+        "nb_bins_hashing": 1048576,
+        "hash_whole_categories": true,
+        "dummy_drop": "AUTO",
+        "impact_method": "M_ESTIMATOR",
+        "impact_m": 10,
+        "impact_kfold": true,
+        "impact_kfold_k": 5,
+        "impact_kfold_seed": 1337,
+        "ordinal_order": "COUNT",
+        "ordinal_ascending": false,
+        "ordinal_default_mode": "HIGHEST",
+        "ordinal_default_value": 0,
+        "frequency_default_mode": "EXPLICIT",
+        "frequency_default_value": 0.0,
+        "frequency_normalized": true,
+        "role": "INPUT",
+        "type": "CATEGORY",
+        "state": {
+          "userModified": false,
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "Text"
+        },
+        "customHandlingCode": "",
+        "customProcessorWantsMatrix": false,
+        "sendToInput": "main"
+      },
+      "started_at_parsed_formatted": {
+        "generate_derivative": false,
+        "numerical_handling": "DATETIME_CYCLICAL",
+        "missing_handling": "DROP_ROW",
+        "impute_constant_value": 0.0,
+        "keep_regular": false,
+        "rescaling": "AVGSTD",
+        "monotonic": "NONE",
+        "quantile_bin_nb_bins": 4,
+        "binarize_threshold_mode": "MEDIAN",
+        "binarize_constant_threshold": 0.0,
+        "datetime_cyclical_periods": [
+          "WEEK"
+        ],
+        "role": "INPUT",
+        "type": "NUMERIC",
+        "state": {
+          "userModified": false,
+          "autoModifiedByDSS": false,
+          "recordedMeaning": "DateOnly"
         },
         "customHandlingCode": "",
         "customProcessorWantsMatrix": false,
@@ -1075,13 +1100,15 @@
     "columnsSelection": {
       "mode": "ALL"
     },
+    "columnOrder": [],
     "columnWidthsByName": {},
     "columnUseScientificNotationByName": {},
     "coloring": {
       "scheme": "MEANING_AND_STATUS",
       "individualColumns": [],
       "individualColumnsRules": [],
-      "valueColoringMode": "HASH"
+      "valueColoringMode": "HASH",
+      "coloringGroups": []
     },
     "sorting": [],
     "analysisColumnData": {},
@@ -1193,7 +1220,9 @@
                 "fontColor": "AUTO",
                 "hasBackground": false,
                 "backgroundColor": "#D9D9D9BF"
-              }
+              },
+              "addDetails": false,
+              "additionalMeasures": []
             },
             "colorRules": []
           }
@@ -1387,11 +1416,23 @@
           "displayPieLabelsOrValues": true,
           "displayMode": "LABELS",
           "overlappingStrategy": "AUTO",
+          "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
             "fontColor": "AUTO",
             "hasBackground": false,
             "backgroundColor": "#D9D9D9BF"
+          }
+        },
+        "stackedColumnsOptions": {
+          "totalsInChartDisplayOptions": {
+            "textFormatting": {
+              "fontSize": 11,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "addDetails": false,
+            "additionalMeasures": []
           }
         },
         "chartHeight": 200,
@@ -1535,6 +1576,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 0.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 0.0,
             "ignoreExistingFilters": false
           },
@@ -1543,6 +1585,7 @@
             "percentile": 0.0,
             "isCustomPercentile": false,
             "constantValue": 8.0,
+            "constantDateValue": 0.0,
             "defaultConstantValue": 8.0,
             "ignoreExistingFilters": false
           },
@@ -1582,6 +1625,7 @@
         },
         "pivotTableOptions": {
           "displayEmptyValues": false,
+          "showSidebar": true,
           "measureDisplayMode": "ROWS",
           "displayTotals": {
             "subTotals": {
@@ -1594,17 +1638,22 @@
             }
           },
           "tableFormatting": {
+            "showRowHeaders": true,
+            "showRowMainHeaders": true,
+            "freezeRowHeaders": false,
+            "showColumnHeaders": true,
+            "showColumnMainHeaders": true,
+            "values": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "rowHeaders": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
             },
             "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
               "fontSize": 12,
               "fontColor": "#333",
               "hasBackground": false
