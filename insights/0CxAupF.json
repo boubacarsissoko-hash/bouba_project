@@ -28,12 +28,12 @@
     "def": {
       "type": "grouped_columns",
       "variant": "normal",
-      "name": "Avg of duration_time by Bike_type",
+      "name": "Avg of duration_time by Bicycle_type",
       "userEditedName": false,
       "displayWithEChartsByDefault": true,
       "genericDimension0": [
         {
-          "column": "Bike_type",
+          "column": "Bicycle_type",
           "type": "ALPHANUM",
           "numParams": {
             "emptyBinsMode": "ZEROS"
@@ -93,6 +93,8 @@
           "useParenthesesForNegativeValues": false,
           "shouldFormatInPercentage": false,
           "hideTrailingZeros": true,
+          "prefix": "",
+          "suffix": "",
           "showValue": true,
           "showDisplayLabel": true,
           "labelPosition": "BOTTOM",
@@ -120,7 +122,9 @@
               "fontColor": "AUTO",
               "hasBackground": false,
               "backgroundColor": "#D9D9D9BF"
-            }
+            },
+            "addDetails": false,
+            "additionalMeasures": []
           },
           "colorRules": []
         }
@@ -314,11 +318,24 @@
         "displayPieLabelsOrValues": true,
         "displayMode": "LABELS",
         "overlappingStrategy": "AUTO",
+        "spacing": 2,
+        "placementMode": "AUTO",
         "textFormatting": {
           "fontSize": 11,
           "fontColor": "AUTO",
           "hasBackground": false,
           "backgroundColor": "#D9D9D9BF"
+        }
+      },
+      "stackedColumnsOptions": {
+        "totalsInChartDisplayOptions": {
+          "textFormatting": {
+            "fontSize": 11,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "addDetails": false,
+          "additionalMeasures": []
         }
       },
       "chartHeight": 200,
@@ -347,10 +364,12 @@
         },
         "customColors": {}
       },
+      "colorGroups": [],
       "bubblesOptions": {
         "defaultRadius": 5.0,
         "singleShape": "FILLED_CIRCLE"
       },
+      "computeMode": "NORMAL",
       "xAxisMode": "NORMAL",
       "yAxisMode": "NORMAL",
       "pieOptions": {
@@ -461,6 +480,7 @@
           "percentile": 0.0,
           "isCustomPercentile": false,
           "constantValue": 0.0,
+          "constantDateValue": 0.0,
           "defaultConstantValue": 0.0,
           "ignoreExistingFilters": false
         },
@@ -469,6 +489,7 @@
           "percentile": 0.0,
           "isCustomPercentile": false,
           "constantValue": 0.0,
+          "constantDateValue": 0.0,
           "defaultConstantValue": 0.0,
           "ignoreExistingFilters": false
         },
@@ -497,7 +518,6 @@
         },
         "displayPointer": false
       },
-      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAl1JREFUeF7tnD1OA0EMhWegoqdEouI0IGi4BSVCXIEITsA1IgoaLoDEHcI92EGRdgt+gieefTgafdQer/c9+8vgSMmJv64VyF2/HS+XMLjzJsBgDO5cgc5fjwnG4M4V6Pz1mGAM7lyBzl9v1gk+vn26KiUdRmmWy8dydX/+FvX8XXzu7AanVC7DXnQYrjH4q/oYHNaN//NgDK7Q+ehmebK/l+8qQiUhJeXX98Wp6/kYXGHJaPBjRagkpKT8jMFraUWfwRg89u36Ft3jJQuDMViC5ikpiJ6UANE/Go1LVsXsgWgQXdEm/hAQDaI3dg+IrhgsEA2iK9rEHwKiQTSI9s9PSiAaRLf0j3kWRINoEG2OyR8BIBpEt/SPeRZEg2gQbY4JiLYl4vtgWyNPBIgG0SDaMznTGW7R3KJb+sc8C6JBNIg2x4RbtC0Rt2hbI08EiAbRINozOdyiv6kGolvaaPNZEA2iQXTLbLHoYNHR0j/mWRANokG0OSYsOmyJuEXbGnkiQDSIBtGeyWHRwaKjpW+qz4JoEA2iq8fll0AWHSw6WvrHPAuiQTSINseERYctEYsOWyNPBIgG0SDaMzksOlh0tPRN9dldQ/RBdeVzBw7Di+IHwcf/gy/mLnebfKvF2cM28VPsrD+j5CmAM1oFMFirb3h2DA63QFsABmv1Dc+OweEWaAvAYK2+4dkxONwCbQEYrNU3PDsGh1ugLQCDtfqGZ8fgcAu0BWCwVt/w7BgcboG2AAzW6hueHYPDLdAWgMFafcOzY3C4BdoCMFirb3h2DA63QFsABmv1Dc/+CWwmt2/YZvTaAAAAAElFTkSuQmCC",
       "useLiveProcessingIfAvailable": true,
       "legendPlacement": "OUTER_RIGHT",
       "legendFormatting": {
@@ -507,6 +527,7 @@
       },
       "pivotTableOptions": {
         "displayEmptyValues": false,
+        "showSidebar": true,
         "measureDisplayMode": "ROWS",
         "displayTotals": {
           "subTotals": {
@@ -519,17 +540,42 @@
           }
         },
         "tableFormatting": {
+          "showRowHeaders": true,
+          "showRowMainHeaders": true,
+          "rowMainHeaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "rowSubheaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "freezeRowHeaders": false,
+          "showColumnHeaders": true,
+          "showColumnMainHeaders": true,
+          "columnMainHeaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "columnSubheaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "values": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
           "rowHeaders": {
             "fontSize": 12,
             "fontColor": "#333",
             "hasBackground": false
           },
           "columnHeaders": {
-            "fontSize": 12,
-            "fontColor": "#333",
-            "hasBackground": false
-          },
-          "values": {
             "fontSize": 12,
             "fontColor": "#333",
             "hasBackground": false
@@ -568,7 +614,7 @@
   },
   "owner": "boubacar.sissoko@dataiku.com",
   "listed": false,
-  "name": "Avg of duration_time by Bike_type on bike_trip_route",
+  "name": "Avg of duration_time by Bicycle_type on bike_trip_route",
   "dashboardCreationId": "ZP2a9x1",
   "creationTag": {
     "versionNumber": 0,
