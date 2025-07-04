@@ -63,7 +63,7 @@
   "schema": {
     "columns": [
       {"name":"ride_id","type":"string","comment":"L\u0027identifiant d\u0027un velo","maxLength":16777216},
-      {"name":"Bicycle_type","type":"string","maxLength":16777216},
+      {"name":"bike_type","type":"string","maxLength":16777216},
       {"name":"started_at_parsed","type":"date"},
       {"name":"started_at_parsed_formatted","type":"dateonly"},
       {"name":"Season","type":"string","maxLength":16777216},
