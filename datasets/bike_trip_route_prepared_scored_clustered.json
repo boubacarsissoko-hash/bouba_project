@@ -116,7 +116,7 @@
       {"name":"severerisk","type":"bigint"},
       {"name":"sunrise","type":"string","comment":"heure de levée de soleil","isColumnEdited":true,"maxLength":16777216},
       {"name":"sunset","type":"string","comment":"heure du couché de soleil","isColumnEdited":true,"maxLength":16777216},
-      {"name":"moonphase","type":"double"},
+      {"name":"moonphase","type":"double","comment":"phase de lune","isColumnEdited":true},
       {"name":"conditions","type":"string","maxLength":16777216},
       {"name":"description","type":"string","maxLength":16777216},
       {"name":"icon","type":"string","maxLength":16777216},
