@@ -2052,6 +2052,8 @@
             "useParenthesesForNegativeValues": false,
             "shouldFormatInPercentage": false,
             "hideTrailingZeros": true,
+            "prefix": "",
+            "suffix": "",
             "showValue": true,
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
@@ -2303,7 +2305,6 @@
         "colorOptions": {
           "ccScaleMode": "NORMAL",
           "paletteType": "CONTINUOUS",
-          "quantizationMode": "NONE",
           "numQuantizeSteps": 5,
           "paletteMiddleValue": 0.0,
           "heatDensityMapIntensity": 0.5,
@@ -2499,9 +2500,29 @@
           "tableFormatting": {
             "showRowHeaders": true,
             "showRowMainHeaders": true,
+            "rowMainHeaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "rowSubheaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "freezeRowHeaders": false,
             "showColumnHeaders": true,
             "showColumnMainHeaders": true,
+            "columnMainHeaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
+            "columnSubheaders": {
+              "fontSize": 12,
+              "fontColor": "#333",
+              "hasBackground": false
+            },
             "values": {
               "fontSize": 12,
               "fontColor": "#333",
