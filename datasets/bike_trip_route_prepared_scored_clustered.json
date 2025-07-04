@@ -98,7 +98,7 @@
       {"name":"feelslike","type":"double","comment":"Température météo ressentie relevée","isColumnEdited":true},
       {"name":"dew","type":"double","comment":"point de rosée","isColumnEdited":true},
       {"name":"humidity","type":"double","comment":"humidité","isColumnEdited":true},
-      {"name":"precip","type":"double"},
+      {"name":"precip","type":"double","comment":"Précipitation","isColumnEdited":true},
       {"name":"precipprob","type":"bigint"},
       {"name":"precipcover","type":"double"},
       {"name":"preciptype","type":"string","maxLength":16777216},
