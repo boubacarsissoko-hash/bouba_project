@@ -12,7 +12,7 @@
       "transport_mode_column": "Bike_type"
     },
     "containerSelection": {
-      "containerMode": "EXPLICIT_CONTAINER",
+      "containerMode": "NONE",
       "containerConf": "CPU-XL-2-cpu-16Gb-Ram"
     }
   },
