@@ -70,7 +70,7 @@
       {"name":"weekday_rank","type":"bigint","comment":"rang dans la semaine d\u0027un jour"},
       {"name":"Day_type","type":"string","comment":"jours de semaine et weekends","maxLength":16777216},
       {"name":"weekdays","type":"string","comment":"nom des jours de la semaine","maxLength":16777216},
-      {"name":"Started_at_hour","type":"bigint"},
+      {"name":"Started_at_hour","type":"bigint","comment":"heure de depart","isColumnEdited":true},
       {"name":"Day_period","type":"string","comment":"periode de la journée matin/après-midi","maxLength":16777216},
       {"name":"ended_at_parsed","type":"date","comment":"date et heure de fin de trajet"},
       {"name":"start_station_name","type":"string","comment":"nom de station de départ","maxLength":16777216},
