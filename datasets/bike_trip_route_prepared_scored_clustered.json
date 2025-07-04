@@ -92,7 +92,7 @@
       {"name":"datetime_parsed_formatted","type":"dateonly"},
       {"name":"tempmax","type":"double","comment":"Température météo maximale relevée","isColumnEdited":true},
       {"name":"tempmin","type":"double","comment":"Température météo minimale relevée","isColumnEdited":true},
-      {"name":"temp","type":"double"},
+      {"name":"temp","type":"double","comment":"Température météo du jour","isColumnEdited":true},
       {"name":"feelslikemax","type":"double"},
       {"name":"feelslikemin","type":"double"},
       {"name":"feelslike","type":"double"},
