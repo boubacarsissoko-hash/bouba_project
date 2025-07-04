@@ -88,7 +88,7 @@
       {"name":"Time_in_min","type":"bigint","comment":"temps en minutes"},
       {"name":"Speed","type":"double","comment":"vitesse"},
       {"name":"itinerary","type":"string","comment":"itineraire des geopoint","maxLength":16777216},
-      {"name":"datetime_parsed","type":"date"},
+      {"name":"datetime_parsed","type":"date","comment":"Date de la mesure meteo","isColumnEdited":true},
       {"name":"datetime_parsed_formatted","type":"dateonly"},
       {"name":"tempmax","type":"double"},
       {"name":"tempmin","type":"double"},
