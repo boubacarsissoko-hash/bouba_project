@@ -1,5 +1,5 @@
 {
-  "inputDatasetSmartName": "bike_trip_route_prepared_joined_v2",
+  "inputDatasetSmartName": "bike_trip_route_prepared_joined_weather",
   "script": {
     "steps": [],
     "maxProcessedMemTableBytes": -1,
