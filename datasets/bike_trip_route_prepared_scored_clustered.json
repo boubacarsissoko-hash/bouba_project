@@ -111,7 +111,7 @@
       {"name":"cloudcover","type":"double","comment":"couverture nuageuse","isColumnEdited":true},
       {"name":"visibility","type":"double","comment":"visibilité","isColumnEdited":true},
       {"name":"solarradiation","type":"double","comment":"radiation solaire","isColumnEdited":true},
-      {"name":"solarenergy","type":"double"},
+      {"name":"solarenergy","type":"double","comment":"Énergie solaire","isColumnEdited":true},
       {"name":"uvindex","type":"bigint"},
       {"name":"severerisk","type":"bigint"},
       {"name":"sunrise","type":"string","maxLength":16777216},
