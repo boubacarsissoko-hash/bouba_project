@@ -28,7 +28,7 @@
     "def": {
       "type": "grouped_columns",
       "variant": "normal",
-      "name": "Avg of Distance_in_km by Season and Bike_type",
+      "name": "Avg of Distance_in_km by Season and Bicycle_type",
       "userEditedName": false,
       "displayWithEChartsByDefault": true,
       "genericDimension0": [
@@ -89,7 +89,7 @@
       ],
       "genericDimension1": [
         {
-          "column": "Bike_type",
+          "column": "Bicycle_type",
           "type": "ALPHANUM",
           "numParams": {
             "emptyBinsMode": "ZEROS"
@@ -159,6 +159,8 @@
           "useParenthesesForNegativeValues": false,
           "shouldFormatInPercentage": false,
           "hideTrailingZeros": true,
+          "prefix": "",
+          "suffix": "",
           "showValue": true,
           "showDisplayLabel": true,
           "labelPosition": "BOTTOM",
@@ -186,7 +188,9 @@
               "fontColor": "AUTO",
               "hasBackground": false,
               "backgroundColor": "#D9D9D9BF"
-            }
+            },
+            "addDetails": false,
+            "additionalMeasures": []
           },
           "colorRules": []
         }
@@ -248,6 +252,8 @@
           "useParenthesesForNegativeValues": false,
           "shouldFormatInPercentage": false,
           "hideTrailingZeros": true,
+          "prefix": "",
+          "suffix": "",
           "showValue": true,
           "showDisplayLabel": true,
           "labelPosition": "BOTTOM",
@@ -275,7 +281,9 @@
               "fontColor": "AUTO",
               "hasBackground": false,
               "backgroundColor": "#D9D9D9BF"
-            }
+            },
+            "addDetails": false,
+            "additionalMeasures": []
           },
           "colorRules": []
         }
@@ -427,11 +435,24 @@
         "displayPieLabelsOrValues": true,
         "displayMode": "LABELS",
         "overlappingStrategy": "AUTO",
+        "spacing": 2,
+        "placementMode": "AUTO",
         "textFormatting": {
           "fontSize": 11,
           "fontColor": "AUTO",
           "hasBackground": false,
           "backgroundColor": "#D9D9D9BF"
+        }
+      },
+      "stackedColumnsOptions": {
+        "totalsInChartDisplayOptions": {
+          "textFormatting": {
+            "fontSize": 11,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "addDetails": false,
+          "additionalMeasures": []
         }
       },
       "chartHeight": 200,
@@ -460,6 +481,7 @@
         },
         "customColors": {}
       },
+      "colorGroups": [],
       "bubblesOptions": {
         "defaultRadius": 5.0,
         "singleShape": "FILLED_CIRCLE"
@@ -575,6 +597,7 @@
           "percentile": 0.0,
           "isCustomPercentile": false,
           "constantValue": 0.0,
+          "constantDateValue": 0.0,
           "defaultConstantValue": 0.0,
           "ignoreExistingFilters": false
         },
@@ -583,6 +606,7 @@
           "percentile": 0.0,
           "isCustomPercentile": false,
           "constantValue": 0.0,
+          "constantDateValue": 0.0,
           "defaultConstantValue": 0.0,
           "ignoreExistingFilters": false
         },
@@ -611,7 +635,6 @@
         },
         "displayPointer": false
       },
-      "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA2tJREFUeF7tnM9rU0EQx/fV/oRqMT0k1JDUCj0ErFQUMXhJLQRqRBpKvenVay9tAz1UELRV9KhXPVbwYKsn9Vzx4p9ggh6rBwuipnmSGKQg2c1Ls6+T5ZPrW2Z3v5+d2Zl5STzFx2kFPKd3x+YUgB0/BAAGsOMKOL49PBjAjivg+PbwYAA7roDj28ODAey4Ao5vryUPTi6/njLpUrw38840huf2FWgN8NLWQ6XUZKPl+crfLq1dLdhfPjOYFBAPOLm4lTdtoriee2Ea08zz+MLGQDPjPj+a/9HMOAljxAMeXX51y/f9643F8naKa1fm2iFmYnHzsud5Kzpb5a5fc1/u5nfaMV8YNgC8T2UA18VIhngH48EH83M8GA/+/wThwQe/g8eWNhOVin9S659e989P6zPbB/FhPPiQPLgKeE95T3XwPL+rAGDVmVk0gOtH29UkC8AAVoTo2iEgRGvv8VYyNLLo9mTRHZtknY1HSjfOj77UHZ7fZfVh/tJIyXTAuIMFlkk1wOfGElrAe5WbnQh4NTvxfKi/b1e3t3w6+sx0cDs6yXIZ8P3c5G5P95FBzcuPjdmL0cftANzf27vyZKrnvc5WJpMph34Hhwl4aKD3+2r2TI++YeA/mE3H3ppEb+ZlQ5iAC9OnS9HBvsaR0FcfZ9OxBecB385OHNXC89UdAJuO977npiw6bA8GsObCCMD131AAh3MHE6KVUtU7GA/Gg7mDg4RqQjQhOrRGByGaMkkpyqQgAVopQjQhmhBt8JlmetGUSZRJtCprjsQdzB1cVYCXDfVzQJJFkkWSRZLVnm900Oig0UGSFSzFotER1ld2qIOpg6mDqYODxmdFiCZEh/i9aLJosmiy6KBRmk4WnSw6WXSy6GSZfl1IHUwdTB1MHRw0w6IODu3XhYcWok8U3gzrzkVufCSSTcW/ms5O/sIx438+mua6loodnx5PfAtjruocufHhSDZ1Sru3duzr71xmHU1ztfQ/WSYxeS5HAQDLYWFlJQC2IqscowCWw8LKSgBsRVY5RgEsh4WVlQDYiqxyjAJYDgsrKwGwFVnlGAWwHBZWVgJgK7LKMQpgOSysrATAVmSVYxTAclhYWQmArcgqxyiA5bCwshIAW5FVjlEAy2FhZSUAtiKrHKMAlsPCykoAbEVWOUb/ALh0jJz6MhgBAAAAAElFTkSuQmCC",
       "useLiveProcessingIfAvailable": true,
       "legendPlacement": "OUTER_RIGHT",
       "legendFormatting": {
@@ -621,6 +644,7 @@
       },
       "pivotTableOptions": {
         "displayEmptyValues": false,
+        "showSidebar": true,
         "measureDisplayMode": "ROWS",
         "displayTotals": {
           "subTotals": {
@@ -633,17 +657,42 @@
           }
         },
         "tableFormatting": {
+          "showRowHeaders": true,
+          "showRowMainHeaders": true,
+          "rowMainHeaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "rowSubheaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "freezeRowHeaders": false,
+          "showColumnHeaders": true,
+          "showColumnMainHeaders": true,
+          "columnMainHeaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "columnSubheaders": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
+          "values": {
+            "fontSize": 12,
+            "fontColor": "#333",
+            "hasBackground": false
+          },
           "rowHeaders": {
             "fontSize": 12,
             "fontColor": "#333",
             "hasBackground": false
           },
           "columnHeaders": {
-            "fontSize": 12,
-            "fontColor": "#333",
-            "hasBackground": false
-          },
-          "values": {
             "fontSize": 12,
             "fontColor": "#333",
             "hasBackground": false
@@ -682,7 +731,7 @@
   },
   "owner": "boubacar.sissoko@dataiku.com",
   "listed": false,
-  "name": "Avg of Distance_in_km by Season and Bike_type on bike_trip_route_prepared",
+  "name": "Avg of Distance_in_km by Season and Bicycle_type on bike_trip_route_prepared",
   "dashboardCreationId": "ZP2a9x1",
   "creationTag": {
     "versionNumber": 0,
