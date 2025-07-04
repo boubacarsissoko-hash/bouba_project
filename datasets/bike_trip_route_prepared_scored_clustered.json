@@ -114,7 +114,7 @@
       {"name":"solarenergy","type":"double","comment":"Énergie solaire","isColumnEdited":true},
       {"name":"uvindex","type":"bigint","comment":"indice UV","isColumnEdited":true},
       {"name":"severerisk","type":"bigint"},
-      {"name":"sunrise","type":"string","maxLength":16777216},
+      {"name":"sunrise","type":"string","comment":"heure de levée de soleil","isColumnEdited":true,"maxLength":16777216},
       {"name":"sunset","type":"string","maxLength":16777216},
       {"name":"moonphase","type":"double"},
       {"name":"conditions","type":"string","maxLength":16777216},
