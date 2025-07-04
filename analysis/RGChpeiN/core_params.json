@@ -1,5 +1,5 @@
 {
-  "inputDatasetSmartName": "bike_trip_route_prepared",
+  "inputDatasetSmartName": "bike_trip_route_prepared_joined_weather",
   "script": {
     "steps": [],
     "maxProcessedMemTableBytes": -1,
@@ -322,6 +322,7 @@
           "defaultRadius": 5.0,
           "singleShape": "FILLED_CIRCLE"
         },
+        "computeMode": "NORMAL",
         "xAxisMode": "NORMAL",
         "yAxisMode": "NORMAL",
         "pieOptions": {
