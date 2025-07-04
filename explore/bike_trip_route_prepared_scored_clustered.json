@@ -385,7 +385,9 @@
           "columnType": "ALPHANUM",
           "currentMode": "ALPHANUM",
           "sort": "count",
-          "selectedValues": {}
+          "selectedValues": {
+            "0CBDA7C19A15B7E3": true
+          }
         },
         "alphanumFilter": {
           "type": "alphanum",
