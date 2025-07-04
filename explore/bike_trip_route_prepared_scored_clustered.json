@@ -10,11 +10,19 @@
           "d": true
         },
         {
-          "name": "Bike_type",
+          "name": "Bicycle_type",
           "d": true
         },
         {
           "name": "started_at_parsed",
+          "d": true
+        },
+        {
+          "name": "started_at_parsed_formatted",
+          "d": true
+        },
+        {
+          "name": "Season",
           "d": true
         },
         {
@@ -102,6 +110,138 @@
           "d": true
         },
         {
+          "name": "datetime_parsed",
+          "d": true
+        },
+        {
+          "name": "datetime_parsed_formatted",
+          "d": true
+        },
+        {
+          "name": "tempmax",
+          "d": true
+        },
+        {
+          "name": "tempmin",
+          "d": true
+        },
+        {
+          "name": "temp",
+          "d": true
+        },
+        {
+          "name": "feelslikemax",
+          "d": true
+        },
+        {
+          "name": "feelslikemin",
+          "d": true
+        },
+        {
+          "name": "feelslike",
+          "d": true
+        },
+        {
+          "name": "dew",
+          "d": true
+        },
+        {
+          "name": "humidity",
+          "d": true
+        },
+        {
+          "name": "precip",
+          "d": true
+        },
+        {
+          "name": "precipprob",
+          "d": true
+        },
+        {
+          "name": "precipcover",
+          "d": true
+        },
+        {
+          "name": "preciptype",
+          "d": true
+        },
+        {
+          "name": "snow",
+          "d": true
+        },
+        {
+          "name": "snowdepth",
+          "d": true
+        },
+        {
+          "name": "windgust",
+          "d": true
+        },
+        {
+          "name": "windspeed",
+          "d": true
+        },
+        {
+          "name": "winddir",
+          "d": true
+        },
+        {
+          "name": "sealevelpressure",
+          "d": true
+        },
+        {
+          "name": "cloudcover",
+          "d": true
+        },
+        {
+          "name": "visibility",
+          "d": true
+        },
+        {
+          "name": "solarradiation",
+          "d": true
+        },
+        {
+          "name": "solarenergy",
+          "d": true
+        },
+        {
+          "name": "uvindex",
+          "d": true
+        },
+        {
+          "name": "severerisk",
+          "d": true
+        },
+        {
+          "name": "sunrise",
+          "d": true
+        },
+        {
+          "name": "sunset",
+          "d": true
+        },
+        {
+          "name": "moonphase",
+          "d": true
+        },
+        {
+          "name": "conditions",
+          "d": true
+        },
+        {
+          "name": "description",
+          "d": true
+        },
+        {
+          "name": "icon",
+          "d": true
+        },
+        {
+          "name": "stations",
+          "d": true
+        },
+        {
           "name": "cluster_labels",
           "d": true
         }
@@ -133,7 +273,43 @@
       "Time_in_min": 100,
       "Speed": 134,
       "itinerary": 300,
-      "cluster_labels": 148
+      "cluster_labels": 148,
+      "Bicycle_type": 134,
+      "started_at_parsed_formatted": 218,
+      "Season": 100,
+      "datetime_parsed": 183,
+      "datetime_parsed_formatted": 203,
+      "tempmax": 134,
+      "tempmin": 134,
+      "temp": 134,
+      "feelslikemax": 134,
+      "feelslikemin": 134,
+      "feelslike": 134,
+      "dew": 134,
+      "humidity": 134,
+      "precip": 134,
+      "precipprob": 100,
+      "precipcover": 134,
+      "preciptype": 100,
+      "snow": 134,
+      "snowdepth": 134,
+      "windgust": 134,
+      "windspeed": 134,
+      "winddir": 134,
+      "sealevelpressure": 135,
+      "cloudcover": 134,
+      "visibility": 134,
+      "solarradiation": 134,
+      "solarenergy": 134,
+      "uvindex": 100,
+      "severerisk": 100,
+      "sunrise": 148,
+      "sunset": 148,
+      "moonphase": 134,
+      "conditions": 211,
+      "description": 300,
+      "icon": 134,
+      "stations": 300
     },
     "columnUseScientificNotationByName": {},
     "coloring": {
@@ -197,7 +373,41 @@
       "autoRefresh": true
     },
     "globalSearchQuery": "",
-    "explorationFilters": [],
+    "explorationFilters": [
+      {
+        "column": "ride_id",
+        "type": "columnFilter",
+        "currentMode": "FACET",
+        "active": true,
+        "facet": {
+          "type": "facet",
+          "column": "ride_id",
+          "columnType": "ALPHANUM",
+          "currentMode": "ALPHANUM",
+          "sort": "count",
+          "selectedValues": {}
+        },
+        "alphanumFilter": {
+          "type": "alphanum",
+          "column": "ride_id",
+          "selectedValues": [],
+          "params": {
+            "mode": "full_string",
+            "normalization": "exact"
+          }
+        },
+        "validityFilter": {
+          "type": "validity",
+          "column": "ride_id",
+          "params": {
+            "type": "Text",
+            "ok": true,
+            "nok": true,
+            "empty": true
+          }
+        }
+      }
+    ],
     "previewMode": "ALL_ROWS"
   },
   "charts": [
