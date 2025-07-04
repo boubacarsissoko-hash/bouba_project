@@ -106,7 +106,7 @@
       {"name":"snowdepth","type":"double","comment":"niveau de neige","isColumnEdited":true},
       {"name":"windgust","type":"double","comment":"Rafale de vent","isColumnEdited":true},
       {"name":"windspeed","type":"double","comment":"vitesse de vent","isColumnEdited":true},
-      {"name":"winddir","type":"double"},
+      {"name":"winddir","type":"double","comment":"Direction du vent","isColumnEdited":true},
       {"name":"sealevelpressure","type":"double"},
       {"name":"cloudcover","type":"double"},
       {"name":"visibility","type":"double"},
