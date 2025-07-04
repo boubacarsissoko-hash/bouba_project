@@ -18,7 +18,7 @@
     "main": {
       "items": [
         {
-          "ref": "bike_trip_route_prepared",
+          "ref": "bike_trip_route_prepared_joined_weather",
           "deps": []
         }
       ]
