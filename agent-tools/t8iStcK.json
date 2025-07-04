@@ -4,7 +4,16 @@
   "params": {
     "completionSettings": {
       "stopSequences": []
-    }
+    },
+    "llmId": "openai:OpenAI:gpt-4o",
+    "purposeString": "Analyse le comportement d’utilisation d’un vélo pour une course spécifique, en tenant compte des conditions suivantes :\n\nL’heure et le jour du trajet\n\nLe type de jour (weekend ou semaine)\n\nLa météo au moment du départ\n\nLa station de départ\n\nLe type de vélo utilisé\n\nLes habitudes historiques observées dans des conditions similaires\n\nRetourne un score de probabilité d’utilisation du vélo entre 0 et 100, ainsi qu’une analyse détaillée des facteurs influents et une recommandation d’action opérationnelle (ex: ajuster la flotte, alerter, rien faire, etc.).\n\nRéponds uniquement avec un objet com.google.gson.JsonObject de cette forme :\n\njson\nCopier\nModifier\n{\n  \"Score_d_utilisation\": 87,\n  \"Analyse\": \"Ce score élevé s’explique par une forte utilisation observée en semaine à 8h du matin, dans des conditions météo sèches et fraîches. Le point de départ est une station à forte affluence en heure de pointe, et le type de vélo (électrique) est sur-représenté sur ce créneau horaire.\",\n  \"Recommandation\": \"Surveiller le taux de disponibilité de vélos électriques à cette station pendant les heures de pointe et envisager d’en augmenter le stock.\"\n}\nCe système prompt utilise une structure bien définie pour répondre à l’analyse de l’utilisation du vélo et s\u0027assure que les résultats sont retournés sous forme d’un objet JSON structuré, conformément aux exigences de la tâche.",
+    "systemPromptPrepend": "Analyse le comportement d’utilisation d’un vélo pour une course spécifique, en tenant compte des conditions suivantes :\n- L’heure et le jour du trajet\n- Le type de jour (weekend ou semaine)\n- La météo au moment du départ\n- La station de départ\n- Le type de vélo utilisé\n- Les habitudes historiques observées dans des conditions similaires\n\nRetourne un score de probabilité d’utilisation du vélo **entre 0 et 100**, ainsi qu’une **analyse détaillée des facteurs influents** et une **recommandation d’action opérationnelle** (ex: ajuster la flotte, alerter, rien faire, etc.).\n\nRéponds uniquement avec un objet `com.google.gson.JsonObject` de cette forme :\n\n```json\n{\n  \"Score_d_utilisation\": 87,\n  \"Analyse\": \"Ce score élevé s’explique par une forte utilisation observée en semaine à 8h du matin, dans des conditions météo sèches et fraîches. Le point de départ est une station à forte affluence en heure de pointe, et le type de vélo (électrique) est sur-représenté sur ce créneau horaire.\",\n  \"Recommandation\": \"Surveiller le taux de disponibilité de vélos électriques à cette station pendant les heures de pointe et envisager d’en augmenter le stock.\"\n}"
+  },
+  "quickTestQuery": {
+    "input": {
+      "question": "Ask your question here"
+    },
+    "context": {}
   },
   "dkuProperties": [],
   "creationTag": {
