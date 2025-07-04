@@ -8,7 +8,7 @@
       },
       {
         "d": true,
-        "name": "Bike_type"
+        "name": "Bicycle_type"
       },
       {
         "d": true,
@@ -450,6 +450,7 @@
     "start_station_name": 246,
     "end_lat": 141,
     "started_at_parsed_year": 180,
+    "Bicycle_type": 134,
     "distance": 134,
     "output_error_type": 143,
     "itinerary": 300,
