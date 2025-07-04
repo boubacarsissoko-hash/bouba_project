@@ -90,7 +90,7 @@
       {"name":"itinerary","type":"string","comment":"itineraire des geopoint","maxLength":16777216},
       {"name":"datetime_parsed","type":"date","comment":"Date de la mesure meteo","isColumnEdited":true},
       {"name":"datetime_parsed_formatted","type":"dateonly"},
-      {"name":"tempmax","type":"double"},
+      {"name":"tempmax","type":"double","comment":"Température météo maximale relevée","isColumnEdited":true},
       {"name":"tempmin","type":"double"},
       {"name":"temp","type":"double"},
       {"name":"feelslikemax","type":"double"},
