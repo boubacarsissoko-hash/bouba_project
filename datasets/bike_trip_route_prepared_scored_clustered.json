@@ -120,7 +120,7 @@
       {"name":"conditions","type":"string","comment":"condition meteo","isColumnEdited":true,"maxLength":16777216},
       {"name":"description","type":"string","comment":"Description des conditions météo","isColumnEdited":true,"maxLength":16777216},
       {"name":"icon","type":"string","maxLength":16777216},
-      {"name":"stations","type":"string","maxLength":16777216},
+      {"name":"stations","type":"string","comment":"station meteo","isColumnEdited":true,"maxLength":16777216},
       {"name":"cluster_labels","type":"string","comment":"clusters","maxLength":16777216}
     ],
     "userModified": true
