@@ -112,7 +112,7 @@
       {"name":"visibility","type":"double","comment":"visibilité","isColumnEdited":true},
       {"name":"solarradiation","type":"double","comment":"radiation solaire","isColumnEdited":true},
       {"name":"solarenergy","type":"double","comment":"Énergie solaire","isColumnEdited":true},
-      {"name":"uvindex","type":"bigint"},
+      {"name":"uvindex","type":"bigint","comment":"indice UV","isColumnEdited":true},
       {"name":"severerisk","type":"bigint"},
       {"name":"sunrise","type":"string","maxLength":16777216},
       {"name":"sunset","type":"string","maxLength":16777216},
