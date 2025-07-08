@@ -1,53 +1,53 @@
 {
-  "embeddingLLMId": "huggingfacelocal:test_HF:sentence-transformers/distiluse-base-multilingual-cased-v2:TEXT_EMBEDDING:promptDriven\u003dfalse",
-  "evaluationName": "Eval_LLM_answer",
-  "completionSettings": {
-    "stopSequences": [],
-    "temperature": 0
-  },
-  "inputFormat": "CUSTOM",
-  "bleuTokenizer": "13a",
-  "embeddingSettings": {
-    "chunkOverlapCharacters": 80,
-    "chunkSizeCharacters": 400,
-    "documentSplittingMode": "CHARACTERS_BASED"
-  },
-  "llmTaskType": "QUESTION_ANSWERING",
-  "customMetrics": [],
-  "labels": [
-    {
-      "value": "Model",
-      "key": "GPT4o"
-    }
-  ],
-  "contextColumnName": "llm_context",
-  "bertScoreModelType": "bert-base-uncased",
-  "selection": {
-    "useMemTable": false,
-    "filter": {
-      "distinct": false,
-      "enabled": false
+    "embeddingLLMId": "huggingfacelocal:test_HF:sentence-transformers/distiluse-base-multilingual-cased-v2",
+    "evaluationName": "Eval_LLM_answer",
+    "completionSettings": {
+        "stopSequences": [],
+        "temperature": 0
     },
-    "latestPartitionsN": 1,
-    "maxRecords": 10000,
-    "seed": 1337,
-    "ordering": {
-      "rules": [],
-      "enabled": false
+    "inputFormat": "CUSTOM",
+    "bleuTokenizer": "13a",
+    "embeddingSettings": {
+        "chunkOverlapCharacters": 80,
+        "chunkSizeCharacters": 400,
+        "documentSplittingMode": "CHARACTERS_BASED"
     },
-    "withinFirstN": -1,
-    "partitionSelectionMethod": "ALL",
-    "targetRatio": 0.02,
-    "maxReadUncompressedBytes": -1,
-    "samplingMethod": "FULL",
-    "ascending": true
-  },
-  "inputColumnName": "question",
-  "completionLLMId": "openai:OpenAI:gpt-4o",
-  "outputColumnName": "answer",
-  "failOnErrors": true,
-  "metrics": [
-    "answerRelevancy",
-    "faithfulness"
-  ]
+    "llmTaskType": "QUESTION_ANSWERING",
+    "customMetrics": [],
+    "labels": [
+        {
+            "value": "Model",
+            "key": "GPT4o"
+        }
+    ],
+    "contextColumnName": "llm_context",
+    "bertScoreModelType": "bert-base-uncased",
+    "selection": {
+        "useMemTable": false,
+        "filter": {
+            "distinct": false,
+            "enabled": false
+        },
+        "latestPartitionsN": 1,
+        "maxRecords": 10000,
+        "seed": 1337,
+        "ordering": {
+            "rules": [],
+            "enabled": false
+        },
+        "withinFirstN": -1,
+        "partitionSelectionMethod": "ALL",
+        "targetRatio": 0.02,
+        "maxReadUncompressedBytes": -1,
+        "samplingMethod": "FULL",
+        "ascending": true
+    },
+    "inputColumnName": "question",
+    "completionLLMId": "openai:OpenAI:gpt-4o",
+    "outputColumnName": "answer",
+    "failOnErrors": true,
+    "metrics": [
+        "answerRelevancy",
+        "faithfulness"
+    ]
 }

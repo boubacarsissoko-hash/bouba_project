@@ -12,7 +12,8 @@
   "flowOptions": {
     "virtualizable": true,
     "rebuildBehavior": "NORMAL",
-    "crossProjectBuildBehavior": "DEFAULT"
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
   },
   "readWriteOptions": {
     "preserveOrder": false,
@@ -46,7 +47,7 @@
     "table": "${NODE}_user_profiles_${projectKey}",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
-    "writeDescriptionsAsSQLComment": true,
+    "writeDescriptionsAsSQLComment": false,
     "noDropOnSchemaMismatch": true,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "datetimenotzReadMode": "AS_IS",

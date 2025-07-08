@@ -1,193 +1,193 @@
 {
-  "name": "agent",
-  "prompts": [
-    {
-      "id": "h7p8ml7r86",
-      "prompt": {
-        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-        "promptTemplateInputs": [
-          {
-            "name": "rider",
-            "datasetColumnName": "ride_id",
-            "type": "TEXT"
-          },
-          {
-            "name": "bike",
-            "datasetColumnName": "Bike_type",
-            "type": "TEXT"
-          },
-          {
-            "name": "day",
-            "datasetColumnName": "Day_type",
-            "type": "TEXT"
-          },
-          {
-            "name": "weekdays",
-            "datasetColumnName": "weekdays",
-            "type": "TEXT"
-          },
-          {
-            "name": "start name",
-            "datasetColumnName": "start_station_name",
-            "type": "TEXT"
-          },
-          {
-            "name": "end name",
-            "datasetColumnName": "end_station_name",
-            "type": "TEXT"
-          },
-          {
-            "name": "Subscription",
-            "datasetColumnName": "member_casual",
-            "type": "TEXT"
-          },
-          {
-            "name": "distance",
-            "datasetColumnName": "Distance_in_km",
-            "type": "TEXT"
-          },
-          {
-            "name": "duration",
-            "datasetColumnName": "Time_in_min",
-            "type": "TEXT"
-          },
-          {
-            "name": "speed",
-            "datasetColumnName": "Speed",
-            "type": "TEXT"
-          },
-          {
-            "name": "cluster",
-            "datasetColumnName": "cluster_labels",
-            "type": "TEXT"
-          }
-        ],
-        "structuredPromptPrefix": "what is a typical user ?",
-        "structuredPromptExamples": [],
-        "textPromptTemplateInputs": [],
-        "guardrailsPipelineSettings": {
-          "guardrails": []
+    "name": "agent",
+    "prompts": [
+        {
+            "id": "h7p8ml7r86",
+            "prompt": {
+                "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+                "promptTemplateInputs": [
+                    {
+                        "name": "rider",
+                        "datasetColumnName": "ride_id",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "bike",
+                        "datasetColumnName": "Bike_type",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "day",
+                        "datasetColumnName": "Day_type",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "weekdays",
+                        "datasetColumnName": "weekdays",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "start name",
+                        "datasetColumnName": "start_station_name",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "end name",
+                        "datasetColumnName": "end_station_name",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "Subscription",
+                        "datasetColumnName": "member_casual",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "distance",
+                        "datasetColumnName": "Distance_in_km",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "duration",
+                        "datasetColumnName": "Time_in_min",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "speed",
+                        "datasetColumnName": "Speed",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "cluster",
+                        "datasetColumnName": "cluster_labels",
+                        "type": "TEXT"
+                    }
+                ],
+                "structuredPromptPrefix": "what is a typical user ?",
+                "structuredPromptExamples": [],
+                "textPromptTemplateInputs": [],
+                "guardrailsPipelineSettings": {
+                    "guardrails": []
+                },
+                "resultValidation": {
+                    "expectedFormat": "NONE",
+                    "requiredJSONObjectKeys": [],
+                    "forbiddenTerms": []
+                },
+                "promptTemplateQueriesSource": "DATASET"
+            },
+            "llmId": "agent:2XX8fPc6",
+            "containerSelection": {
+                "containerMode": "INHERIT"
+            },
+            "llmSettings": {
+                "stopSequences": []
+            },
+            "dataset": "bike_trip_route_prepared_scored_clustered",
+            "nbRows": 8,
+            "inlinePromptTemplateQueries": [],
+            "tags": [],
+            "starred": false
         },
-        "resultValidation": {
-          "expectedFormat": "NONE",
-          "requiredJSONObjectKeys": [],
-          "forbiddenTerms": []
+        {
+            "id": "66uk25tglr",
+            "prompt": {
+                "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+                "promptTemplateInputs": [
+                    {
+                        "name": "input",
+                        "datasetColumnName": "itinerary",
+                        "type": "TEXT"
+                    }
+                ],
+                "structuredPromptPrefix": "retrouve le trajet le plus long",
+                "structuredPromptExamples": [],
+                "textPromptTemplateInputs": [],
+                "guardrailsPipelineSettings": {
+                    "guardrails": []
+                },
+                "resultValidation": {
+                    "expectedFormat": "NONE",
+                    "requiredJSONObjectKeys": [],
+                    "forbiddenTerms": []
+                },
+                "promptTemplateQueriesSource": "DATASET"
+            },
+            "llmId": "agent:2XX8fPc6",
+            "containerSelection": {
+                "containerMode": "INHERIT"
+            },
+            "llmSettings": {
+                "stopSequences": []
+            },
+            "dataset": "bike_trip_route_prepared_scored_clustered",
+            "nbRows": 8,
+            "inlinePromptTemplateQueries": [],
+            "tags": [],
+            "starred": false
         },
-        "promptTemplateQueriesSource": "DATASET"
-      },
-      "llmId": "agent:2XX8fPc6",
-      "containerSelection": {
-        "containerMode": "INHERIT"
-      },
-      "llmSettings": {
-        "stopSequences": []
-      },
-      "dataset": "bike_trip_route_prepared_scored_clustered",
-      "nbRows": 8,
-      "inlinePromptTemplateQueries": [],
-      "tags": [],
-      "starred": false
+        {
+            "id": "zw5uaa7kiy",
+            "prompt": {
+                "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
+                "promptTemplateInputs": [
+                    {
+                        "name": "vitesse",
+                        "datasetColumnName": "Speed",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "Itin\u00e9raire",
+                        "datasetColumnName": "itinerary",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "temps",
+                        "datasetColumnName": "Time_in_min",
+                        "type": "TEXT"
+                    },
+                    {
+                        "name": "kilometre",
+                        "datasetColumnName": "Distance_in_km",
+                        "type": "TEXT"
+                    }
+                ],
+                "structuredPromptPrefix": "quel est l\u2019itin\u00e9raire le plus rapide ?",
+                "structuredPromptExamples": [],
+                "textPromptTemplateInputs": [],
+                "guardrailsPipelineSettings": {
+                    "guardrails": []
+                },
+                "resultValidation": {
+                    "expectedFormat": "NONE",
+                    "requiredJSONObjectKeys": [],
+                    "forbiddenTerms": []
+                },
+                "promptTemplateQueriesSource": "DATASET"
+            },
+            "llmId": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2",
+            "containerSelection": {
+                "containerMode": "INHERIT"
+            },
+            "llmSettings": {
+                "stopSequences": []
+            },
+            "dataset": "bike_trip_route_prepared_scored_clustered",
+            "nbRows": 8,
+            "inlinePromptTemplateQueries": [],
+            "tags": [],
+            "starred": false
+        }
+    ],
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1741029507656
     },
-    {
-      "id": "66uk25tglr",
-      "prompt": {
-        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-        "promptTemplateInputs": [
-          {
-            "name": "input",
-            "datasetColumnName": "itinerary",
-            "type": "TEXT"
-          }
-        ],
-        "structuredPromptPrefix": "retrouve le trajet le plus long",
-        "structuredPromptExamples": [],
-        "textPromptTemplateInputs": [],
-        "guardrailsPipelineSettings": {
-          "guardrails": []
-        },
-        "resultValidation": {
-          "expectedFormat": "NONE",
-          "requiredJSONObjectKeys": [],
-          "forbiddenTerms": []
-        },
-        "promptTemplateQueriesSource": "DATASET"
-      },
-      "llmId": "agent:2XX8fPc6",
-      "containerSelection": {
-        "containerMode": "INHERIT"
-      },
-      "llmSettings": {
-        "stopSequences": []
-      },
-      "dataset": "bike_trip_route_prepared_scored_clustered",
-      "nbRows": 8,
-      "inlinePromptTemplateQueries": [],
-      "tags": [],
-      "starred": false
-    },
-    {
-      "id": "zw5uaa7kiy",
-      "prompt": {
-        "promptMode": "PROMPT_TEMPLATE_STRUCTURED",
-        "promptTemplateInputs": [
-          {
-            "name": "vitesse",
-            "datasetColumnName": "Speed",
-            "type": "TEXT"
-          },
-          {
-            "name": "Itinéraire",
-            "datasetColumnName": "itinerary",
-            "type": "TEXT"
-          },
-          {
-            "name": "temps",
-            "datasetColumnName": "Time_in_min",
-            "type": "TEXT"
-          },
-          {
-            "name": "kilometre",
-            "datasetColumnName": "Distance_in_km",
-            "type": "TEXT"
-          }
-        ],
-        "structuredPromptPrefix": "quel est l’itinéraire le plus rapide ?",
-        "structuredPromptExamples": [],
-        "textPromptTemplateInputs": [],
-        "guardrailsPipelineSettings": {
-          "guardrails": []
-        },
-        "resultValidation": {
-          "expectedFormat": "NONE",
-          "requiredJSONObjectKeys": [],
-          "forbiddenTerms": []
-        },
-        "promptTemplateQueriesSource": "DATASET"
-      },
-      "llmId": "huggingfacelocal:test_HF:mistralai/Mistral-7B-Instruct-v0.2:TEXT_GENERATION_MISTRAL:promptDriven\u003dtrue",
-      "containerSelection": {
-        "containerMode": "INHERIT"
-      },
-      "llmSettings": {
-        "stopSequences": []
-      },
-      "dataset": "bike_trip_route_prepared_scored_clustered",
-      "nbRows": 8,
-      "inlinePromptTemplateQueries": [],
-      "tags": [],
-      "starred": false
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
     }
-  ],
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
-    },
-    "lastModifiedOn": 1741029507656
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
 }

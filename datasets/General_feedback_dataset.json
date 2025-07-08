@@ -47,7 +47,7 @@
     "table": "${NODE}_general_feedback_dataset_${projectKey}",
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
-    "writeDescriptionsAsSQLComment": true,
+    "writeDescriptionsAsSQLComment": false,
     "noDropOnSchemaMismatch": true,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "datetimenotzReadMode": "AS_IS",
