@@ -234,11 +234,11 @@
           "d": true
         },
         {
-          "name": "icon",
+          "name": "stations",
           "d": true
         },
         {
-          "name": "stations",
+          "name": "icon",
           "d": true
         },
         {
@@ -247,7 +247,18 @@
         }
       ]
     },
-    "columnOrder": [],
+    "columnOrder": [
+      {
+        "reorderAction": "BEFORE_COLUMN",
+        "movedColumn": "stations",
+        "referenceColumn": "icon"
+      },
+      {
+        "reorderAction": "AFTER_COLUMN",
+        "movedColumn": "stations",
+        "referenceColumn": "icon"
+      }
+    ],
     "columnWidthsByName": {
       "ride_id": 127,
       "Bike_type": 113,
@@ -1446,10 +1457,13 @@
         "uaTooltip": [],
         "groupDimension": [
           {
-            "column": "cluster_labels",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -1475,7 +1489,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "cluster_labels",
+            "type": "ALPHANUM"
           }
         ],
         "xMeasure": [
@@ -3604,10 +3620,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "start_station_name",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -3644,7 +3663,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "start_station_name",
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [],
@@ -4180,10 +4201,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "end_station_name",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -4220,7 +4244,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "end_station_name",
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [],
@@ -4749,13 +4775,17 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "started_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -4792,18 +4822,24 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "started_at_parsed",
+            "type": "DATE"
           }
         ],
         "genericDimension1": [
           {
-            "column": "ended_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -4840,7 +4876,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "ended_at_parsed",
+            "type": "DATE"
           }
         ],
         "facetDimension": [],
@@ -5368,13 +5406,17 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "ended_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -5411,18 +5453,24 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "ended_at_parsed",
+            "type": "DATE"
           }
         ],
         "genericDimension1": [
           {
-            "column": "started_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -5459,7 +5507,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "started_at_parsed",
+            "type": "DATE"
           }
         ],
         "facetDimension": [],
@@ -6001,10 +6051,13 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "member_casual",
-            "type": "ALPHANUM",
             "numParams": {
-              "emptyBinsMode": "ZEROS"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "ZEROS",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "maxValues": 20,
             "generateOthersCategory": true,
@@ -6039,7 +6092,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "member_casual",
+            "type": "ALPHANUM"
           }
         ],
         "genericDimension1": [],
@@ -6565,13 +6620,17 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "started_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -6606,18 +6665,24 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "started_at_parsed",
+            "type": "DATE"
           }
         ],
         "genericDimension1": [
           {
-            "column": "ended_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -6652,7 +6717,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "ended_at_parsed",
+            "type": "DATE"
           }
         ],
         "facetDimension": [],
@@ -7178,13 +7245,17 @@
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "started_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -7221,18 +7292,24 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "started_at_parsed",
+            "type": "DATE"
           }
         ],
         "genericDimension1": [
           {
-            "column": "ended_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -7269,7 +7346,9 @@
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "ended_at_parsed",
+            "type": "DATE"
           }
         ],
         "facetDimension": [],
@@ -7789,5 +7868,6 @@
   "interactiveSearch": {
     "savedQueries": []
   },
-  "customMeasures": []
+  "customMeasures": [],
+  "reusableDimensions": []
 }
