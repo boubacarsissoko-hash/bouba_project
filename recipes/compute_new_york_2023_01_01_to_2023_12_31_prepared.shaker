@@ -209,7 +209,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "DateFormatter",
@@ -219,6 +219,35 @@
         "format": "yyyy-MM-dd",
         "timezone_id": "UTC",
         "lang": "en_US"
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "TextSimplifierProcessor",
+      "params": {
+        "inCol": "preciptype",
+        "sortAlphabetically": false,
+        "normalize": true,
+        "language": "english_2021",
+        "clearStopWords": false,
+        "stem": false
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "FillEmptyWithValue",
+      "params": {
+        "columns": [
+          "preciptype"
+        ],
+        "appliesTo": "SINGLE_COLUMN",
+        "value": "no precipitation"
       },
       "alwaysShowComment": false
     }
