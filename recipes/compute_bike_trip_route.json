@@ -42,7 +42,7 @@
     "main_output": {
       "items": [
         {
-          "ref": "bike_trip_route1",
+          "ref": "bike_trip_route",
           "appendMode": false
         }
       ]
