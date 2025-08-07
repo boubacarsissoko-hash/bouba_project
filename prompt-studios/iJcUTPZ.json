@@ -86,7 +86,7 @@
         },
         "promptTemplateQueriesSource": "DATASET"
       },
-      "llmId": "huggingfacelocal:test_HF:openai/gpt-oss-20b",
+      "llmId": "openai:OpenAI:gpt-4.1-nano",
       "containerSelection": {
         "containerMode": "INHERIT"
       },
