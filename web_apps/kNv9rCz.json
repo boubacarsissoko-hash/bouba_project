@@ -191,7 +191,7 @@
     "user_profile_dataset": "user_profiles",
     "sql_retrieval_connection": "managed-snowflake",
     "title_llm_id": "openai:OpenAI:gpt-4o",
-    "json_decision_llm_id": "openai:OpenAI:gpt-4o",
+    "json_decision_llm_id": "openai:OpenAI:gpt-4.1-nano",
     "image_generation_llm_id": "openai:OpenAI:dall-e-3",
     "llm_temperature": -1,
     "use_advanced_title_llm_settings": false,
@@ -205,7 +205,7 @@
     "advanced_hidden_settings": []
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:qdLRKeewSDv5FKjceCIh+ityeN51WXlj0B7wa+syhBQ1Qtm3jwf3x+ZYzfadCFPji96Rw3QEzmVmjRexO47NyEn9Dn0lI/fjkm160+UCc6e+xg+AImUe",
+  "apiKey": "e:AES:X2:JY2R47OdZgqdwaoLeiJzAsMT5YMAsNgaphUmlPER6un9u21ub1wihegRlYAn0KaMP5kO17ZQledQeMPXUugdfEg5gV0GCjzDz9XLI3hqOH7XmufmqLBx",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
