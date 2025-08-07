@@ -23,6 +23,7 @@
           },
           {
             "name": "type de velo",
+            "datasetColumnName": "Bicycle_type",
             "type": "TEXT"
           },
           {
@@ -85,7 +86,7 @@
         },
         "promptTemplateQueriesSource": "DATASET"
       },
-      "llmId": "openai:OpenAI:gpt-4o",
+      "llmId": "huggingfacelocal:test_HF:openai/gpt-oss-20b",
       "containerSelection": {
         "containerMode": "INHERIT"
       },
