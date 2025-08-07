@@ -234,11 +234,11 @@
           "d": true
         },
         {
-          "name": "stations",
+          "name": "icon",
           "d": true
         },
         {
-          "name": "icon",
+          "name": "stations",
           "d": true
         },
         {
@@ -383,7 +383,7 @@
     "exploreUIParams": {
       "autoRefresh": true
     },
-    "globalSearchQuery": "",
+    "globalSearchQuery": "B500DEA7EE2B24B4",
     "explorationFilters": [],
     "previewMode": "ALL_ROWS"
   },
