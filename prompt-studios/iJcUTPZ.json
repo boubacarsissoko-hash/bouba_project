@@ -23,7 +23,6 @@
           },
           {
             "name": "type de velo",
-            "datasetColumnName": "Bike_type",
             "type": "TEXT"
           },
           {
@@ -75,6 +74,7 @@
         "structuredPromptPrefix": "quels sont les 3 itineraires les plus utilisés ?",
         "structuredPromptExamples": [],
         "textPromptTemplateInputs": [],
+        "streamingDisabled": false,
         "guardrailsPipelineSettings": {
           "guardrails": []
         },
@@ -85,7 +85,7 @@
         },
         "promptTemplateQueriesSource": "DATASET"
       },
-      "llmId": "openai:OpenAI:gpt-4o",
+      "llmId": "huggingfacelocal:test_HF:openai/gpt-oss-20b",
       "containerSelection": {
         "containerMode": "INHERIT"
       },
