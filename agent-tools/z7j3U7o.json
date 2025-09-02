@@ -1,38 +1,45 @@
 {
-  "name": "send_message_tool",
-  "type": "DataikuReporter",
-  "params": {
-    "integration": {
-      "type": "mail-direct",
-      "configuration": {
-        "subject": "Tool report",
-        "messageSource": "TEMPLATE_FILE",
-        "templateName": "default.ftl",
-        "templateFormat": "FREEMARKER",
-        "channelId": "hmdgGY2j",
-        "sender": "boubacar.sissoko@dataiku.com",
-        "recipient": "boubacar.sissoko@dataiku.com"
-      }
+    "name": "send_message_tool",
+    "type": "DataikuReporter",
+    "params": {
+        "integration": {
+            "type": "mail-direct",
+            "configuration": {
+                "subject": "Tool report",
+                "messageSource": "TEMPLATE_FILE",
+                "templateName": "default.ftl",
+                "templateFormat": "FREEMARKER",
+                "channelId": "hmdgGY2j",
+                "sender": "boubacar.sissoko@dataiku.com",
+                "recipient": "boubacar.sissoko@dataiku.com"
+            }
+        },
+        "variables": [
+            {
+                "sourceType": "TOOL_INPUT",
+                "id": "message",
+                "toolInputDescription": "The message to send"
+            }
+        ]
+    },
+    "quickTestQuery": {
+        "input": {
+            "message": "Message to be sent here"
+        },
+        "context": {}
+    },
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "Utilise ce tool pour envoyer un message via un canal de messagerie configur\u00e9 dans Dataiku (email, Slack, Microsoft Teams, etc.).\n\nCe tool doit \u00eatre activ\u00e9 lorsque tu dois :\n- transmettre une information, un rapport ou une alerte \u00e0 un utilisateur ou \u00e0 une \u00e9quipe,\n- notifier un \u00e9v\u00e9nement important ou une anomalie d\u00e9tect\u00e9e dans les donn\u00e9es,\n- partager les r\u00e9sultats d\u2019une analyse ou d\u2019un traitement effectu\u00e9 dans un sc\u00e9nario automatis\u00e9,\n- envoyer une confirmation, un r\u00e9sum\u00e9 ou une mise \u00e0 jour bas\u00e9e sur une \u00e9tape d\u2019un pipeline.\n\nQuand tu utilises ce tool, respecte les consignes suivantes :\n1. Identifie le bon **canal** (email, Slack, Teams, etc.) en fonction du contexte ou de la configuration projet.\n2. R\u00e9dige un **message clair, synth\u00e9tique et professionnel**, adapt\u00e9 \u00e0 la plateforme de destination.\n3. Si applicable, inclue des **liens utiles** (vers un dashboard, une page Dataiku, un fichier partag\u00e9, un Google Maps link, etc.).\n4. Ne jamais envoyer de donn\u00e9es sensibles ou brutes sans v\u00e9rification de leur confidentialit\u00e9.\n5. Respecte le format du canal cible (ex. : Markdown pour Slack, HTML pour email si autoris\u00e9).\n\nExemples de cas d\u2019usage :\n- Envoi automatique d\u2019un r\u00e9sum\u00e9 quotidien des trajets \u00e0 v\u00e9lo les plus emprunt\u00e9s.\n- Notification d\u2019un pic d\u2019utilisation de v\u00e9los dans une zone sp\u00e9cifique.\n- Alerte lorsqu\u2019un jeu de donn\u00e9es est vide ou d\u00e9passe un seuil critique.\n- Message de fin de traitement pour pr\u00e9venir que le pipeline est termin\u00e9.\n\nCe tool ne doit \u00eatre utilis\u00e9 que dans le cadre d\u2019une action de communication automatis\u00e9e ou d\u00e9clench\u00e9e explicitement par une instruction.",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1747310527568
+    },
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
     }
-  },
-  "quickTestQuery": {
-    "input": {
-      "message": "Message to be sent here"
-    },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "Utilise ce tool pour envoyer un message via un canal de messagerie configuré dans Dataiku (email, Slack, Microsoft Teams, etc.).\n\nCe tool doit être activé lorsque tu dois :\n- transmettre une information, un rapport ou une alerte à un utilisateur ou à une équipe,\n- notifier un événement important ou une anomalie détectée dans les données,\n- partager les résultats d’une analyse ou d’un traitement effectué dans un scénario automatisé,\n- envoyer une confirmation, un résumé ou une mise à jour basée sur une étape d’un pipeline.\n\nQuand tu utilises ce tool, respecte les consignes suivantes :\n1. Identifie le bon **canal** (email, Slack, Teams, etc.) en fonction du contexte ou de la configuration projet.\n2. Rédige un **message clair, synthétique et professionnel**, adapté à la plateforme de destination.\n3. Si applicable, inclue des **liens utiles** (vers un dashboard, une page Dataiku, un fichier partagé, un Google Maps link, etc.).\n4. Ne jamais envoyer de données sensibles ou brutes sans vérification de leur confidentialité.\n5. Respecte le format du canal cible (ex. : Markdown pour Slack, HTML pour email si autorisé).\n\nExemples de cas d’usage :\n- Envoi automatique d’un résumé quotidien des trajets à vélo les plus empruntés.\n- Notification d’un pic d’utilisation de vélos dans une zone spécifique.\n- Alerte lorsqu’un jeu de données est vide ou dépasse un seuil critique.\n- Message de fin de traitement pour prévenir que le pipeline est terminé.\n\nCe tool ne doit être utilisé que dans le cadre d’une action de communication automatisée ou déclenchée explicitement par une instruction.",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
-    },
-    "lastModifiedOn": 1747310527568
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
 }
