@@ -20,7 +20,12 @@
     }
   ],
   "shared": [],
-  "position": {},
+  "position": {
+    "x": 2398.0,
+    "y": -1340.0,
+    "width": 656.0,
+    "height": 228.0
+  },
   "tags": [],
   "customFields": {},
   "checklists": {
