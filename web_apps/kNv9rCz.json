@@ -4,7 +4,7 @@
   "params": {
     "backendEnabled": true,
     "enableJavascriptModules": true,
-    "autoStartBackend": false,
+    "autoStartBackend": true,
     "hideJSSecurityPanel": true,
     "hideWebAppConfig": false,
     "envSelection": {
@@ -171,7 +171,7 @@
     "pptx_as_image_resize_ratio": 0.1
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:GQQEorbSS8ZU4SaS2NgVcSZbrQUMm9Ur5B8sbKzxkSRTIG23aLvNOI2ez5Z76zYAqyzuucfI/7YlMc0UPCHwYc6KA0Z34bYqn+nsKvbn99ZYbAMXE1gH",
+  "apiKey": "e:AES:X2:t4MkXu8x3dSYiOtBboNW8O8O27wpEQI2l332PtE5vnUj02xpMB9Wttgr8oJVBcL34Os2OwmzufGjHp968KS4lAtCVyYE1Gcvd1CiNF72lz2agqlXGdJr",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
