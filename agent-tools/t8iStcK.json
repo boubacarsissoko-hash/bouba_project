@@ -1,32 +1,31 @@
 {
-  "name": "usage_scoring_tool",
-  "type": "LLMMeshLLMQuery",
-  "params": {
-    "completionSettings": {
-      "stopSequences": []
+    "name": "usage_scoring_tool",
+    "type": "LLMMeshLLMQuery",
+    "params": {
+        "completionSettings": {
+            "stopSequences": []
+        },
+        "llmId": "openai:OpenAI:gpt-4o",
+        "systemPromptPrepend": "Analyse le comportement d\u2019utilisation d\u2019un v\u00e9lo pour une course sp\u00e9cifique, en tenant compte des conditions suivantes :\n- L\u2019heure et le jour du trajet\n- Le type de jour (weekend ou semaine)\n- La m\u00e9t\u00e9o au moment du d\u00e9part\n- La station de d\u00e9part\n- Le type de v\u00e9lo utilis\u00e9\n- Les habitudes historiques observ\u00e9es dans des conditions similaires\n\nRetourne un score de probabilit\u00e9 d\u2019utilisation du v\u00e9lo **entre 0 et 100**, ainsi qu\u2019une **analyse d\u00e9taill\u00e9e des facteurs influents** et une **recommandation d\u2019action op\u00e9rationnelle** (ex: ajuster la flotte, alerter, rien faire, etc.).\n\nR\u00e9ponds uniquement avec un objet `com.google.gson.JsonObject` de cette forme :\n\n```json\n{\n  \"Score_d_utilisation\": 87,\n  \"Analyse\": \"Ce score \u00e9lev\u00e9 s\u2019explique par une forte utilisation observ\u00e9e en semaine \u00e0 8h du matin, dans des conditions m\u00e9t\u00e9o s\u00e8ches et fra\u00eeches. Le point de d\u00e9part est une station \u00e0 forte affluence en heure de pointe, et le type de v\u00e9lo (\u00e9lectrique) est sur-repr\u00e9sent\u00e9 sur ce cr\u00e9neau horaire.\",\n  \"Recommandation\": \"Surveiller le taux de disponibilit\u00e9 de v\u00e9los \u00e9lectriques \u00e0 cette station pendant les heures de pointe et envisager d\u2019en augmenter le stock.\"\n}"
     },
-    "llmId": "openai:OpenAI:gpt-4o",
-    "purposeString": "Analyse le comportement d’utilisation d’un vélo pour une course spécifique, en tenant compte des conditions suivantes :\n\nL’heure et le jour du trajet\n\nLe type de jour (weekend ou semaine)\n\nLa météo au moment du départ\n\nLa station de départ\n\nLe type de vélo utilisé\n\nLes habitudes historiques observées dans des conditions similaires\n\nRetourne un score de probabilité d’utilisation du vélo entre 0 et 100, ainsi qu’une analyse détaillée des facteurs influents et une recommandation d’action opérationnelle (ex: ajuster la flotte, alerter, rien faire, etc.).\n\nRéponds uniquement avec un objet com.google.gson.JsonObject de cette forme :\n\njson\nCopier\nModifier\n{\n  \"Score_d_utilisation\": 87,\n  \"Analyse\": \"Ce score élevé s’explique par une forte utilisation observée en semaine à 8h du matin, dans des conditions météo sèches et fraîches. Le point de départ est une station à forte affluence en heure de pointe, et le type de vélo (électrique) est sur-représenté sur ce créneau horaire.\",\n  \"Recommandation\": \"Surveiller le taux de disponibilité de vélos électriques à cette station pendant les heures de pointe et envisager d’en augmenter le stock.\"\n}\nCe système prompt utilise une structure bien définie pour répondre à l’analyse de l’utilisation du vélo et s\u0027assure que les résultats sont retournés sous forme d’un objet JSON structuré, conformément aux exigences de la tâche.",
-    "systemPromptPrepend": "Analyse le comportement d’utilisation d’un vélo pour une course spécifique, en tenant compte des conditions suivantes :\n- L’heure et le jour du trajet\n- Le type de jour (weekend ou semaine)\n- La météo au moment du départ\n- La station de départ\n- Le type de vélo utilisé\n- Les habitudes historiques observées dans des conditions similaires\n\nRetourne un score de probabilité d’utilisation du vélo **entre 0 et 100**, ainsi qu’une **analyse détaillée des facteurs influents** et une **recommandation d’action opérationnelle** (ex: ajuster la flotte, alerter, rien faire, etc.).\n\nRéponds uniquement avec un objet `com.google.gson.JsonObject` de cette forme :\n\n```json\n{\n  \"Score_d_utilisation\": 87,\n  \"Analyse\": \"Ce score élevé s’explique par une forte utilisation observée en semaine à 8h du matin, dans des conditions météo sèches et fraîches. Le point de départ est une station à forte affluence en heure de pointe, et le type de vélo (électrique) est sur-représenté sur ce créneau horaire.\",\n  \"Recommandation\": \"Surveiller le taux de disponibilité de vélos électriques à cette station pendant les heures de pointe et envisager d’en augmenter le stock.\"\n}"
-  },
-  "quickTestQuery": {
-    "input": {
-      "question": "Ask your question here"
+    "quickTestQuery": {
+        "input": {
+            "question": "Ask your question here"
+        },
+        "context": {}
     },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "Ce tool évalue la probabilité d’utilisation d’un vélo sur un créneau donné en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions météo, station de départ, type de vélo, et comportements historiques similaires. Il fournit un score d’usage (0 à 100), une analyse explicative des principaux facteurs influents, ainsi qu’une recommandation concrète pour guider les décisions opérationnelles (ex : ajustement de la flotte, alerte, etc.). Ce système est conçu pour anticiper la demande et optimiser la disponibilité des vélos.",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "Analyse le comportement d\u2019utilisation d\u2019un v\u00e9lo pour une course sp\u00e9cifique, en tenant compte des conditions suivantes :\n\nL\u2019heure et le jour du trajet\n\nLe type de jour (weekend ou semaine)\n\nLa m\u00e9t\u00e9o au moment du d\u00e9part\n\nLa station de d\u00e9part\n\nLe type de v\u00e9lo utilis\u00e9\n\nLes habitudes historiques observ\u00e9es dans des conditions similaires\n\nRetourne un score de probabilit\u00e9 d\u2019utilisation du v\u00e9lo entre 0 et 100, ainsi qu\u2019une analyse d\u00e9taill\u00e9e des facteurs influents et une recommandation d\u2019action op\u00e9rationnelle (ex: ajuster la flotte, alerter, rien faire, etc.).\n\nR\u00e9ponds uniquement avec un objet com.google.gson.JsonObject de cette forme :\n\njson\nCopier\nModifier\n{\n  \"Score_d_utilisation\": 87,\n  \"Analyse\": \"Ce score \u00e9lev\u00e9 s\u2019explique par une forte utilisation observ\u00e9e en semaine \u00e0 8h du matin, dans des conditions m\u00e9t\u00e9o s\u00e8ches et fra\u00eeches. Le point de d\u00e9part est une station \u00e0 forte affluence en heure de pointe, et le type de v\u00e9lo (\u00e9lectrique) est sur-repr\u00e9sent\u00e9 sur ce cr\u00e9neau horaire.\",\n  \"Recommandation\": \"Surveiller le taux de disponibilit\u00e9 de v\u00e9los \u00e9lectriques \u00e0 cette station pendant les heures de pointe et envisager d\u2019en augmenter le stock.\"\n}\nCe syst\u00e8me prompt utilise une structure bien d\u00e9finie pour r\u00e9pondre \u00e0 l\u2019analyse de l\u2019utilisation du v\u00e9lo et s'assure que les r\u00e9sultats sont retourn\u00e9s sous forme d\u2019un objet JSON structur\u00e9, conform\u00e9ment aux exigences de la t\u00e2che.\n\nCe tool \u00e9value la probabilit\u00e9 d\u2019utilisation d\u2019un v\u00e9lo sur un cr\u00e9neau donn\u00e9 en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions m\u00e9t\u00e9o, station de d\u00e9part, type de v\u00e9lo, et comportements historiques similaires. Il fournit un score d\u2019usage (0 \u00e0 100), une analyse explicative des principaux facteurs influents, ainsi qu\u2019une recommandation concr\u00e8te pour guider les d\u00e9cisions op\u00e9rationnelles (ex : ajustement de la flotte, alerte, etc.). Ce syst\u00e8me est con\u00e7u pour anticiper la demande et optimiser la disponibilit\u00e9 des v\u00e9los.",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1751661871857
     },
-    "lastModifiedOn": 1751661871857
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    }
 }
