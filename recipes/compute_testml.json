@@ -1,0 +1,67 @@
+{
+  "type": "CustomCode_visual-snowparkml-train",
+  "neverRecomputeExistingPartitions": false,
+  "params": {
+    "customConfig": {},
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    }
+  },
+  "customMeta": {
+    "kv": {}
+  },
+  "redispatchPartitioning": false,
+  "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
+  "variables": {},
+  "dkuProperties": [],
+  "inputs": {
+    "input_dataset_name": {
+      "items": [
+        {
+          "ref": "bike_output",
+          "deps": []
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "output_train_dataset_name": {
+      "items": [
+        {
+          "ref": "testml",
+          "appendMode": false
+        }
+      ]
+    },
+    "output_test_dataset_name": {
+      "items": [
+        {
+          "ref": "gentest",
+          "appendMode": false
+        }
+      ]
+    },
+    "model_experiment_tracking_folder_name": {
+      "items": [
+        {
+          "ref": "MKj7xqoQ",
+          "appendMode": false
+        }
+      ]
+    }
+  },
+  "labels": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1760604261318
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
