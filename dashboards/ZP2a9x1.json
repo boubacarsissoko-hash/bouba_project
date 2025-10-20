@@ -993,8 +993,8 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": -1,
-              "left": -1,
+              "top": 151,
+              "left": 0,
               "width": 8,
               "height": 8
             },
