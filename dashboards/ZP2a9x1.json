@@ -35,6 +35,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -66,6 +67,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           }
         ]
@@ -127,6 +129,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -169,6 +172,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -211,6 +215,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -253,6 +258,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -295,6 +301,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -337,6 +344,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -379,6 +387,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -421,6 +430,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -463,6 +473,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -505,6 +516,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -547,6 +559,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -589,6 +602,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -631,6 +645,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -673,6 +688,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -715,6 +731,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -757,6 +774,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -799,6 +817,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -841,6 +860,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -883,6 +903,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -924,6 +945,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -965,6 +987,49 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
+            "resizeImageMode": "FIT_SIZE"
+          },
+          {
+            "tileType": "INSIGHT",
+            "box": {
+              "top": -1,
+              "left": -1,
+              "width": 8,
+              "height": 8
+            },
+            "clickAction": "DO_NOTHING",
+            "tileParams": {
+              "showXAxis": true,
+              "showYAxis": true,
+              "showLegend": false,
+              "showBrush": false,
+              "inheritLegendPlacement": true,
+              "legendPlacement": "OUTER_RIGHT",
+              "showTooltips": true,
+              "autoPlayAnimation": true,
+              "useInsightTheme": true
+            },
+            "backgroundOpacity": 1.0,
+            "backgroundColor": "#ffffff",
+            "autoLoad": true,
+            "locked": false,
+            "borderOptions": {
+              "color": "#CCCCCC",
+              "radius": 0,
+              "size": 1
+            },
+            "titleOptions": {
+              "showTitle": "YES",
+              "fontColor": "#000000",
+              "fontSize": 13
+            },
+            "insightId": "N7nX2Td",
+            "insightType": "chart",
+            "displayMode": "INSIGHT",
+            "useDashboardSpacing": true,
+            "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           }
         ]
@@ -1016,6 +1081,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           },
           {
@@ -1047,6 +1113,7 @@
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
             "tileSpacing": 8,
+            "padding": 0,
             "resizeImageMode": "FIT_SIZE"
           }
         ]
@@ -1074,6 +1141,7 @@
   "showNavigationArrows": false,
   "reloadWhenEventReceived": false,
   "tileSpacing": 8,
+  "circularNavigation": false,
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
