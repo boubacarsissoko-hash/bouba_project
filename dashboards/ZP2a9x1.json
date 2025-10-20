@@ -21,13 +21,13 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "NO",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "QAWrnud",
@@ -55,13 +55,13 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "NO",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "displayMode": "INSIGHT",
@@ -79,7 +79,7 @@
       "titleFontColor": "#444444",
       "titleFontSize": 28,
       "enableCrossFilters": true,
-      "backgroundColor": "#ffffff",
+      "backgroundColor": "#FFFFFF",
       "showFilterPanel": true,
       "filtersParams": {
         "panelPosition": "TOP"
@@ -114,14 +114,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Bike Trip route",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "0rHIK5Y",
@@ -157,14 +157,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Trip duration Classic vs electric bike",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "0CxAupF",
@@ -200,14 +200,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Density bike intineraries",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "xnV04cg",
@@ -243,14 +243,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Average of meters and minutes travelled",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "cUBgdwu",
@@ -286,14 +286,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Week usage",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "wNU5orX",
@@ -329,14 +329,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Traveled distance classic vs electric bike",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "fCHofap",
@@ -372,14 +372,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Distance by member_casual",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "RhTsifo",
@@ -415,14 +415,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Bike usage on week end \u0026 weekdays",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "KshMHlU",
@@ -458,14 +458,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Heatmaps of fastest itineraries",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "3b0fel8",
@@ -501,14 +501,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Average Bike Speed in Km/h",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "HikiCmY",
@@ -544,14 +544,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Fastest clusters",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "1Cxe27N",
@@ -587,14 +587,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Top Start Station trip usage",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "ObSr8Uy",
@@ -630,14 +630,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Top End Station Trip usage",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "IiVwgEU",
@@ -673,14 +673,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Minutes spent in a season by bike types",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "CBLvDTN",
@@ -716,14 +716,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Kilometers travelled in a season by bike types",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "MnFkXev",
@@ -759,14 +759,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Minutes spent in a year",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "3hwgCjQ",
@@ -802,14 +802,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Number of trips per month",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "CmyVas8",
@@ -845,14 +845,14 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Distribution of member types",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "gCkaoch",
@@ -888,59 +888,17 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
               "title": "Number of km per month",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "sAJIWHI",
-            "insightType": "chart",
-            "displayMode": "INSIGHT",
-            "useDashboardSpacing": true,
-            "tileSpacing": 8,
-            "padding": 0,
-            "resizeImageMode": "FIT_SIZE"
-          },
-          {
-            "tileType": "INSIGHT",
-            "box": {
-              "top": 139,
-              "left": 0,
-              "width": 33,
-              "height": 12
-            },
-            "clickAction": "DO_NOTHING",
-            "tileParams": {
-              "showXAxis": true,
-              "showYAxis": true,
-              "showLegend": false,
-              "showBrush": false,
-              "inheritLegendPlacement": true,
-              "legendPlacement": "OUTER_RIGHT",
-              "showTooltips": true,
-              "autoPlayAnimation": true,
-              "useInsightTheme": false
-            },
-            "backgroundOpacity": 1.0,
-            "backgroundColor": "#ffffff",
-            "autoLoad": true,
-            "locked": false,
-            "borderOptions": {
-              "color": "#D9D9D9",
-              "radius": 0,
-              "size": 1
-            },
-            "titleOptions": {
-              "showTitle": "YES",
-              "fontColor": "#000",
-              "fontSize": 13
-            },
-            "insightId": "WtCQD8b",
             "insightType": "chart",
             "displayMode": "INSIGHT",
             "useDashboardSpacing": true,
@@ -993,10 +951,10 @@
           {
             "tileType": "INSIGHT",
             "box": {
-              "top": 151,
+              "top": 139,
               "left": 0,
-              "width": 8,
-              "height": 8
+              "width": 33,
+              "height": 11
             },
             "clickAction": "DO_NOTHING",
             "tileParams": {
@@ -1038,10 +996,10 @@
       "show": true,
       "showTitle": true,
       "titleAlign": "CENTER",
-      "titleFontColor": "#f7f7f7",
+      "titleFontColor": "#444444",
       "titleFontSize": 28,
       "enableCrossFilters": true,
-      "backgroundColor": "#752d2d",
+      "backgroundColor": "#FFFFFF",
       "showFilterPanel": true,
       "filtersParams": {
         "panelPosition": "TOP",
@@ -1067,13 +1025,13 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "3G01TUf",
@@ -1099,13 +1057,13 @@
             "autoLoad": true,
             "locked": false,
             "borderOptions": {
-              "color": "#D9D9D9",
+              "color": "#CCCCCC",
               "radius": 0,
               "size": 1
             },
             "titleOptions": {
               "showTitle": "YES",
-              "fontColor": "#000",
+              "fontColor": "#000000",
               "fontSize": 13
             },
             "insightId": "NlvUWJ1",
@@ -1125,7 +1083,7 @@
       "titleFontColor": "#444444",
       "titleFontSize": 28,
       "enableCrossFilters": true,
-      "backgroundColor": "#ffffff",
+      "backgroundColor": "#FFFFFF",
       "showFilterPanel": true,
       "filtersParams": {
         "panelPosition": "TOP",
@@ -1136,6 +1094,130 @@
   "owner": "boubacar.sissoko@dataiku.com",
   "listed": true,
   "name": "Biking in NYC",
+  "theme": {
+    "id": "__dku_pastel1__",
+    "name": "Pastel",
+    "colors": [
+      "#EC6547",
+      "#FDC665",
+      "#95C37B",
+      "#75C2CC",
+      "#694A82",
+      "#538BC8",
+      "#65B890",
+      "#A874A0"
+    ],
+    "themePalettes": {
+      "discrete": {
+        "id": "default_theme",
+        "name": "Theme default",
+        "category": "BUILT_IN",
+        "colors": [
+          "#EC6547",
+          "#FDC665",
+          "#95C37B",
+          "#75C2CC",
+          "#694A82",
+          "#538BC8",
+          "#65B890",
+          "#A874A0"
+        ],
+        "sample": [
+          "#EC6547",
+          "#FDC665",
+          "#95C37B",
+          "#75C2CC",
+          "#694A82"
+        ],
+        "isCustom": false,
+        "createPairs": false
+      },
+      "continuous": [
+        {
+          "id": "default_theme",
+          "name": "Theme default",
+          "category": "BUILT_IN",
+          "colors": [
+            "#F1DDD9",
+            "#EC6547"
+          ],
+          "isCustom": false,
+          "createPairs": false
+        },
+        {
+          "id": "default_theme_rev",
+          "name": "Theme default (rev)",
+          "category": "BUILT_IN",
+          "colors": [
+            "#EC6547",
+            "#F1DDD9"
+          ],
+          "sample": [
+            "#EC6547",
+            "#F1DDD9"
+          ],
+          "isCustom": false,
+          "createPairs": false
+        }
+      ],
+      "diverging": {
+        "id": "default_theme",
+        "name": "Theme default",
+        "category": "BUILT_IN",
+        "colors": [
+          "#EC6547",
+          "#FFFFFF",
+          "#FDC665"
+        ],
+        "isCustom": false,
+        "createPairs": false
+      }
+    },
+    "palettes": {
+      "discrete": "default_theme",
+      "continuous": "default_theme",
+      "diverging": "default_theme"
+    },
+    "generalFormatting": {
+      "fontSize": 11,
+      "fontColor": "#333333",
+      "hasBackground": false,
+      "fontFamily": "SourceSansPro"
+    },
+    "pageTitleFormatting": {
+      "fontSize": 28,
+      "fontColor": "#444444",
+      "hasBackground": false
+    },
+    "tileTitleFormatting": {
+      "fontSize": 13,
+      "fontColor": "#000000",
+      "hasBackground": false
+    },
+    "chartTitleFormatting": {
+      "fontSize": 15,
+      "fontColor": "#333333",
+      "hasBackground": false
+    },
+    "legendFormatting": {
+      "fontSize": 11,
+      "fontColor": "#333333",
+      "hasBackground": false
+    },
+    "pageTitleAlignment": "CENTER",
+    "backgroundColor": "#FFFFFF",
+    "tileSpacing": 8,
+    "tileFormatting": {
+      "borderOptions": {
+        "color": "#CCCCCC",
+        "radius": 0,
+        "size": 1
+      },
+      "backgroundOpacity": 1.0
+    },
+    "isCustomized": false,
+    "isBuiltIn": true
+  },
   "showGrid": false,
   "columnNumber": 36,
   "showNavigationArrows": false,
