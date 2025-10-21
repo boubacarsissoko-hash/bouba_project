@@ -150,7 +150,7 @@
       "zonesGraphConnectZones": true,
       "zonesGraphForJobs": true,
       "respectTraversalOrder": false,
-      "zonesManualPositioning": true
+      "zonesManualPositioning": false
     },
     "gitCommitMode": "AUTO",
     "disableAutomaticTriggers": false,
