@@ -63,6 +63,38 @@
           "type": "CONTINUOUS"
         },
         "id": "06qgjKa"
+      },
+      {
+        "type": "stl_decomposition",
+        "params": {
+          "seasonal": 7,
+          "decompositionType": "ADDITIVE",
+          "robust": true,
+          "seasonalDeg": "CONSTANT",
+          "trendDeg": "CONSTANT",
+          "lowPassDeg": "CONSTANT",
+          "seasonalJump": 1,
+          "trendJump": 1,
+          "lowPassJump": 1,
+          "showSummary": true
+        },
+        "showCompactChart": false,
+        "selectedSeries": [
+          "OBSERVED",
+          "TREND",
+          "SEASONALITY",
+          "RESIDUALS"
+        ],
+        "seriesColumn": {
+          "name": "precip",
+          "type": "CONTINUOUS"
+        },
+        "timeColumn": {
+          "name": "datetime_parsed_formatted",
+          "type": "CATEGORICAL"
+        },
+        "seriesIdentifiers": [],
+        "id": "GEj696J"
       }
     ],
     "id": "jffGWKZ"
