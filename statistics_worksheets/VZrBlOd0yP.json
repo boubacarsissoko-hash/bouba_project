@@ -59,7 +59,7 @@
           "type": "CONTINUOUS"
         },
         "zColumn": {
-          "name": "tempmin",
+          "name": "feelslike",
           "type": "CONTINUOUS"
         },
         "id": "06qgjKa"
