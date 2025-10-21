@@ -55,11 +55,11 @@
           "type": "CONTINUOUS"
         },
         "yColumn": {
-          "name": "tempmax",
+          "name": "precip",
           "type": "CONTINUOUS"
         },
         "zColumn": {
-          "name": "feelslike",
+          "name": "windspeed",
           "type": "CONTINUOUS"
         },
         "id": "06qgjKa"
