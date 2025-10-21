@@ -78,7 +78,7 @@
           "lowPassJump": 1,
           "showSummary": true
         },
-        "showCompactChart": true,
+        "showCompactChart": false,
         "selectedSeries": [
           "OBSERVED",
           "TREND",
