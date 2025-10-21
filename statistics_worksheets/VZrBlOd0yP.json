@@ -81,6 +81,56 @@
         },
         "seriesIdentifiers": [],
         "id": "84rF9Pt"
+      },
+      {
+        "type": "stl_decomposition",
+        "params": {
+          "seasonal": 7,
+          "decompositionType": "ADDITIVE",
+          "robust": true,
+          "seasonalDeg": "CONSTANT",
+          "trendDeg": "CONSTANT",
+          "lowPassDeg": "CONSTANT",
+          "seasonalJump": 1,
+          "trendJump": 1,
+          "lowPassJump": 1,
+          "showSummary": true
+        },
+        "showCompactChart": true,
+        "selectedSeries": [
+          "OBSERVED",
+          "TREND",
+          "SEASONALITY",
+          "RESIDUALS"
+        ],
+        "seriesColumn": {
+          "name": "temp",
+          "type": "CONTINUOUS"
+        },
+        "timeColumn": {
+          "name": "datetime_parsed_formatted",
+          "type": "CATEGORICAL"
+        },
+        "seriesIdentifiers": [],
+        "resamplerSettings": {
+          "nUnits": 1,
+          "timeUnit": "DAY",
+          "interpolationMethod": "LINEAR",
+          "interpolationConstantValue": 0.0,
+          "extrapolationMethod": "NO_EXTRAPOLATION",
+          "extrapolationConstantValue": 0.0,
+          "startDateMode": "AUTO",
+          "customStartDate": "",
+          "endDateMode": "AUTO",
+          "customEndDate": "",
+          "timeUnitEndOfWeek": "SUNDAY",
+          "timeUnitEndOfQuarter": "MAR_JUN_SEP_DEC",
+          "timeUnitEndOfHalfYear": "JUN_DEC",
+          "timeUnitEndOfYear": "DECEMBER",
+          "timeUnitMonthlyAlignment": 31,
+          "duplicateTimestampsHandlingMethod": "FAIL_IF_CONFLICTING"
+        },
+        "id": "XqNMmoy"
       }
     ],
     "id": "jffGWKZ"
