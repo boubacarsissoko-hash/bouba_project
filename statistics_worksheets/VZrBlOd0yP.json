@@ -13,7 +13,7 @@
         "enabled": false,
         "rules": []
       },
-      "samplingMethod": "HEAD_SEQUENTIAL",
+      "samplingMethod": "RANDOM_FIXED_RATIO",
       "maxRecords": 100000,
       "targetRatio": 0.02,
       "ascending": false,
@@ -22,7 +22,7 @@
       "seed": 1337
     },
     "autoRefreshSample": true,
-    "refreshTrigger": 0,
+    "refreshTrigger": 1,
     "containerSelection": {
       "containerMode": "INHERIT"
     }
@@ -31,7 +31,22 @@
     "type": "worksheet_root",
     "confidenceLevel": 0.95,
     "showConfidenceInterval": false,
-    "cards": [],
+    "cards": [
+      {
+        "type": "mann_kendall_test",
+        "confidenceLevel": 0.95,
+        "seriesColumn": {
+          "name": "precip",
+          "type": "CONTINUOUS"
+        },
+        "timeColumn": {
+          "name": "datetime_parsed_formatted",
+          "type": "CATEGORICAL"
+        },
+        "seriesIdentifiers": [],
+        "id": "tuuzDjc"
+      }
+    ],
     "id": "jffGWKZ"
   },
   "name": "Worksheet",
