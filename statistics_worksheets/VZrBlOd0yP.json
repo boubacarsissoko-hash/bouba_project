@@ -65,24 +65,6 @@
         "id": "06qgjKa"
       },
       {
-        "type": "acf_plot",
-        "confidenceLevel": 0.95,
-        "showSummary": true,
-        "isPartial": false,
-        "adjusted": false,
-        "pacfMethod": "LEVINSON_DURBIN",
-        "seriesColumn": {
-          "name": "temp",
-          "type": "CONTINUOUS"
-        },
-        "timeColumn": {
-          "name": "datetime_parsed_formatted",
-          "type": "CATEGORICAL"
-        },
-        "seriesIdentifiers": [],
-        "id": "84rF9Pt"
-      },
-      {
         "type": "stl_decomposition",
         "params": {
           "seasonal": 7,
@@ -104,7 +86,7 @@
           "RESIDUALS"
         ],
         "seriesColumn": {
-          "name": "temp",
+          "name": "humidity",
           "type": "CONTINUOUS"
         },
         "timeColumn": {
@@ -131,6 +113,24 @@
           "duplicateTimestampsHandlingMethod": "FAIL_IF_CONFLICTING"
         },
         "id": "XqNMmoy"
+      },
+      {
+        "type": "acf_plot",
+        "confidenceLevel": 0.95,
+        "showSummary": true,
+        "isPartial": false,
+        "adjusted": false,
+        "pacfMethod": "LEVINSON_DURBIN",
+        "seriesColumn": {
+          "name": "temp",
+          "type": "CONTINUOUS"
+        },
+        "timeColumn": {
+          "name": "datetime_parsed_formatted",
+          "type": "CATEGORICAL"
+        },
+        "seriesIdentifiers": [],
+        "id": "84rF9Pt"
       }
     ],
     "id": "jffGWKZ"
