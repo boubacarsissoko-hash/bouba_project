@@ -51,7 +51,7 @@
         "symbolSize": 4,
         "maxNumberOfPoints": 100000,
         "xColumn": {
-          "name": "tempmin",
+          "name": "temp",
           "type": "CONTINUOUS"
         },
         "yColumn": {
@@ -59,7 +59,7 @@
           "type": "CONTINUOUS"
         },
         "zColumn": {
-          "name": "temp",
+          "name": "tempmin",
           "type": "CONTINUOUS"
         },
         "id": "06qgjKa"
