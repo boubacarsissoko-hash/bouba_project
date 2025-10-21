@@ -45,6 +45,24 @@
         },
         "seriesIdentifiers": [],
         "id": "tuuzDjc"
+      },
+      {
+        "type": "scatter_plot_3d",
+        "symbolSize": 4,
+        "maxNumberOfPoints": 100000,
+        "xColumn": {
+          "name": "tempmin",
+          "type": "CONTINUOUS"
+        },
+        "yColumn": {
+          "name": "tempmax",
+          "type": "CONTINUOUS"
+        },
+        "zColumn": {
+          "name": "temp",
+          "type": "CONTINUOUS"
+        },
+        "id": "06qgjKa"
       }
     ],
     "id": "jffGWKZ"
