@@ -14,7 +14,7 @@
         "bike_trip_route_prepared_scored_clustered"
       ],
       "connection": "managed-snowflake",
-      "llmId": "openai:OpenAI:gpt-5-nano",
+      "llmId": "openai:OpenAI:gpt-5",
       "additionalInformation": "Use this tool to answers questions related to the bike_trip_route_prepared_scored_clustered dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
     },
     "containerExecSelection": {
@@ -30,7 +30,13 @@
     },
     "context": {}
   },
-  "dkuProperties": [],
+  "dkuProperties": [
+    {
+      "name": "",
+      "value": "",
+      "secret": false
+    }
+  ],
   "additionalDescriptionForLLM": "si possible ajoute un lien vers google maps avec le trajet quand tu sors des trajets",
   "creationTag": {
     "versionNumber": 0,
