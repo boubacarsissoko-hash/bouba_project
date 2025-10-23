@@ -1,0 +1,29 @@
+{
+  "name": "Text2sql",
+  "type": "InlinePython",
+  "params": {
+    "containerExecSelection": {
+      "containerMode": "INHERIT"
+    },
+    "codeEnvSelection": {
+      "envMode": "INHERIT"
+    }
+  },
+  "quickTestQuery": {
+    "input": {},
+    "context": {}
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1761247049262
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
