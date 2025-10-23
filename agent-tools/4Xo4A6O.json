@@ -13,7 +13,7 @@
     "useCodeEnvPythonAsCommand": true,
     "command": "uvx",
     "args": [
-      "https://github.com/nickclyde/duckduckgo-mcp-server.git"
+      "duckduckgo-mcp-server-main/duckduckgo-mcp-server-main/src/duckduckgo_mcp_server/server.py"
     ],
     "env": [],
     "subtoolsEnabledByDefault": true,
