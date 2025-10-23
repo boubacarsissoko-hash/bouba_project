@@ -3,10 +3,10 @@
   "type": "InlinePython",
   "params": {
     "containerExecSelection": {
-      "containerMode": "INHERIT"
+      "containerMode": "NONE"
     },
     "codeEnvSelection": {
-      "envMode": "INHERIT"
+      "envMode": "USE_BUILTIN_MODE"
     }
   },
   "quickTestQuery": {
