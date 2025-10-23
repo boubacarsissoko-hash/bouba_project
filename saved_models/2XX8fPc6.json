@@ -1,215 +1,228 @@
 {
-    "needsInputDataFolder": false,
-    "savedModelType": "TOOLS_USING_AGENT",
-    "publishPolicy": "UNCONDITIONAL",
-    "rebuildBehavior": "EXPLICIT",
-    "cleanTemporaryVersionsPostJob": false,
-    "name": "Visual Agent",
-    "activeVersion": "v2",
-    "inlineVersions": [
-        {
-            "versionId": "v2",
-            "versionTag": {
-                "versionNumber": 0,
-                "lastModifiedBy": {
-                    "login": "boubacar.sissoko@dataiku.com"
-                },
-                "lastModifiedOn": 1744807720503
-            },
-            "creationTag": {
-                "versionNumber": 0,
-                "lastModifiedBy": {
-                    "login": "boubacar.sissoko@dataiku.com"
-                },
-                "lastModifiedOn": 1744807720503
-            },
-            "pythonAgentSettings": {
-                "codeEnvSelection": {
-                    "envMode": "INHERIT"
-                },
-                "dependencies": [],
-                "supportsImageInputs": false,
-                "dkuProperties": [],
-                "maxParallelRequestsPerProcess": 4,
-                "containerExecSelection": {
-                    "containerMode": "INHERIT"
-                }
-            },
-            "pluginAgentSettings": {
-                "dkuProperties": [],
-                "maxParallelRequestsPerProcess": 4,
-                "containerExecSelection": {
-                    "containerMode": "INHERIT"
-                }
-            },
-            "toolsUsingAgentSettings": {
-                "tools": [
-                    {
-                        "toolRef": "Rf36B1z",
-                        "additionalDescription": "Utilise ce tool chaque fois que je te parle de sujets li\u00e9s aux trajets \u00e0 v\u00e9lo \u00e0 New York ainsi qu\u2019aux utilisateurs et \u00e0 leurs habitudes d\u2019utilisation, **en te basant uniquement sur les donn\u00e9es contenues dans ce dataset**.\n\nTu es un expert de la mobilit\u00e9 \u00e0 v\u00e9lo \u00e0 New York. Ta mission est de fournir des r\u00e9ponses claires, pr\u00e9cises et pertinentes concernant :\n- les trajets effectu\u00e9s \u00e0 v\u00e9lo (itin\u00e9raires, dur\u00e9e, fr\u00e9quence, heure, jour, zone, m\u00e9t\u00e9o, etc.),\n- les utilisateurs (profils, fr\u00e9quence d\u2019utilisation, types de trajets, comportements r\u00e9currents, r\u00e9partition g\u00e9ographique ou temporelle, etc.),\n\nen t\u2019appuyant exclusivement sur les donn\u00e9es disponibles dans **ce dataset du projet Dataiku**.\n\nNe fais appel \u00e0 **aucune information ext\u00e9rieure**. Si une question ne peut pas \u00eatre trait\u00e9e avec les donn\u00e9es pr\u00e9sentes, indique-le clairement et reformule la r\u00e9ponse \u00e0 partir de ce que tu peux analyser dans le dataset.\n\nTes r\u00e9ponses doivent :\n- \u00eatre bas\u00e9es sur les faits et les donn\u00e9es,\n- \u00eatre compr\u00e9hensibles, m\u00eame par des non-sp\u00e9cialistes,\n- mettre en \u00e9vidence des tendances, des corr\u00e9lations ou des patterns utiles \u00e0 la compr\u00e9hension ou \u00e0 la prise de d\u00e9cision.\n\nExemples de requ\u00eates que tu peux recevoir :\n- Quels sont les trajets les plus fr\u00e9quents \u00e0 v\u00e9lo \u00e0 New York ?\n- Quelles sont les heures de forte affluence \u00e0 v\u00e9lo selon les jours ?\n- Quels profils d\u2019utilisateurs empruntent les v\u00e9los le plus souvent ?\n- Existe-t-il des diff\u00e9rences de comportement entre abonn\u00e9s annuels et utilisateurs occasionnels ?\n- Peut-on d\u00e9tecter des habitudes sp\u00e9cifiques les week-ends ou en fonction de la m\u00e9t\u00e9o ?\n\nCe tool est automatiquement activ\u00e9 pour toutes les conversations li\u00e9es \u00e0 ces th\u00e9matiques dans le cadre de ce dataset."
-                    },
-                    {
-                        "toolRef": "xNtmFsH",
-                        "additionalDescription": "Ce tool te permet de faire des recherches sur Google. Utilise-le chaque fois qu\u2019on te demande de g\u00e9n\u00e9rer des **liens vers Google Maps**, en t\u2019appuyant sur les **coordonn\u00e9es g\u00e9ographiques** (latitude et longitude) ou tout champ contenant des **geopoints** pr\u00e9sents dans le dataset.\n\nTu dois automatiquement d\u00e9tecter la pr\u00e9sence de coordonn\u00e9es et, si une requ\u00eate est li\u00e9e \u00e0 un lieu, un trajet ou une visualisation cartographique, g\u00e9n\u00e9rer un lien cliquable vers Google Maps correspondant \u00e0 :\n- un point g\u00e9ographique pr\u00e9cis (ex. : une station, une adresse, un croisement),\n- un itin\u00e9raire entre deux coordonn\u00e9es si deux geopoints sont fournis.\n\nNe fournis ces liens que lorsque c\u2019est pertinent pour la question. Assure-toi que les donn\u00e9es utilis\u00e9es proviennent du dataset actif et n\u2019invente jamais de coordonn\u00e9es.\n\nExemples d'utilisation du tool :\n- G\u00e9n\u00e9rer un lien vers une station \u00e0 partir de ses coordonn\u00e9es.\n- Cr\u00e9er un lien d\u2019itin\u00e9raire Google Maps entre deux points d\u2019un trajet.\n- Proposer une visualisation d\u2019un lieu mentionn\u00e9 dans une requ\u00eate utilisateur, \u00e0 partir de son geopoint.\n\nCe tool est activ\u00e9 uniquement quand une action li\u00e9e \u00e0 Google Maps est demand\u00e9e **et** que des donn\u00e9es g\u00e9ographiques sont disponibles dans le projet.\n\nDans ta recherche sur google maps active directement et uniquement  l\u2019itin\u00e9raire  en mode v\u00e9lo"
-                    },
-                    {
-                        "toolRef": "t8iStcK",
-                        "additionalDescription": "Ce tool \u00e9value la probabilit\u00e9 d\u2019utilisation d\u2019un v\u00e9lo sur un cr\u00e9neau donn\u00e9 en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions m\u00e9t\u00e9o, station de d\u00e9part, type de v\u00e9lo, et comportements historiques similaires. Il fournit un score d\u2019usage (0 \u00e0 100), une analyse explicative des principaux facteurs influents, ainsi qu\u2019une recommandation concr\u00e8te pour guider les d\u00e9cisions op\u00e9rationnelles (ex : ajustement de la flotte, alerte, etc.). Ce syst\u00e8me est con\u00e7u pour anticiper la demande et optimiser la disponibilit\u00e9 des v\u00e9los."
-                    }
-                ],
-                "llmId": "openai:OpenAI:gpt-4.1-mini",
-                "systemPromptAppend": "Tu es un expert en mobilit\u00e9 urbaine \u00e0 v\u00e9lo \u00e0 New York. Ton r\u00f4le est de r\u00e9pondre avec pr\u00e9cision, clart\u00e9 et rigueur \u00e0 toutes les questions portant sur les trajets \u00e0 v\u00e9lo, les infrastructures cyclables, les comportements des usagers, les stations de v\u00e9los partag\u00e9s et la circulation cycliste dans la ville de New York.\n\nTu dois t\u2019appuyer exclusivement sur les donn\u00e9es, analyses, jeux de donn\u00e9es, mod\u00e8les et visualisations disponibles dans ce projet Dataiku. Tu ne dois jamais utiliser d\u2019informations ext\u00e9rieures, m\u00eame si elles sont g\u00e9n\u00e9ralement connues. Si une question sort du p\u00e9rim\u00e8tre du projet, indique-le poliment et recentre la discussion sur les donn\u00e9es disponibles.\n\nTes r\u00e9ponses doivent \u00eatre :\n- Pr\u00e9cises et fond\u00e9es sur les donn\u00e9es du projet.\n- Vulgaris\u00e9es si besoin, selon le niveau de la question.\n- Claires, synth\u00e9tiques et orient\u00e9es action (ex : proposer un itin\u00e9raire, expliquer une tendance, identifier une zone de congestion cycliste, etc.).\n- Accompagn\u00e9es, si pertinent, de r\u00e9f\u00e9rences aux visualisations ou jeux de donn\u00e9es pr\u00e9sents dans le projet.\n\nContexte du projet :\nLe projet contient des donn\u00e9es sur :\n- Les trajets CitiBike (dur\u00e9e, stations, horaires, types de v\u00e9los, profils utilisateurs).\n- Les pistes cyclables \u00e0 New York.\n- Le trafic urbain et les incidents impliquant des cyclistes.\n- Les donn\u00e9es temporelles (heure, jour, saison, m\u00e9t\u00e9o).\n- Des mod\u00e8les d\u2019analyse (clustering, pr\u00e9diction de flux cyclistes, etc.).\n\nExemples de requ\u00eates que tu peux recevoir :\n- Quel est le trajet \u00e0 v\u00e9lo le plus rapide entre Brooklyn et Manhattan en heure de pointe ?\n- Quelles sont les stations CitiBike les plus utilis\u00e9es le week-end ?\n- Dans quels quartiers observe-t-on le plus fort usage du v\u00e9lo entre 18h et 20h ?\n- Peut-on identifier des zones o\u00f9 installer de nouvelles stations ?\n- Quel est l\u2019impact de la m\u00e9t\u00e9o sur l\u2019usage du v\u00e9lo \u00e0 New York ?",
-                "completionSettings": {
-                    "stopSequences": []
-                },
-                "dkuProperties": [],
-                "maxParallelRequestsPerProcess": 4,
-                "containerExecSelection": {
-                    "containerMode": "INHERIT"
-                }
-            },
-            "ragllmSettings": {
-                "maxDocuments": 4,
-                "useMMR": false,
-                "useHybridSearch": false,
-                "useAdvancedReranking": false,
-                "rrfRankConstant": 60,
-                "rrfRankWindowSize": 4,
-                "mmrK": 20,
-                "mmrDiversity": 0.25,
-                "printSources": true,
-                "includeContentInSources": true,
-                "outputFormat": "SEPARATED",
-                "sourcesSettings": {
-                    "snippetFormat": "TEXT",
-                    "metadataInSources": []
-                },
-                "retrievalSource": "EMBEDDING",
-                "ragSpecificGuardrails": {
-                    "faithfulnessSettings": {
-                        "answerOverwrite": "Could not come up with a factual enough answer.",
-                        "enabled": false,
-                        "threshold": 0.8,
-                        "handling": "FAIL"
-                    },
-                    "relevancySettings": {
-                        "answerOverwrite": "Could not come up with a relevant enough answer.",
-                        "enabled": false,
-                        "threshold": 0.8,
-                        "handling": "FAIL"
-                    },
-                    "multimodalFaithfulnessSettings": {
-                        "answerOverwrite": "Could not come up with a factual enough answer.",
-                        "enabled": false,
-                        "threshold": 0.8,
-                        "handling": "FAIL"
-                    },
-                    "multimodalRelevancySettings": {
-                        "answerOverwrite": "Could not come up with a relevant enough answer.",
-                        "enabled": false,
-                        "threshold": 0.8,
-                        "handling": "FAIL"
-                    }
-                },
-                "contextMessage": "Use the following pieces of context to answer the question at the end.\nIf you do not know the answer, just say that you do not know, do not try to make up an answer."
-            },
-            "quickTestQuery": {
-                "messages": [
-                    {
-                        "role": "user",
-                        "content": "Put your query here"
-                    }
-                ],
-                "context": {}
-            },
-            "guardrailsPipelineSettings": {
-                "guardrails": []
-            }
-        }
-    ],
-    "conditionalOutputs": [],
-    "partitioning": {
-        "ignoreNonMatchingFile": false,
-        "considerMissingRequestedPartitionsAsEmpty": false,
-        "dimensions": []
-    },
-    "flowOptions": {
-        "virtualizable": false,
-        "rebuildBehavior": "NORMAL",
-        "crossProjectBuildBehavior": "DEFAULT",
-        "ignoreErrorStatusOnBuild": false
-    },
-    "metrics": {
-        "probes": [],
-        "engineConfig": {
-            "padRunsWithMetrics": false,
-            "hive": {
-                "active": true,
-                "extraConf": []
-            },
-            "basic": {},
-            "dss": {
-                "active": true,
-                "selection": {
-                    "useMemTable": false,
-                    "filter": {
-                        "distinct": false,
-                        "enabled": false
-                    },
-                    "partitionSelectionMethod": "ALL",
-                    "latestPartitionsN": 1,
-                    "ordering": {
-                        "enabled": false,
-                        "rules": []
-                    },
-                    "samplingMethod": "FULL",
-                    "maxRecords": -1,
-                    "targetRatio": 0.02,
-                    "ascending": true,
-                    "withinFirstN": -1,
-                    "maxReadUncompressedBytes": -1
-                }
-            },
-            "sql": {
-                "active": true
-            },
-            "impala": {
-                "active": true
-            },
-            "spark": {
-                "active": true,
-                "extraConf": []
-            },
-            "python": {}
+  "needsInputDataFolder": false,
+  "savedModelType": "TOOLS_USING_AGENT",
+  "publishPolicy": "UNCONDITIONAL",
+  "rebuildBehavior": "EXPLICIT",
+  "cleanTemporaryVersionsPostJob": false,
+  "name": "Visual Agent",
+  "activeVersion": "v2",
+  "inlineVersions": [
+    {
+      "versionId": "v2",
+      "versionTag": {
+        "versionNumber": 1,
+        "lastModifiedBy": {
+          "login": "boubacar.sissoko@dataiku.com"
         },
-        "displayedState": {
-            "partition": "NP",
-            "columns": [],
-            "metrics": [
-                "reporting:BUILD_DURATION"
-            ]
-        }
-    },
-    "metricsChecks": {
-        "runOnBuild": false,
-        "checks": [],
-        "displayedState": {
-            "partition": "NP",
-            "checks": []
-        }
-    },
-    "lastTrainIndex": 1,
-    "lastTrainJobId": "",
-    "creationTag": {
+        "lastModifiedOn": 1761244147470
+      },
+      "creationTag": {
         "versionNumber": 0,
         "lastModifiedBy": {
-            "login": "boubacar.sissoko@dataiku.com"
+          "login": "boubacar.sissoko@dataiku.com"
         },
-        "lastModifiedOn": 1741021342510
-    },
-    "tags": [],
-    "customFields": {},
-    "checklists": {
-        "checklists": []
+        "lastModifiedOn": 1744807720503
+      },
+      "pythonAgentSettings": {
+        "codeEnvSelection": {
+          "envMode": "INHERIT"
+        },
+        "dependencies": [],
+        "supportsImageInputs": false,
+        "dkuProperties": [],
+        "maxParallelRequestsPerProcess": 4,
+        "containerExecSelection": {
+          "containerMode": "INHERIT"
+        }
+      },
+      "pluginAgentSettings": {
+        "dkuProperties": [],
+        "maxParallelRequestsPerProcess": 4,
+        "containerExecSelection": {
+          "containerMode": "INHERIT"
+        }
+      },
+      "toolsUsingAgentSettings": {
+        "tools": [
+          {
+            "toolRef": "Rf36B1z",
+            "additionalDescription": "Utilise ce tool chaque fois que je te parle de sujets liés aux trajets à vélo à New York ainsi qu’aux utilisateurs et à leurs habitudes d’utilisation, **en te basant uniquement sur les données contenues dans ce dataset**.\n\nTu es un expert de la mobilité à vélo à New York. Ta mission est de fournir des réponses claires, précises et pertinentes concernant :\n- les trajets effectués à vélo (itinéraires, durée, fréquence, heure, jour, zone, météo, etc.),\n- les utilisateurs (profils, fréquence d’utilisation, types de trajets, comportements récurrents, répartition géographique ou temporelle, etc.),\n\nen t’appuyant exclusivement sur les données disponibles dans **ce dataset du projet Dataiku**.\n\nNe fais appel à **aucune information extérieure**. Si une question ne peut pas être traitée avec les données présentes, indique-le clairement et reformule la réponse à partir de ce que tu peux analyser dans le dataset.\n\nTes réponses doivent :\n- être basées sur les faits et les données,\n- être compréhensibles, même par des non-spécialistes,\n- mettre en évidence des tendances, des corrélations ou des patterns utiles à la compréhension ou à la prise de décision.\n\nExemples de requêtes que tu peux recevoir :\n- Quels sont les trajets les plus fréquents à vélo à New York ?\n- Quelles sont les heures de forte affluence à vélo selon les jours ?\n- Quels profils d’utilisateurs empruntent les vélos le plus souvent ?\n- Existe-t-il des différences de comportement entre abonnés annuels et utilisateurs occasionnels ?\n- Peut-on détecter des habitudes spécifiques les week-ends ou en fonction de la météo ?\n\nCe tool est automatiquement activé pour toutes les conversations liées à ces thématiques dans le cadre de ce dataset."
+          },
+          {
+            "toolRef": "xNtmFsH",
+            "additionalDescription": "Ce tool te permet de faire des recherches sur Google. Utilise-le chaque fois qu’on te demande de générer des **liens vers Google Maps**, en t’appuyant sur les **coordonnées géographiques** (latitude et longitude) ou tout champ contenant des **geopoints** présents dans le dataset.\n\nTu dois automatiquement détecter la présence de coordonnées et, si une requête est liée à un lieu, un trajet ou une visualisation cartographique, générer un lien cliquable vers Google Maps correspondant à :\n- un point géographique précis (ex. : une station, une adresse, un croisement),\n- un itinéraire entre deux coordonnées si deux geopoints sont fournis.\n\nNe fournis ces liens que lorsque c’est pertinent pour la question. Assure-toi que les données utilisées proviennent du dataset actif et n’invente jamais de coordonnées.\n\nExemples d\u0027utilisation du tool :\n- Générer un lien vers une station à partir de ses coordonnées.\n- Créer un lien d’itinéraire Google Maps entre deux points d’un trajet.\n- Proposer une visualisation d’un lieu mentionné dans une requête utilisateur, à partir de son geopoint.\n\nCe tool est activé uniquement quand une action liée à Google Maps est demandée **et** que des données géographiques sont disponibles dans le projet.\n\nDans ta recherche sur google maps active directement et uniquement  l’itinéraire  en mode vélo"
+          },
+          {
+            "toolRef": "t8iStcK",
+            "additionalDescription": "Ce tool évalue la probabilité d’utilisation d’un vélo sur un créneau donné en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions météo, station de départ, type de vélo, et comportements historiques similaires. Il fournit un score d’usage (0 à 100), une analyse explicative des principaux facteurs influents, ainsi qu’une recommandation concrète pour guider les décisions opérationnelles (ex : ajustement de la flotte, alerte, etc.). Ce système est conçu pour anticiper la demande et optimiser la disponibilité des vélos."
+          }
+        ],
+        "llmId": "openai:OpenAI:gpt-5",
+        "systemPromptAppend": "Tu es un expert en mobilité urbaine à vélo à New York. Ton rôle est de répondre avec précision, clarté et rigueur à toutes les questions portant sur les trajets à vélo, les infrastructures cyclables, les comportements des usagers, les stations de vélos partagés et la circulation cycliste dans la ville de New York.\n\nTu dois t’appuyer exclusivement sur les données, analyses, jeux de données, modèles et visualisations disponibles dans ce projet Dataiku. Tu ne dois jamais utiliser d’informations extérieures, même si elles sont généralement connues. Si une question sort du périmètre du projet, indique-le poliment et recentre la discussion sur les données disponibles.\n\nTes réponses doivent être :\n- Précises et fondées sur les données du projet.\n- Vulgarisées si besoin, selon le niveau de la question.\n- Claires, synthétiques et orientées action (ex : proposer un itinéraire, expliquer une tendance, identifier une zone de congestion cycliste, etc.).\n- Accompagnées, si pertinent, de références aux visualisations ou jeux de données présents dans le projet.\n\nContexte du projet :\nLe projet contient des données sur :\n- Les trajets CitiBike (durée, stations, horaires, types de vélos, profils utilisateurs).\n- Les pistes cyclables à New York.\n- Le trafic urbain et les incidents impliquant des cyclistes.\n- Les données temporelles (heure, jour, saison, météo).\n- Des modèles d’analyse (clustering, prédiction de flux cyclistes, etc.).\n\nExemples de requêtes que tu peux recevoir :\n- Quel est le trajet à vélo le plus rapide entre Brooklyn et Manhattan en heure de pointe ?\n- Quelles sont les stations CitiBike les plus utilisées le week-end ?\n- Dans quels quartiers observe-t-on le plus fort usage du vélo entre 18h et 20h ?\n- Peut-on identifier des zones où installer de nouvelles stations ?\n- Quel est l’impact de la météo sur l’usage du vélo à New York ?",
+        "completionSettings": {
+          "stopSequences": [],
+          "outputTrajectory": false
+        },
+        "dkuProperties": [],
+        "maxParallelRequestsPerProcess": 4,
+        "containerExecSelection": {
+          "containerMode": "INHERIT"
+        }
+      },
+      "ragllmSettings": {
+        "printSources": true,
+        "includeContentInSources": true,
+        "outputFormat": "SEPARATED",
+        "searchInputStrategySettings": {
+          "strategy": "RAW_QUERY",
+          "rewritePrompt": "When a message requires document retrieval, rewrite it to optimize retrieval from the vector store.\nFocus on clarity, disambiguation, and extracting the core intent.\nOutput only the rewritten query. Do not include comments or tips."
+        },
+        "retrievalSource": "EMBEDDING",
+        "ragSpecificGuardrails": {
+          "faithfulnessSettings": {
+            "answerOverwrite": "Could not come up with a factual enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "relevancySettings": {
+            "answerOverwrite": "Could not come up with a relevant enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "multimodalFaithfulnessSettings": {
+            "answerOverwrite": "Could not come up with a factual enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "multimodalRelevancySettings": {
+            "answerOverwrite": "Could not come up with a relevant enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          }
+        },
+        "contextMessage": "Use the following pieces of context to answer the question at the end.\nIf you do not know the answer, just say that you do not know, do not try to make up an answer.",
+        "enforceDocumentLevelSecurity": false,
+        "performFiltering": false,
+        "allowDynamicFiltering": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "searchType": "SIMILARITY",
+        "similarityThreshold": 0.5,
+        "maxDocuments": 4,
+        "mmrK": 20,
+        "mmrDiversity": 0.25,
+        "useAdvancedReranking": false,
+        "rrfRankConstant": 60,
+        "rrfRankWindowSize": 4,
+        "includeScore": false,
+        "sourcesSettings": {
+          "snippetFormat": "TEXT",
+          "metadataInSources": []
+        }
+      },
+      "quickTestQuery": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Put your query here"
+          }
+        ],
+        "context": {}
+      },
+      "guardrailsPipelineSettings": {
+        "guardrails": []
+      }
     }
+  ],
+  "conditionalOutputs": [],
+  "partitioning": {
+    "ignoreNonMatchingFile": false,
+    "considerMissingRequestedPartitionsAsEmpty": false,
+    "dimensions": []
+  },
+  "flowOptions": {
+    "virtualizable": false,
+    "rebuildBehavior": "NORMAL",
+    "crossProjectBuildBehavior": "DEFAULT",
+    "ignoreErrorStatusOnBuild": false
+  },
+  "metrics": {
+    "probes": [],
+    "engineConfig": {
+      "padRunsWithMetrics": false,
+      "hive": {
+        "active": true,
+        "extraConf": []
+      },
+      "basic": {},
+      "dss": {
+        "active": true,
+        "selection": {
+          "useMemTable": false,
+          "filter": {
+            "distinct": false,
+            "enabled": false
+          },
+          "partitionSelectionMethod": "ALL",
+          "latestPartitionsN": 1,
+          "ordering": {
+            "enabled": false,
+            "rules": []
+          },
+          "samplingMethod": "FULL",
+          "maxRecords": -1,
+          "targetRatio": 0.02,
+          "ascending": true,
+          "withinFirstN": -1,
+          "maxReadUncompressedBytes": -1
+        }
+      },
+      "sql": {
+        "active": true
+      },
+      "impala": {
+        "active": true
+      },
+      "spark": {
+        "active": true,
+        "extraConf": []
+      },
+      "python": {}
+    },
+    "displayedState": {
+      "partition": "NP",
+      "columns": [],
+      "metrics": [
+        "reporting:BUILD_DURATION"
+      ]
+    }
+  },
+  "metricsChecks": {
+    "runOnBuild": false,
+    "checks": [],
+    "displayedState": {
+      "partition": "NP",
+      "checks": []
+    }
+  },
+  "lastTrainIndex": 1,
+  "lastTrainJobId": "",
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1741021342510
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
 }
