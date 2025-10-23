@@ -62,10 +62,10 @@
         "enable_stories": true,
         "tool_agent_display_name": "Managed Agent",
         "agent_example_queries": [
-          "🚴‍♀️ Quelles sont les stations CitiBike les plus utilisées en semaine et le week-end ?\u0026nbsp;",
-          "\u0026nbsp;🌦️ Quel est l’impact de la météo sur l’usage du vélo à New York ?\u0026nbsp;\u003cbr\u003e",
-          "⚠️ Peut-on identifier des zones où le risque d’incident cycliste est plus élevé ?",
-          "? 🗺️ Quels sont les trajets à vélo les plus fréquents entre Brooklyn et Manhattan ?\u0026nbsp;"
+          "Quelles sont les stations CitiBike les plus utilisées en semaine et le week-end ?\u0026nbsp;",
+          "\u0026nbsp;Quel est l’impact de la météo sur l’usage du vélo à New York ?\u0026nbsp;\u003cbr\u003e",
+          "Peut-on identifier des zones où le risque d’incident cycliste est plus élevé ?",
+          "Quels sont les trajets à vélo les plus fréquents entre Brooklyn et Manhattan ?\u0026nbsp;"
         ],
         "stories_workspace": "MARKETINGCAMPAIGN"
       },
@@ -126,7 +126,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:8Yosz0K7yDclgbhnKrbK70Fscs6kgEP+ef9ovUIfvLlrUFRUwR5/5IsQIPY8ptMq3lbQUcaZAvhgZ6Se6a2D3/FkMWpG5LkPN6wS3+2TIQzqJu43AO5R",
+  "apiKey": "e:AES:X2:guk7EkF1RSi7C/ok2bXcaej8q0hHANxK2MC9ZZwv0m9o4FsCs/oyw7cmsWxH9dUF+1BWnBrNH49c7ua20lVuTXF2WTjXMhPuagD0cBV+36A0t64HJF5X",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
