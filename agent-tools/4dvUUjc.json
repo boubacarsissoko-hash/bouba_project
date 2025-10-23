@@ -26,6 +26,7 @@
     "context": {}
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "si possible ajoute un lien vers google maps avec le trajet quand tu sors des trajets",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
