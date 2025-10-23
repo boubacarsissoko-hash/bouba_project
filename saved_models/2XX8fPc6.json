@@ -10,11 +10,11 @@
     {
       "versionId": "v2",
       "versionTag": {
-        "versionNumber": 3,
+        "versionNumber": 4,
         "lastModifiedBy": {
           "login": "boubacar.sissoko@dataiku.com"
         },
-        "lastModifiedOn": 1761247655682
+        "lastModifiedOn": 1761248094463
       },
       "creationTag": {
         "versionNumber": 0,
@@ -59,6 +59,9 @@
           {
             "toolRef": "yUZicMq",
             "additionalDescription": ""
+          },
+          {
+            "toolRef": "z7j3U7o"
           }
         ],
         "llmId": "openai:OpenAI:gpt-5",
