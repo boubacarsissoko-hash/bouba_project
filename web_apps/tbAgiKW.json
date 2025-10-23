@@ -68,7 +68,8 @@
         "agent_system_instructions": "",
         "tool_agent_description": "Act as a bike advisor specialized in Paris and its surroundings. Help me choose a good bike based on my needs (budget, riding style, distance, terrain, comfort). Recommend reliable bike shops in Paris, good accessories, and local repair services. Also suggest cycling routes, day trips, and weekend getaways around Paris — from urban rides to countryside trails — including practical info like difficulty, distance, and nearby attractions.",
         "enable_stories": false,
-        "agent_example_queries": []
+        "agent_example_queries": [],
+        "tool_agent_display_name": "MCP Agent"
       }
     ],
     "augmented_llms_configurations": [],
@@ -113,7 +114,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:YF+lIBh2t8N9p3Og2T1r7Z7G+vEWC3K5cqnjzLychjoY/4sCJ1gboW7rpnl2SvyhY2tDruH6FHCFK1GcN845t3SWDbMFAuHUVsRFXPi2KUjasZX7PIP5",
+  "apiKey": "e:AES:X2:vpGUACDEqOhKXMczxK6D5rYFH8zNf7i47miobiGa4NbXUlszSqHyfhTFk/JdG1k5QIP7GjxueQ54dZGKxiDZOx5iSX/WyFTYieR0fQEbcMJ9RWKaHFmy",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
