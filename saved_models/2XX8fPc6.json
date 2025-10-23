@@ -10,11 +10,11 @@
     {
       "versionId": "v2",
       "versionTag": {
-        "versionNumber": 4,
+        "versionNumber": 5,
         "lastModifiedBy": {
           "login": "boubacar.sissoko@dataiku.com"
         },
-        "lastModifiedOn": 1761248094463
+        "lastModifiedOn": 1761252419952
       },
       "creationTag": {
         "versionNumber": 0,
@@ -57,11 +57,10 @@
             "additionalDescription": "Ce tool évalue la probabilité d’utilisation d’un vélo sur un créneau donné en croisant plusieurs dimensions contextuelles : moment du trajet, type de jour, conditions météo, station de départ, type de vélo, et comportements historiques similaires. Il fournit un score d’usage (0 à 100), une analyse explicative des principaux facteurs influents, ainsi qu’une recommandation concrète pour guider les décisions opérationnelles (ex : ajustement de la flotte, alerte, etc.). Ce système est conçu pour anticiper la demande et optimiser la disponibilité des vélos."
           },
           {
-            "toolRef": "yUZicMq",
-            "additionalDescription": ""
+            "toolRef": "z7j3U7o"
           },
           {
-            "toolRef": "z7j3U7o"
+            "toolRef": "4dvUUjc"
           }
         ],
         "llmId": "openai:OpenAI:gpt-5",
