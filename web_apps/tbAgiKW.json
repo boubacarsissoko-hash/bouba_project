@@ -50,7 +50,7 @@
   "config": {
     "LLMs": [
       {
-        "llm_id": "openai:OpenAI:gpt-5"
+        "llm_id": "openai:OpenAI:gpt-4.1"
       }
     ],
     "number_of_documents_to_retrieve": 10,
@@ -124,12 +124,12 @@
     ],
     "agents_folder": "SANDBOX",
     "embedding_llm": "openai:OpenAI:text-embedding-3-large",
-    "default_llm_id": "openai:OpenAI:gpt-5",
+    "default_llm_id": "openai:OpenAI:gpt-4.1",
     "default_fs_connection": "dataiku-managed-storage",
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:1s470rU8K0PuZPN17Au7wxWeMyUSueEkAwCkBc3+N/rrbVj1PR/8IpUCxRfqOrrTlCvKRf3OtMUvVGPV+14ar37fBPio1Gsmveel8OcqJuXTQO2RquyI",
+  "apiKey": "e:AES:X2:GUUefibYHE9dBDHqiPIGiR3Uhi50YgjCS5Uug+VD18NnIrbA4wZv4s7t5uwTq7pe5Ugv/1SDG82kRJcc7e64oARXpgWczt0E8GeB41fM6fqOVhaFenL1",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
