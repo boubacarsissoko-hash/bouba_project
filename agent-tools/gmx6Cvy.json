@@ -10,7 +10,9 @@
       "sample_values_from_data_cardinality_cutoff": 30,
       "include_column_names_in_descriptor": true,
       "include_column_descriptions_in_descriptor": true,
-      "datasets": [],
+      "datasets": [
+        "bike_trip_route_prepared_scored_clustered"
+      ],
       "connection": "managed-snowflake",
       "llmId": "openai:OpenAI:o4-mini"
     },
