@@ -1,0 +1,27 @@
+{
+  "name": "Text2sql",
+  "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
+  "params": {
+    "config": {},
+    "containerExecSelection": {
+      "containerMode": "INHERIT"
+    }
+  },
+  "quickTestQuery": {
+    "input": {},
+    "context": {}
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1761245680712
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
