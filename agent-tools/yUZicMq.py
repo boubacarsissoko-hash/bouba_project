@@ -10,7 +10,7 @@ class Text2SQLBikeTripsTool(BaseAgentTool):
         self.dataset = dataiku.Dataset(self.dataset_name)
 
         # LLM à utiliser (configuré dans DSS)
-        self.llm_id = "openai:OpenAI:gpt-4o"
+        self.llm_id = "openai:OpenAI:gpt5"
 
         # Obtenir le schéma des colonnes du dataset
         self.schema = [col["name"] for col in self.dataset.read_schema()]
