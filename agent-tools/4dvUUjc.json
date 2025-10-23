@@ -2,7 +2,21 @@
   "name": "Text2sql 1",
   "type": "Custom_agent_tool_sql-question-answering-tool_sql-question-answering",
   "params": {
-    "config": {},
+    "config": {
+      "hard_sql_limit": 200,
+      "return_value_mode": "AUTO",
+      "max_records_for_artifact": -1,
+      "sample_values_strategy": "NONE",
+      "sample_values_from_data_cardinality_cutoff": 30,
+      "include_column_names_in_descriptor": true,
+      "include_column_descriptions_in_descriptor": true,
+      "datasets": [
+        "bike_trip_route_prepared_scored_clustered"
+      ],
+      "connection": "managed-snowflake",
+      "llmId": "openai:OpenAI:gpt-5",
+      "additionalInformation": "Use this tool to answers questions related to the bike_trip_route_prepared_scored_clustered dataset by generating the right SQL to answer the question and returning the result of the SQL query in plain English."
+    },
     "containerExecSelection": {
       "containerMode": "INHERIT"
     }
