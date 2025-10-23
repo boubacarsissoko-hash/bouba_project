@@ -1,0 +1,16 @@
+{
+  "typeBadges": {
+    "LLM": [
+      "RECIPE:compute_bike_trip_route_prepared_joined_v2_generated",
+      "RECIPE:evaluate_Conversation_History_Data",
+      "WEB_APP:kNv9rCz"
+    ],
+    "AGENT": [
+      "SAVED_MODEL:2XX8fPc6",
+      "WEB_APP:EkobpLI"
+    ],
+    "ML": [
+      "SAVED_MODEL:9k3FgqA4"
+    ]
+  }
+}
