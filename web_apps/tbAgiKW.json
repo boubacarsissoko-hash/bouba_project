@@ -75,9 +75,9 @@
         "tool_agent_description": "Act as a bike advisor specialized in Paris and its surroundings. Help me choose a good bike based on my needs (budget, riding style, distance, terrain, comfort). Recommend reliable bike shops in Paris, good accessories, and local repair services. Also suggest cycling routes, day trips, and weekend getaways around Paris — from urban rides to countryside trails — including practical info like difficulty, distance, and nearby attractions.",
         "enable_stories": true,
         "agent_example_queries": [
-          "🚲 Quel type de vélo me recommandes-tu pour circuler tous les jours à Paris, avec un budget d’environ 800 € ?\u0026nbsp;",
-          "🧭 Peux-tu me suggérer une belle balade à vélo d’une journée autour de Paris, accessible depuis le RER ? \u0026nbsp;?",
-          "🌳 Quels itinéraires conseilles-tu pour une sortie à vélo tranquille le week-end, loin de la circulation ?\u003cbr\u003e",
+          "Quel type de vélo me recommandes-tu pour circuler tous les jours à Paris, avec un budget d’environ 800 € ?\u0026nbsp;",
+          "Peux-tu me suggérer une belle balade à vélo d’une journée autour de Paris, accessible depuis le RER ? \u0026nbsp;?",
+          "Quels itinéraires conseilles-tu pour une sortie à vélo tranquille le week-end, loin de la circulation ?\u003cbr\u003e",
           "🛠️ Quels sont les meilleurs ateliers ou magasins de vélos fiables à Paris pour entretenir mon vélo ?"
         ],
         "tool_agent_display_name": "MCP Agent",
@@ -126,7 +126,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:guk7EkF1RSi7C/ok2bXcaej8q0hHANxK2MC9ZZwv0m9o4FsCs/oyw7cmsWxH9dUF+1BWnBrNH49c7ua20lVuTXF2WTjXMhPuagD0cBV+36A0t64HJF5X",
+  "apiKey": "e:AES:X2:BnjATYpP2UmR2omCvKXyqZW3AsGDsOSyEm0och/SJajue0weqXoCrvm4nRsr5tYFPkcFf+JhSMH5x+w9Ss5dOm02S1eKX55hqaJaXHZ+7q0b1TFGDkv7",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
