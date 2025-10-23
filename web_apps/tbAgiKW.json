@@ -65,8 +65,8 @@
       },
       {
         "agent_id": "BIKE:agent:6ITpxE7L",
-        "agent_system_instructions": "Act as a bike advisor specialized in Paris and its surroundings. Help me choose a good bike based on my needs (budget, riding style, distance, terrain, comfort). Recommend reliable bike shops in Paris, good accessories, and local repair services. Also suggest cycling routes, day trips, and weekend getaways around Paris — from urban rides to countryside trails — including practical info like difficulty, distance, and nearby attractions.",
-        "tool_agent_description": "",
+        "agent_system_instructions": "",
+        "tool_agent_description": "Act as a bike advisor specialized in Paris and its surroundings. Help me choose a good bike based on my needs (budget, riding style, distance, terrain, comfort). Recommend reliable bike shops in Paris, good accessories, and local repair services. Also suggest cycling routes, day trips, and weekend getaways around Paris — from urban rides to countryside trails — including practical info like difficulty, distance, and nearby attractions.",
         "enable_stories": false,
         "agent_example_queries": []
       }
@@ -102,7 +102,9 @@
       "z7j3U7o",
       "t8iStcK",
       "aGjTecJ",
-      "Rf36B1z"
+      "Rf36B1z",
+      "4Xo4A6O",
+      "jmzaQkI"
     ],
     "agents_folder": "SANDBOX",
     "embedding_llm": "openai:OpenAI:text-embedding-3-large",
@@ -111,7 +113,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:uS6SWOhIm0m20hzBVfBISj4HoyGu98RBngxxl1L9/MqnENGLlAcXefemoW1LihyzVFgO8/4TzqJ8oVFgdI2BjVbiSnaLlvK4lojCQx4zv/OS92PtvSht",
+  "apiKey": "e:AES:X2:YF+lIBh2t8N9p3Og2T1r7Z7G+vEWC3K5cqnjzLychjoY/4sCJ1gboW7rpnl2SvyhY2tDruH6FHCFK1GcN845t3SWDbMFAuHUVsRFXPi2KUjasZX7PIP5",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
