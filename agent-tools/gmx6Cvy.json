@@ -15,7 +15,7 @@
       "llmId": "openai:OpenAI:o4-mini"
     },
     "containerExecSelection": {
-      "containerMode": "INHERIT"
+      "containerMode": "NONE"
     }
   },
   "quickTestQuery": {
