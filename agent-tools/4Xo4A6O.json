@@ -10,7 +10,10 @@
       "containerConf": "CPU-L-1-cpu-8Gb-Ram"
     },
     "useCodeEnvPythonAsCommand": false,
-    "args": [],
+    "command": "uvx",
+    "args": [
+      "https://github.com/nickclyde/duckduckgo-mcp-server.git"
+    ],
     "env": [],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
@@ -21,6 +24,7 @@
     "subtoolName": "name of the subtool to use, must be enabled"
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "find info or links on the internet",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
