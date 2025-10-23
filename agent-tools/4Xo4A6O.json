@@ -10,7 +10,7 @@
       "containerMode": "NONE",
       "containerConf": "CPU-L-1-cpu-8Gb-Ram"
     },
-    "useCodeEnvPythonAsCommand": false,
+    "useCodeEnvPythonAsCommand": true,
     "command": "uvx",
     "args": [
       "https://github.com/nickclyde/duckduckgo-mcp-server.git"
