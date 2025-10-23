@@ -86,7 +86,7 @@
     ],
     "augmented_llms_configurations": [],
     "enable_agents_as_tools": true,
-    "visualization_generation_mode": "AUTO",
+    "visualization_generation_mode": "ON_DEMAND",
     "max_artifacts_size_mb": 2,
     "enable_quick_agents": true,
     "enable_prompt_library": true,
@@ -130,7 +130,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:7gkG6j03NlfTNeLX7oTkvy2wdhU88b/OS2oyJpSm6T3uIzqcpKCtXZzy9wUwp+IczE95P+RDLS3DAeGzNt42CQ1zYxqG/0cUUJLKs5WtaamprBYCTZQX",
+  "apiKey": "e:AES:X2:4QjjfCRMIjgU9U1dC16ji58wtrGhx1HuwI3fmDJfB7gfFq3pIXiMqdhCKcbfbYqPIPVmQoJcwo7zbkT+xecOnIdbIL7t8/+sIcyFrp8TRsEkXHmj6dfx",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
