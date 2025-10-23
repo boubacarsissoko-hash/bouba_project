@@ -7,7 +7,7 @@
       "envName": "py-313-MCP"
     },
     "containerExecSelection": {
-      "containerMode": "NONE",
+      "containerMode": "EXPLICIT_CONTAINER",
       "containerConf": "CPU-L-1-cpu-8Gb-Ram"
     },
     "useCodeEnvPythonAsCommand": true,
