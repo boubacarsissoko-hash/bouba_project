@@ -10,11 +10,11 @@
     {
       "versionId": "v1",
       "versionTag": {
-        "versionNumber": 0,
+        "versionNumber": 1,
         "lastModifiedBy": {
           "login": "boubacar.sissoko@dataiku.com"
         },
-        "lastModifiedOn": 1761235862009
+        "lastModifiedOn": 1761235862212
       },
       "creationTag": {
         "versionNumber": 0,
@@ -110,6 +110,15 @@
           "snippetFormat": "TEXT",
           "metadataInSources": []
         }
+      },
+      "quickTestQuery": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Put your query here"
+          }
+        ],
+        "context": {}
       },
       "guardrailsPipelineSettings": {
         "guardrails": []
