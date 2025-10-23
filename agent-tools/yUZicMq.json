@@ -6,7 +6,8 @@
       "containerMode": "NONE"
     },
     "codeEnvSelection": {
-      "envMode": "USE_BUILTIN_MODE"
+      "envMode": "EXPLICIT_ENV",
+      "envName": "LLM_Agents_Summer"
     }
   },
   "quickTestQuery": {
