@@ -9,8 +9,17 @@
       "containerMode": "INHERIT"
     },
     "useCodeEnvPythonAsCommand": false,
-    "args": [],
-    "env": [],
+    "command": "npx",
+    "args": [
+      "google-maps-mcp-server"
+    ],
+    "env": [
+      {
+        "name": "GOOGLE_MAPS_API_KEY",
+        "value": "AIzaSyA5NfI8UKUf98WjPIAhqJp3xagL8gJ9JXI",
+        "secret": false
+      }
+    ],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
   },
@@ -20,6 +29,7 @@
     "subtoolName": "name of the subtool to use, must be enabled"
   },
   "dkuProperties": [],
+  "additionalDescriptionForLLM": "A bike advisor specializing in purchasing quality bikes and planning cycling trips around Paris. Provides recommendations and trip ideas tailored to cyclists of all levels.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
