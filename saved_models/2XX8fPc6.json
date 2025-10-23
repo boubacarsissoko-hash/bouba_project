@@ -10,11 +10,11 @@
     {
       "versionId": "v2",
       "versionTag": {
-        "versionNumber": 5,
+        "versionNumber": 6,
         "lastModifiedBy": {
           "login": "boubacar.sissoko@dataiku.com"
         },
-        "lastModifiedOn": 1761252419952
+        "lastModifiedOn": 1761253355758
       },
       "creationTag": {
         "versionNumber": 0,
@@ -60,7 +60,8 @@
             "toolRef": "z7j3U7o"
           },
           {
-            "toolRef": "4dvUUjc"
+            "toolRef": "4dvUUjc",
+            "additionalDescription": "si possible ajoute un lien vers google maps avec le trajet quand tu sors des trajets"
           }
         ],
         "llmId": "openai:OpenAI:gpt-5",
