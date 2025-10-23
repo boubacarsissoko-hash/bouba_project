@@ -95,9 +95,12 @@
     "logLevel": "INFO",
     "homepage_examples": [
       {
-        "homepage_example_label": "",
+        "homepage_example_label": "Agents",
         "homepage_example_query": "",
-        "selected_agents": []
+        "selected_agents": [
+          "BIKE:agent:2XX8fPc6",
+          "BIKE:agent:6ITpxE7L"
+        ]
       }
     ],
     "globalSystemPrompt": "",
@@ -126,7 +129,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:gyqXejM8j/uwuZ/ckslOcOq6aJNh0WTlCvDF8QTtInxuR84JDKmXH1NLwQg0veDIaz5JvDFIYDBYye71bb0/UozW63/HcfIvtzPyv6KLW5YIg0g23SKG",
+  "apiKey": "e:AES:X2:9MdPylShet2q2dlmWGks1uMEmctwzvDmm5HMNvybWY0QqtbU7sU45UFUT1EydHCtyBe+SXNB2cDx5PzDj2s9Z8qlC3e3k2Sg2ecahbYtzMo+3+oXCYNg",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
