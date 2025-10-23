@@ -1,0 +1,35 @@
+{
+  "name": "DuckduckgoMCP",
+  "type": "GenericStdioMCPClient",
+  "params": {
+    "codeEnvSelection": {
+      "envMode": "INHERIT"
+    },
+    "containerExecSelection": {
+      "containerMode": "INHERIT"
+    },
+    "useCodeEnvPythonAsCommand": false,
+    "args": [],
+    "env": [],
+    "subtoolsEnabledByDefault": true,
+    "subtoolsStateOverride": {}
+  },
+  "quickTestQuery": {
+    "input": {},
+    "context": {},
+    "subtoolName": "name of the subtool to use, must be enabled"
+  },
+  "dkuProperties": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1761232925254
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
