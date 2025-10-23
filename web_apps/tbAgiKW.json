@@ -121,7 +121,8 @@
       "Rf36B1z",
       "4Xo4A6O",
       "jmzaQkI",
-      "yUZicMq"
+      "yUZicMq",
+      "4dvUUjc"
     ],
     "agents_folder": "SANDBOX",
     "embedding_llm": "openai:OpenAI:text-embedding-3-large",
@@ -130,7 +131,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:4QjjfCRMIjgU9U1dC16ji58wtrGhx1HuwI3fmDJfB7gfFq3pIXiMqdhCKcbfbYqPIPVmQoJcwo7zbkT+xecOnIdbIL7t8/+sIcyFrp8TRsEkXHmj6dfx",
+  "apiKey": "e:AES:X2:DN/8k968Yw2/fJyl98EtnEyd45IEvHFIV//Y7mMs46fTK3MtroVFxuv3oZb5MqcUatbaZWYQA3M2HV52I5JdcTqCGBaPzChdWc3WZFXzj89zl4RAoJ6H",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
