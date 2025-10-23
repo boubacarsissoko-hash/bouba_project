@@ -3,7 +3,7 @@
   "type": "GenericStdioMCPClient",
   "params": {
     "codeEnvSelection": {
-      "envMode": "EXPLICIT_ENV",
+      "envMode": "USE_BUILTIN_MODE",
       "envName": "py-313-MCP"
     },
     "containerExecSelection": {
