@@ -10,7 +10,7 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "command": "uvx",
+    "command": "uv",
     "args": [
       "--directory",
       "/\u003cabsolute-path\u003e/weather-mcp-server/src/resources",
