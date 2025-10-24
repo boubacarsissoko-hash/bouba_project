@@ -10,18 +10,11 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "command": "npx",
+    "command": "node",
     "args": [
-      "-m",
-      "mcp_weather_server"
+      "/absolute/path/to/mcp-weather/dist/index.js"
     ],
-    "env": [
-      {
-        "name": "VOTRE_VARIABLE_API_KEY",
-        "value": "d1203e701d598e443663016db13dbe21",
-        "secret": false
-      }
-    ],
+    "env": [],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
   },
