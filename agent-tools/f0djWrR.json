@@ -9,7 +9,7 @@
     "containerExecSelection": {
       "containerMode": "NONE"
     },
-    "useCodeEnvPythonAsCommand": false,
+    "useCodeEnvPythonAsCommand": true,
     "command": "py",
     "args": [
       "-3.13",
