@@ -3,10 +3,11 @@
   "type": "GenericStdioMCPClient",
   "params": {
     "codeEnvSelection": {
-      "envMode": "INHERIT"
+      "envMode": "EXPLICIT_ENV",
+      "envName": "py-313-MCP"
     },
     "containerExecSelection": {
-      "containerMode": "INHERIT"
+      "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
     "command": "python",
