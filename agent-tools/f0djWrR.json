@@ -20,9 +20,12 @@
     "subtoolsStateOverride": {}
   },
   "quickTestQuery": {
-    "input": {},
-    "context": {},
-    "subtoolName": "name of the subtool to use, must be enabled"
+    "subtoolName": "get-forecast",
+    "input": {
+      "latitude": "(required) (number) Latitude of the location",
+      "longitude": "(required) (number) Longitude of the location"
+    },
+    "context": {}
   },
   "dkuProperties": [],
   "creationTag": {
