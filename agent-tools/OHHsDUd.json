@@ -10,7 +10,7 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "command": "node",
+    "command": "npx",
     "args": [
       "/absolute/path/to/mcp-weather/dist/index.js"
     ],
