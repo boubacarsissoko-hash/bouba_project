@@ -10,12 +10,17 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "command": "npx",
+    "command": "python",
     "args": [
-      "-3.13",
-      "C:\\Path\\To\\Your\\Weather-MCP-ClaudeDesktop\\main.py"
+      "${dip.projectHome}/lib/weather_mcp/main.py"
     ],
-    "env": [],
+    "env": [
+      {
+        "name": "VOTRE_CLE_API_METEO",
+        "value": "VOTRE_CLE_SECRETE_ICI",
+        "secret": false
+      }
+    ],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
   },
