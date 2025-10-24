@@ -10,8 +10,18 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "args": [],
-    "env": [],
+    "command": "python",
+    "args": [
+      "-m",
+      "mcp_weather_server"
+    ],
+    "env": [
+      {
+        "name": "VOTRE_VARIABLE_API_KEY",
+        "value": "d1203e701d598e443663016db13dbe21",
+        "secret": false
+      }
+    ],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
   },
