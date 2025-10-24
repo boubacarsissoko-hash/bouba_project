@@ -12,12 +12,12 @@
     "useCodeEnvPythonAsCommand": false,
     "command": "npx",
     "args": [
-      "${dip.projectHome}/lib/weather_mcp/main.py"
+      "/full_path/weather_mcp_server.py"
     ],
     "env": [
       {
-        "name": "VOTRE_CLE_API_METEO",
-        "value": "VOTRE_CLE_SECRETE_ICI",
+        "name": "OPENWEATHER_API_KEY",
+        "value": "your_openweathermap_key_here",
         "secret": false
       }
     ],
