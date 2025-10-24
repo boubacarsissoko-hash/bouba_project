@@ -10,7 +10,7 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "command": "python",
+    "command": "npx",
     "args": [
       "-m",
       "mcp_weather_server"
