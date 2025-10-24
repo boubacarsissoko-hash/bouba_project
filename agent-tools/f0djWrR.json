@@ -12,15 +12,10 @@
     "useCodeEnvPythonAsCommand": false,
     "command": "npx",
     "args": [
-      "${dip.projectHome}/lib/weather_mcp/weather_mcp_server.py"
+      "-y",
+      "@h1deya/mcp-server-weather"
     ],
-    "env": [
-      {
-        "name": "OPENWEATHER_API_KEY",
-        "value": "your_openweathermap_key_here",
-        "secret": false
-      }
-    ],
+    "env": [],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
   },
