@@ -9,8 +9,18 @@
       "containerMode": "INHERIT"
     },
     "useCodeEnvPythonAsCommand": false,
-    "args": [],
-    "env": [],
+    "command": "python",
+    "args": [
+      "-m",
+      "mcp_weather_server"
+    ],
+    "env": [
+      {
+        "name": "VOTRE_VARIABLE_API_KEY",
+        "value": "VOTRE_CLE_API_METEO_ICI",
+        "secret": false
+      }
+    ],
     "subtoolsEnabledByDefault": true,
     "subtoolsStateOverride": {}
   },
