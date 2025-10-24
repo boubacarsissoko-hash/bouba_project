@@ -10,9 +10,9 @@
       "containerMode": "NONE"
     },
     "useCodeEnvPythonAsCommand": false,
-    "command": "npx",
+    "command": "python",
     "args": [
-      "/full_path/weather_mcp_server.py"
+      "${dip.projectHome}/lib/weather_mcp/weather_mcp_server.py"
     ],
     "env": [
       {
