@@ -5,7 +5,126 @@
   "rebuildBehavior": "EXPLICIT",
   "cleanTemporaryVersionsPostJob": false,
   "name": "code",
-  "inlineVersions": [],
+  "activeVersion": "v1",
+  "inlineVersions": [
+    {
+      "versionId": "v1",
+      "versionTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+          "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1762179672969
+      },
+      "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+          "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1762179672969
+      },
+      "pythonAgentSettings": {
+        "codeEnvSelection": {
+          "envMode": "INHERIT"
+        },
+        "dependencies": [],
+        "supportsImageInputs": false,
+        "dkuProperties": [],
+        "maxParallelRequestsPerProcess": 4,
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        }
+      },
+      "pluginAgentSettings": {
+        "dkuProperties": [],
+        "maxParallelRequestsPerProcess": 4,
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        }
+      },
+      "toolsUsingAgentSettings": {
+        "tools": [],
+        "completionSettings": {
+          "stopSequences": [],
+          "outputTrajectory": false
+        },
+        "dkuProperties": [],
+        "maxParallelRequestsPerProcess": 4,
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        }
+      },
+      "ragllmSettings": {
+        "printSources": true,
+        "includeContentInSources": true,
+        "outputFormat": "SEPARATED",
+        "searchInputStrategySettings": {
+          "strategy": "RAW_QUERY",
+          "rewritePrompt": "When a message requires document retrieval, rewrite it to optimize retrieval from the vector store.\nFocus on clarity, disambiguation, and extracting the core intent.\nOutput only the rewritten query. Do not include comments or tips."
+        },
+        "retrievalSource": "EMBEDDING",
+        "ragSpecificGuardrails": {
+          "faithfulnessSettings": {
+            "answerOverwrite": "Could not come up with a factual enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "relevancySettings": {
+            "answerOverwrite": "Could not come up with a relevant enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "multimodalFaithfulnessSettings": {
+            "answerOverwrite": "Could not come up with a factual enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "multimodalRelevancySettings": {
+            "answerOverwrite": "Could not come up with a relevant enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          }
+        },
+        "contextMessage": "Use the following pieces of context to answer the question at the end.\nIf you do not know the answer, just say that you do not know, do not try to make up an answer.",
+        "enforceDocumentLevelSecurity": false,
+        "performFiltering": false,
+        "allowDynamicFiltering": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "searchType": "SIMILARITY",
+        "similarityThreshold": 0.5,
+        "maxDocuments": 4,
+        "mmrK": 20,
+        "mmrDiversity": 0.25,
+        "useAdvancedReranking": false,
+        "rrfRankConstant": 60,
+        "rrfRankWindowSize": 4,
+        "includeScore": false,
+        "sourcesSettings": {
+          "snippetFormat": "TEXT",
+          "metadataInSources": []
+        }
+      },
+      "quickTestQuery": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Put your query here"
+          }
+        ],
+        "context": {}
+      },
+      "guardrailsPipelineSettings": {
+        "guardrails": []
+      }
+    }
+  ],
   "conditionalOutputs": [],
   "partitioning": {
     "ignoreNonMatchingFile": false,
