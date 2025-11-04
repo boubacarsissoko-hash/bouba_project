@@ -1,4 +1,6 @@
 import dataiku
+import os
+import subprocess
 from dataiku.llm.python import BaseLLM
 from dataikuapi.dss.llm import DSSLLMStreamedCompletionChunk, DSSLLMStreamedCompletionFooter
 
