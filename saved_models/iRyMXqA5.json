@@ -10,11 +10,11 @@
     {
       "versionId": "v1",
       "versionTag": {
-        "versionNumber": 2,
+        "versionNumber": 3,
         "lastModifiedBy": {
           "login": "boubacar.sissoko@dataiku.com"
         },
-        "lastModifiedOn": 1762254135972
+        "lastModifiedOn": 1762254194080
       },
       "creationTag": {
         "versionNumber": 0,
@@ -25,7 +25,8 @@
       },
       "pythonAgentSettings": {
         "codeEnvSelection": {
-          "envMode": "INHERIT"
+          "envMode": "EXPLICIT_ENV",
+          "envName": "py-313-MCP"
         },
         "dependencies": [],
         "supportsImageInputs": false,
