@@ -1,2575 +1,2575 @@
 {
-  "taskType": "CLUSTERING",
-  "guessPolicy": "KMEANS",
-  "preprocessing": {
-    "reduce": {
-      "enable": false,
-      "disable": true,
-      "kept_variance": 0.0
-    },
-    "outliers": {
-      "method": "CLUSTER",
-      "min_cum_ratio": 0.01,
-      "min_n": 100
-    },
-    "per_feature": {
-      "started_at_parsed_formatted": {
-        "generate_derivative": false,
-        "numerical_handling": "DATETIME_CYCLICAL",
-        "missing_handling": "DROP_ROW",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [
-          "WEEK"
-        ],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DateOnly"
+    "taskType": "CLUSTERING",
+    "guessPolicy": "KMEANS",
+    "preprocessing": {
+        "reduce": {
+            "enable": false,
+            "disable": true,
+            "kept_variance": 0.0
         },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "end_lat": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
+        "outliers": {
+            "method": "CLUSTER",
+            "min_cum_ratio": 0.01,
+            "min_n": 100
         },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "preciptype": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "NONE",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "REJECT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "autoReason": "REJECT_ZERO_VARIANCE",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "itinerary": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "NONE",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "REJECT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "GeometryMeaning"
-        },
-        "autoReason": "REJECT_CARDINALITY",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "ended_at_parsed": {
-        "generate_derivative": false,
-        "numerical_handling": "DATETIME_CYCLICAL",
-        "missing_handling": "DROP_ROW",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [
-          "DAY",
-          "WEEK",
-          "HOUR",
-          "MINUTE"
-        ],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Date"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "datetime_parsed_formatted": {
-        "generate_derivative": false,
-        "numerical_handling": "DATETIME_CYCLICAL",
-        "missing_handling": "DROP_ROW",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [
-          "WEEK"
-        ],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DateOnly"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "start_geopoint": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "NONE",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "REJECT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "GeoPoint"
-        },
-        "autoReason": "REJECT_CARDINALITY",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "dew": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "humidity": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "precipprob": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "weekday_rank": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "tempmin": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "ride_id": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "NONE",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "REJECT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "autoReason": "REJECT_IDENTIFIER",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "feelslikemax": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "visibility": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "weekdays": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "severerisk": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "stations": {
-        "text_handling": "TOKENIZE_HASHING_SVD",
-        "minRowsRatio": 0.001,
-        "maxRowsRatio": 0.8,
-        "maxWords": 0,
-        "ngramMinSize": 1,
-        "ngramMaxSize": 1,
-        "hashSize": 200000,
-        "hashSVDSVDLimit": 50000,
-        "hashSVDSVDComponents": 100,
-        "stopWordsMode": "NONE",
-        "maxSequenceLength": 128,
-        "sentenceEmbeddingBatchSize": 32,
-        "useCustomVectorizer": false,
-        "isStructuredRef": false,
-        "name": "stations",
-        "role": "REJECT",
-        "type": "TEXT",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "FreeText"
-        },
-        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Time_in_min": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "moonphase": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "started_at_parsed": {
-        "generate_derivative": false,
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "REJECT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Date"
-        },
-        "autoReason": "REJECT_IDENTIFIER",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "snowdepth": {
-        "generate_derivative": false,
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "REJECT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "autoReason": "REJECT_ZERO_VARIANCE",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "snow": {
-        "generate_derivative": false,
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "REJECT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "autoReason": "REJECT_ZERO_VARIANCE",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "end_station_name": {
-        "text_handling": "TOKENIZE_HASHING_SVD",
-        "minRowsRatio": 0.001,
-        "maxRowsRatio": 0.8,
-        "maxWords": 0,
-        "ngramMinSize": 1,
-        "ngramMaxSize": 1,
-        "hashSize": 200000,
-        "hashSVDSVDLimit": 50000,
-        "hashSVDSVDComponents": 100,
-        "stopWordsMode": "NONE",
-        "maxSequenceLength": 128,
-        "sentenceEmbeddingBatchSize": 32,
-        "useCustomVectorizer": false,
-        "isStructuredRef": false,
-        "name": "end_station_name",
-        "role": "REJECT",
-        "type": "TEXT",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "FreeText"
-        },
-        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "conditions": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "member_casual": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Distance_in_km": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "uvindex": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "start_station_name": {
-        "text_handling": "TOKENIZE_HASHING_SVD",
-        "minRowsRatio": 0.001,
-        "maxRowsRatio": 0.8,
-        "maxWords": 0,
-        "ngramMinSize": 1,
-        "ngramMaxSize": 1,
-        "hashSize": 200000,
-        "hashSVDSVDLimit": 50000,
-        "hashSVDSVDComponents": 100,
-        "stopWordsMode": "NONE",
-        "maxSequenceLength": 128,
-        "sentenceEmbeddingBatchSize": 32,
-        "useCustomVectorizer": false,
-        "isStructuredRef": false,
-        "name": "start_station_name",
-        "role": "REJECT",
-        "type": "TEXT",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "FreeText"
-        },
-        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "sunrise": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DateSource"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Bicycle_type": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "icon": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "description": {
-        "text_handling": "TOKENIZE_HASHING_SVD",
-        "minRowsRatio": 0.001,
-        "maxRowsRatio": 0.8,
-        "maxWords": 0,
-        "ngramMinSize": 1,
-        "ngramMaxSize": 1,
-        "hashSize": 200000,
-        "hashSVDSVDLimit": 50000,
-        "hashSVDSVDComponents": 100,
-        "stopWordsMode": "NONE",
-        "maxSequenceLength": 128,
-        "sentenceEmbeddingBatchSize": 32,
-        "useCustomVectorizer": false,
-        "isStructuredRef": false,
-        "name": "description",
-        "role": "REJECT",
-        "type": "TEXT",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "FreeText"
-        },
-        "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "feelslikemin": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "cloudcover": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "start_station_id": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "start_lng": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "precip": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "solarradiation": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Day_period": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "windgust": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "start_lat": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "end_station_id": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "precipcover": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Season": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "datetime_parsed": {
-        "generate_derivative": false,
-        "numerical_handling": "DATETIME_CYCLICAL",
-        "missing_handling": "DROP_ROW",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [
-          "WEEK"
-        ],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Date"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Speed": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "temp": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "end_geopoint": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "NONE",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "REJECT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "GeoPoint"
-        },
-        "autoReason": "REJECT_CARDINALITY",
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Day_type": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "Text"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "feelslike": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "winddir": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "solarenergy": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "tempmax": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "Started_at_hour": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "LongMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "sealevelpressure": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "sunset": {
-        "category_handling": "DUMMIFY",
-        "missing_handling": "NONE",
-        "missing_impute_with": "MODE",
-        "dummy_clip": "MAX_NB_CATEGORIES",
-        "cumulative_proportion": 0.95,
-        "min_samples": 10,
-        "max_nb_categories": 100,
-        "max_cat_safety": 200,
-        "nb_bins_hashing": 1048576,
-        "hash_whole_categories": true,
-        "dummy_drop": "AUTO",
-        "impact_method": "M_ESTIMATOR",
-        "impact_m": 10,
-        "impact_kfold": true,
-        "impact_kfold_k": 5,
-        "impact_kfold_seed": 1337,
-        "ordinal_order": "COUNT",
-        "ordinal_ascending": false,
-        "ordinal_default_mode": "HIGHEST",
-        "ordinal_default_value": 0,
-        "frequency_default_mode": "EXPLICIT",
-        "frequency_default_value": 0.0,
-        "frequency_normalized": true,
-        "role": "INPUT",
-        "type": "CATEGORY",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DateSource"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "end_lng": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      },
-      "windspeed": {
-        "generate_derivative": false,
-        "numerical_handling": "REGULAR",
-        "missing_handling": "IMPUTE",
-        "missing_impute_with": "MEAN",
-        "impute_constant_value": 0.0,
-        "keep_regular": false,
-        "rescaling": "AVGSTD",
-        "monotonic": "NONE",
-        "quantile_bin_nb_bins": 4,
-        "binarize_threshold_mode": "MEDIAN",
-        "binarize_constant_threshold": 0.0,
-        "datetime_cyclical_periods": [],
-        "role": "INPUT",
-        "type": "NUMERIC",
-        "state": {
-          "userModified": false,
-          "autoModifiedByDSS": false,
-          "recordedMeaning": "DoubleMeaning"
-        },
-        "customHandlingCode": "",
-        "customProcessorWantsMatrix": false,
-        "sendToInput": "main"
-      }
-    },
-    "feature_generation": {
-      "pairwise_linear": {
-        "behavior": "DISABLED"
-      },
-      "polynomial_combinations": {
-        "behavior": "DISABLED"
-      },
-      "manual_interactions": {
-        "interactions": []
-      },
-      "numericals_clustering": {
-        "k": 0,
-        "all_features": false,
-        "input_features": [],
-        "behavior": "DISABLED"
-      },
-      "categoricals_count_transformer": {
-        "all_features": false,
-        "input_features": [],
-        "behavior": "DISABLED"
-      }
-    }
-  },
-  "modeling": {
-    "db_scan_clustering": {
-      "epsilon": [
-        0.5
-      ],
-      "min_sample_ratio": 0.1,
-      "enabled": false
-    },
-    "hdb_scan_clustering": {
-      "min_cluster_size_ratio": [
-        0.01,
-        0.03,
-        0.1,
-        0.3
-      ],
-      "enabled": false
-    },
-    "spectral_clustering": {
-      "enabled": false,
-      "affinity_rbf": false,
-      "affinity_nearest_neighbors": false,
-      "affinity_sigmoid": false,
-      "affinity_polynomial": true,
-      "gamma": [
-        0.0
-      ],
-      "coef0": 0.0,
-      "seed": 1337,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "ward_clustering": {
-      "enabled": false,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "kmeans_clustering": {
-      "enabled": true,
-      "seed": 1337,
-      "n_jobs": 2,
-      "allow_sparse_matrices": false,
-      "n_init": 1,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "mini_batch_kmeans_clustering": {
-      "enabled": false,
-      "seed": 1337,
-      "allow_sparse_matrices": false,
-      "n_init": 1,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "gmm_clustering": {
-      "enabled": false,
-      "max_iterations": 100,
-      "seed": 1337,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "mllib_kmeans_clustering": {
-      "enabled": false,
-      "seed": 1337,
-      "max_iterations": 0,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "mllib_gaussian_mixture_clustering": {
-      "seed": 1337,
-      "enabled": false,
-      "max_iterations": 0,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "h2o_kmeans": {
-      "enabled": false,
-      "seed": 1337,
-      "max_iterations": 0,
-      "k": [
-        3,
-        5,
-        7
-      ],
-      "useClusterRange": false,
-      "range": {
-        "min": 3,
-        "max": 7,
-        "nbValues": 3
-      }
-    },
-    "two_step": {
-      "kmeans_k": 50,
-      "n_clusters": 5,
-      "seed": 1337,
-      "max_iterations": 30,
-      "enabled": false
-    },
-    "isolation_forest": {
-      "k": 2,
-      "enabled": false,
-      "n_estimators": 100,
-      "max_samples": 0.5,
-      "max_features": 1.0,
-      "contamination": 0.05,
-      "use_auto_contamination": false,
-      "bootstrap": true,
-      "max_anomalies": 100,
-      "n_samples": 256,
-      "max_depth": 15,
-      "seed": 1337,
-      "allow_sparse_matrices": false,
-      "n_jobs": 1
-    },
-    "vertica_kmeans_clustering": {
-      "enabled": false,
-      "k": [
-        5
-      ],
-      "epsilon": [
-        1.0E-4
-      ],
-      "max_iterations": 50
-    },
-    "metrics": {
-      "evaluationMetric": "SILHOUETTE"
-    },
-    "custom_python": [],
-    "custom_mllib": []
-  },
-  "sampling": {
-    "extractBeforePrepare": true,
-    "selection": {
-      "useMemTable": false,
-      "filter": {
-        "distinct": false,
-        "enabled": false
-      },
-      "partitionSelectionMethod": "ALL",
-      "latestPartitionsN": 1,
-      "ordering": {
-        "enabled": false,
-        "rules": []
-      },
-      "samplingMethod": "HEAD_SEQUENTIAL",
-      "maxRecords": 100000,
-      "targetRatio": 0.02,
-      "ascending": true,
-      "withinFirstN": -1,
-      "maxReadUncompressedBytes": -1,
-      "seed": 1337
-    },
-    "instanceIdRefresher": 0
-  },
-  "id": "64Xarffk",
-  "initiator": "boubacar.sissoko@dataiku.com",
-  "diagnosticsSettings": {
-    "enabled": true,
-    "settings": [
-      {
-        "type": "ML_DIAGNOSTICS_DATASET_SANITY_CHECKS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_MODELING_PARAMETERS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_RUNTIME",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_REPRODUCIBILITY",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_TRAINING_OVERFIT",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_LEAKAGE_DETECTION",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_MODEL_CHECK",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_ML_ASSERTIONS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_ABNORMAL_PREDICTIONS_DETECTION",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_SCORING_DATASET_SANITY_CHECKS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_EVALUATION_DATASET_SANITY_CHECKS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_TIMESERIES_RESAMPLING_CHECKS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_CAUSAL_TREATMENT_CHECKS",
-        "enabled": true
-      },
-      {
-        "type": "ML_DIAGNOSTICS_CAUSAL_PROPENSITY_CHECKS",
-        "enabled": true
-      },
-      {
-        "type": "LLM_EVALUATION_COMPUTATION_ERROR",
-        "enabled": true
-      }
-    ]
-  },
-  "name": "Cluster data",
-  "backendType": "PY_MEMORY",
-  "maxConcurrentModelTraining": 2,
-  "gpuConfig": {
-    "params": {
-      "useGpu": false,
-      "gpuList": [
-        0
-      ],
-      "perGPUMemoryFraction": 0.5,
-      "gpuAllowGrowth": false
-    },
-    "disabledCapabilities": []
-  },
-  "envSelection": {
-    "envMode": "USE_BUILTIN_MODE"
-  },
-  "containerSelection": {
-    "containerMode": "INHERIT"
-  },
-  "sparkParams": {
-    "sparkConf": {
-      "inheritConf": "default",
-      "conf": []
-    },
-    "sparkUseGlobalMetastore": false,
-    "sparkPreparedDFStorageLevel": "MEMORY_AND_DISK",
-    "sparkRepartitionNonHDFS": 1,
-    "pipelineAllowStart": true,
-    "pipelineAllowMerge": true,
-    "sparkExecutionEngine": "SPARK_SUBMIT"
-  },
-  "sparkCheckpoint": "NONE",
-  "predictionDisplayScript": {
-    "steps": [],
-    "maxProcessedMemTableBytes": -1,
-    "columnsSelection": {
-      "mode": "ALL"
-    },
-    "columnOrder": [],
-    "columnWidthsByName": {},
-    "columnUseScientificNotationByName": {},
-    "coloring": {
-      "scheme": "MEANING_AND_STATUS",
-      "individualColumns": [],
-      "individualColumnsRules": [],
-      "valueColoringMode": "HASH",
-      "coloringGroups": []
-    },
-    "sorting": [],
-    "analysisColumnData": {},
-    "explorationSampling": {
-      "selection": {
-        "maxRecordsForDisplay": -1,
-        "maxStoredBytes": -1,
-        "timeout": -1,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "HEAD_SEQUENTIAL",
-        "maxRecords": 10000,
-        "targetRatio": 0.02,
-        "ascending": true,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 0
-    },
-    "vizSampling": {
-      "selection": {
-        "useMemTable": false,
-        "filter": {
-          "distinct": false,
-          "enabled": false
-        },
-        "partitionSelectionMethod": "ALL",
-        "latestPartitionsN": 1,
-        "ordering": {
-          "enabled": false,
-          "rules": []
-        },
-        "samplingMethod": "FULL",
-        "maxRecords": -1,
-        "targetRatio": 0.02,
-        "ascending": true,
-        "withinFirstN": -1,
-        "maxReadUncompressedBytes": -1
-      },
-      "autoRefreshSample": false,
-      "_refreshTrigger": 0
-    },
-    "exploreUIParams": {},
-    "globalSearchQuery": "",
-    "explorationFilters": [],
-    "previewMode": "ALL_ROWS"
-  },
-  "predictionDisplayCharts": [
-    {
-      "def": {
-        "type": "gauge",
-        "variant": "normal",
-        "name": "Count distinct of cluster_labels",
-        "userEditedName": false,
-        "displayWithEChartsByDefault": true,
-        "genericDimension0": [],
-        "genericDimension1": [],
-        "facetDimension": [],
-        "animationDimension": [],
-        "genericMeasures": [
-          {
-            "column": "cluster_labels",
-            "function": "COUNTD",
-            "type": "ALPHANUM",
-            "displayed": true,
-            "isA": "measure",
-            "displayAxis": "axis1",
-            "displayType": "column",
-            "computeMode": "NORMAL",
-            "computeModeDim": 0,
-            "multiplier": "Auto",
-            "digitGrouping": "DEFAULT",
-            "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false,
-            "hideTrailingZeros": true,
-            "prefix": "",
-            "suffix": "",
-            "showValue": true,
-            "showDisplayLabel": true,
-            "labelPosition": "BOTTOM",
-            "labelFontSize": 16,
-            "percentile": 50.0,
-            "isCustomPercentile": false,
-            "kpiTextAlign": "CENTER",
-            "kpiValueFontSizeMode": "RESPONSIVE",
-            "kpiValueFontSize": 32,
-            "responsiveTextAreaFill": 100,
-            "valueTextFormatting": {
-              "fontSize": 11,
-              "fontColor": "#333",
-              "hasBackground": false
+        "per_feature": {
+            "started_at_parsed_formatted": {
+                "generate_derivative": false,
+                "numerical_handling": "DATETIME_CYCLICAL",
+                "missing_handling": "DROP_ROW",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [
+                    "WEEK"
+                ],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DateOnly"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
             },
-            "labelTextFormatting": {
-              "fontSize": 11,
-              "fontColor": "#333",
-              "hasBackground": false
+            "end_lat": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
             },
-            "valuesInChartDisplayOptions": {
-              "displayValues": true,
-              "textFormatting": {
-                "fontSize": 11,
-                "fontColor": "AUTO",
-                "hasBackground": false,
-                "backgroundColor": "#D9D9D9BF"
-              },
-              "addDetails": false,
-              "additionalMeasures": []
+            "preciptype": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "NONE",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "REJECT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "autoReason": "REJECT_ZERO_VARIANCE",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
             },
-            "colorRules": []
-          }
-        ],
-        "xDimension": [],
-        "yDimension": [],
-        "uaXDimension": [],
-        "uaYDimension": [],
-        "uaDimensionPair": [],
-        "uaSize": [],
-        "uaColor": [],
-        "uaShape": [],
-        "uaTooltip": [],
-        "groupDimension": [],
-        "xMeasure": [],
-        "yMeasure": [],
-        "colorMeasure": [],
-        "sizeMeasure": [],
-        "geometry": [],
-        "geoLayers": [
-          {
-            "geometry": [],
-            "colorOptions": {
-              "ccScaleMode": "NORMAL",
-              "paletteType": "CONTINUOUS",
-              "quantizationMode": "NONE",
-              "numQuantizeSteps": 5,
-              "paletteMiddleValue": 0.0,
-              "heatDensityMapIntensity": 0.5,
-              "heatDensityMapRadius": 0.5,
-              "singleColor": "#2678B1",
-              "transparency": 0.9,
-              "colorPalette": "ryg1",
-              "customPalette": {
-                "id": "__dku_custom__",
-                "name": "Custom Palette",
-                "colors": [],
-                "values": [],
-                "fixedValues": false
-              },
-              "customColors": {}
+            "itinerary": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "NONE",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "REJECT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "GeometryMeaning"
+                },
+                "autoReason": "REJECT_CARDINALITY",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
             },
-            "uaColor": []
-          }
-        ],
-        "tooltipMeasures": [],
-        "boxplotBreakdownDim": [],
-        "boxplotValue": [],
-        "filters": [],
-        "xAxisFormatting": {
-          "displayAxis": true,
-          "showAxisTitle": true,
-          "axisTitleFormatting": {
-            "fontSize": 15,
-            "fontColor": "#333",
-            "hasBackground": false
-          },
-          "axisValuesFormatting": {
-            "numberFormatting": {
-              "multiplier": "Auto",
-              "hideTrailingZeros": true,
-              "digitGrouping": "DEFAULT",
-              "useParenthesesForNegativeValues": false,
-              "shouldFormatInPercentage": false,
-              "prefix": "",
-              "suffix": ""
+            "ended_at_parsed": {
+                "generate_derivative": false,
+                "numerical_handling": "DATETIME_CYCLICAL",
+                "missing_handling": "DROP_ROW",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [
+                    "DAY",
+                    "WEEK",
+                    "HOUR",
+                    "MINUTE"
+                ],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Date"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
             },
-            "axisTicksFormatting": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
+            "datetime_parsed_formatted": {
+                "generate_derivative": false,
+                "numerical_handling": "DATETIME_CYCLICAL",
+                "missing_handling": "DROP_ROW",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [
+                    "WEEK"
+                ],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DateOnly"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "start_geopoint": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "NONE",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "REJECT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "GeoPoint"
+                },
+                "autoReason": "REJECT_CARDINALITY",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "dew": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "humidity": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "precipprob": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "LongMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "weekday_rank": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "LongMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "tempmin": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "ride_id": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "NONE",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "REJECT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "autoReason": "REJECT_IDENTIFIER",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "feelslikemax": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "visibility": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "weekdays": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "severerisk": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "LongMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "stations": {
+                "text_handling": "TOKENIZE_HASHING_SVD",
+                "minRowsRatio": 0.001,
+                "maxRowsRatio": 0.8,
+                "maxWords": 0,
+                "ngramMinSize": 1,
+                "ngramMaxSize": 1,
+                "hashSize": 200000,
+                "hashSVDSVDLimit": 50000,
+                "hashSVDSVDComponents": 100,
+                "stopWordsMode": "NONE",
+                "maxSequenceLength": 128,
+                "sentenceEmbeddingBatchSize": 32,
+                "useCustomVectorizer": false,
+                "isStructuredRef": false,
+                "name": "stations",
+                "role": "REJECT",
+                "type": "TEXT",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "FreeText"
+                },
+                "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Time_in_min": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "LongMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "moonphase": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "started_at_parsed": {
+                "generate_derivative": false,
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "REJECT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Date"
+                },
+                "autoReason": "REJECT_IDENTIFIER",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "snowdepth": {
+                "generate_derivative": false,
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "REJECT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "autoReason": "REJECT_ZERO_VARIANCE",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "snow": {
+                "generate_derivative": false,
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "REJECT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "autoReason": "REJECT_ZERO_VARIANCE",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "end_station_name": {
+                "text_handling": "TOKENIZE_HASHING_SVD",
+                "minRowsRatio": 0.001,
+                "maxRowsRatio": 0.8,
+                "maxWords": 0,
+                "ngramMinSize": 1,
+                "ngramMaxSize": 1,
+                "hashSize": 200000,
+                "hashSVDSVDLimit": 50000,
+                "hashSVDSVDComponents": 100,
+                "stopWordsMode": "NONE",
+                "maxSequenceLength": 128,
+                "sentenceEmbeddingBatchSize": 32,
+                "useCustomVectorizer": false,
+                "isStructuredRef": false,
+                "name": "end_station_name",
+                "role": "REJECT",
+                "type": "TEXT",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "FreeText"
+                },
+                "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "conditions": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "member_casual": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Distance_in_km": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "uvindex": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "LongMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "start_station_name": {
+                "text_handling": "TOKENIZE_HASHING_SVD",
+                "minRowsRatio": 0.001,
+                "maxRowsRatio": 0.8,
+                "maxWords": 0,
+                "ngramMinSize": 1,
+                "ngramMaxSize": 1,
+                "hashSize": 200000,
+                "hashSVDSVDLimit": 50000,
+                "hashSVDSVDComponents": 100,
+                "stopWordsMode": "NONE",
+                "maxSequenceLength": 128,
+                "sentenceEmbeddingBatchSize": 32,
+                "useCustomVectorizer": false,
+                "isStructuredRef": false,
+                "name": "start_station_name",
+                "role": "REJECT",
+                "type": "TEXT",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "FreeText"
+                },
+                "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "sunrise": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DateSource"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Bicycle_type": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "icon": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "description": {
+                "text_handling": "TOKENIZE_HASHING_SVD",
+                "minRowsRatio": 0.001,
+                "maxRowsRatio": 0.8,
+                "maxWords": 0,
+                "ngramMinSize": 1,
+                "ngramMaxSize": 1,
+                "hashSize": 200000,
+                "hashSVDSVDLimit": 50000,
+                "hashSVDSVDComponents": 100,
+                "stopWordsMode": "NONE",
+                "maxSequenceLength": 128,
+                "sentenceEmbeddingBatchSize": 32,
+                "useCustomVectorizer": false,
+                "isStructuredRef": false,
+                "name": "description",
+                "role": "REJECT",
+                "type": "TEXT",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "FreeText"
+                },
+                "autoReason": "REJECT_DEFAULT_TEXT_HANDLING",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "feelslikemin": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "cloudcover": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "start_station_id": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "start_lng": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "precip": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "solarradiation": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Day_period": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "windgust": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "start_lat": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "end_station_id": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "precipcover": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Season": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "datetime_parsed": {
+                "generate_derivative": false,
+                "numerical_handling": "DATETIME_CYCLICAL",
+                "missing_handling": "DROP_ROW",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [
+                    "WEEK"
+                ],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Date"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Speed": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "temp": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "end_geopoint": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "NONE",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "REJECT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "GeoPoint"
+                },
+                "autoReason": "REJECT_CARDINALITY",
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Day_type": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "Text"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "feelslike": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "winddir": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "solarenergy": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "tempmax": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "Started_at_hour": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "LongMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "sealevelpressure": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "sunset": {
+                "category_handling": "DUMMIFY",
+                "missing_handling": "NONE",
+                "missing_impute_with": "MODE",
+                "dummy_clip": "MAX_NB_CATEGORIES",
+                "cumulative_proportion": 0.95,
+                "min_samples": 10,
+                "max_nb_categories": 100,
+                "max_cat_safety": 200,
+                "nb_bins_hashing": 1048576,
+                "hash_whole_categories": true,
+                "dummy_drop": "AUTO",
+                "impact_method": "M_ESTIMATOR",
+                "impact_m": 10,
+                "impact_kfold": true,
+                "impact_kfold_k": 5,
+                "impact_kfold_seed": 1337,
+                "ordinal_order": "COUNT",
+                "ordinal_ascending": false,
+                "ordinal_default_mode": "HIGHEST",
+                "ordinal_default_value": 0,
+                "frequency_default_mode": "EXPLICIT",
+                "frequency_default_value": 0.0,
+                "frequency_normalized": true,
+                "role": "INPUT",
+                "type": "CATEGORY",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DateSource"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "end_lng": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
+            },
+            "windspeed": {
+                "generate_derivative": false,
+                "numerical_handling": "REGULAR",
+                "missing_handling": "IMPUTE",
+                "missing_impute_with": "MEAN",
+                "impute_constant_value": 0.0,
+                "keep_regular": false,
+                "rescaling": "AVGSTD",
+                "monotonic": "NONE",
+                "quantile_bin_nb_bins": 4,
+                "binarize_threshold_mode": "MEDIAN",
+                "binarize_constant_threshold": 0.0,
+                "datetime_cyclical_periods": [],
+                "role": "INPUT",
+                "type": "NUMERIC",
+                "state": {
+                    "userModified": false,
+                    "autoModifiedByDSS": false,
+                    "recordedMeaning": "DoubleMeaning"
+                },
+                "customHandlingCode": "",
+                "customProcessorWantsMatrix": false,
+                "sendToInput": "main"
             }
-          },
-          "ticksConfig": {
-            "mode": "INTERVAL"
-          },
-          "customExtent": {
-            "editMode": "AUTO",
-            "manualExtent": [
-              null,
-              null
-            ]
-          },
-          "isLogScale": false,
-          "includeZero": true
         },
-        "yAxesFormatting": [
-          {
-            "id": "y_left_0",
-            "displayAxis": true,
-            "showAxisTitle": true,
-            "axisTitleFormatting": {
-              "fontSize": 15,
-              "fontColor": "#333",
-              "hasBackground": false
+        "feature_generation": {
+            "pairwise_linear": {
+                "behavior": "DISABLED"
             },
-            "axisValuesFormatting": {
-              "numberFormatting": {
-                "multiplier": "Auto",
-                "hideTrailingZeros": true,
-                "digitGrouping": "DEFAULT",
-                "useParenthesesForNegativeValues": false,
-                "shouldFormatInPercentage": false,
-                "prefix": "",
-                "suffix": ""
-              },
-              "axisTicksFormatting": {
-                "fontSize": 12,
-                "fontColor": "#333",
-                "hasBackground": false
-              }
+            "polynomial_combinations": {
+                "behavior": "DISABLED"
             },
-            "ticksConfig": {
-              "mode": "INTERVAL"
+            "manual_interactions": {
+                "interactions": []
             },
-            "customExtent": {
-              "editMode": "AUTO",
-              "manualExtent": [
-                null,
-                null
-              ]
+            "numericals_clustering": {
+                "k": 0,
+                "all_features": false,
+                "input_features": [],
+                "behavior": "DISABLED"
             },
-            "isLogScale": false,
-            "includeZero": true
-          },
-          {
-            "id": "y_right_0",
-            "displayAxis": true,
-            "showAxisTitle": true,
-            "axisTitleFormatting": {
-              "fontSize": 15,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "axisValuesFormatting": {
-              "numberFormatting": {
-                "multiplier": "Auto",
-                "hideTrailingZeros": true,
-                "digitGrouping": "DEFAULT",
-                "useParenthesesForNegativeValues": false,
-                "shouldFormatInPercentage": false,
-                "prefix": "",
-                "suffix": ""
-              },
-              "axisTicksFormatting": {
-                "fontSize": 12,
-                "fontColor": "#333",
-                "hasBackground": false
-              }
-            },
-            "ticksConfig": {
-              "mode": "INTERVAL"
-            },
-            "customExtent": {
-              "editMode": "AUTO",
-              "manualExtent": [
-                null,
-                null
-              ]
-            },
-            "isLogScale": false,
-            "includeZero": true
-          }
-        ],
-        "radialAxisFormatting": {
-          "showAxisTitle": false,
-          "axisTitleFormatting": {
-            "fontSize": 15,
-            "fontColor": "#333",
-            "hasBackground": false
-          },
-          "ticksConfig": {
-            "mode": "INTERVAL"
-          },
-          "customExtent": {},
-          "isLogScale": false,
-          "includeZero": true
-        },
-        "smoothing": true,
-        "showLegend": true,
-        "strokeWidth": 2,
-        "fillOpacity": 0.6,
-        "tooltipOptions": {
-          "display": true
-        },
-        "hexbinRadius": 20,
-        "hexbinNumber": 20,
-        "hexbinRadiusMode": "NUM_HEXAGONS",
-        "valuesInChartDisplayOptions": {
-          "displayValues": false,
-          "displayPieLabelsOrValues": true,
-          "displayMode": "LABELS",
-          "overlappingStrategy": "AUTO",
-          "placementMode": "AUTO",
-          "textFormatting": {
-            "fontSize": 11,
-            "fontColor": "AUTO",
-            "hasBackground": false,
-            "backgroundColor": "#D9D9D9BF"
-          }
-        },
-        "stackedColumnsOptions": {
-          "totalsInChartDisplayOptions": {
-            "textFormatting": {
-              "fontSize": 11,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "addDetails": false,
-            "additionalMeasures": []
-          }
-        },
-        "chartHeight": 200,
-        "singleXAxis": true,
-        "multiTooltips": false,
-        "animationFrameDuration": 3000,
-        "animationRepeat": true,
-        "colorMode": "UNIQUE_SCALE",
-        "colorOptions": {
-          "ccScaleMode": "NORMAL",
-          "paletteType": "CONTINUOUS",
-          "numQuantizeSteps": 5,
-          "paletteMiddleValue": 0.0,
-          "heatDensityMapIntensity": 0.5,
-          "heatDensityMapRadius": 0.5,
-          "singleColor": "#1f77b4",
-          "transparency": 0.9,
-          "colorPalette": "default",
-          "customPalette": {
-            "id": "__dku_custom__",
-            "name": "Custom Palette",
-            "colors": [],
-            "values": [],
-            "fixedValues": false
-          },
-          "customColors": {}
-        },
-        "colorGroups": [],
-        "bubblesOptions": {
-          "defaultRadius": 5.0,
-          "singleShape": "FILLED_CIRCLE"
-        },
-        "computeMode": "NORMAL",
-        "xAxisMode": "NORMAL",
-        "yAxisMode": "NORMAL",
-        "pieOptions": {
-          "donutHoleSize": 54.0
-        },
-        "scatterZoomOptions": {
-          "scale": [
-            1.0,
-            1.0
-          ],
-          "translate": [
-            0.0,
-            0.0
-          ],
-          "chartWidth": 0.0,
-          "enabled": true,
-          "persisted": true
-        },
-        "linesZoomOptions": {
-          "displayBrush": true,
-          "enabled": true,
-          "persisted": true
-        },
-        "scatterOptions": {
-          "equalScales": false,
-          "identityLine": false,
-          "connectPoints": {
-            "enabled": false,
-            "splitBy": "COLOR",
-            "lineFormatting": {
-              "color": "#000",
-              "size": 1
+            "categoricals_count_transformer": {
+                "all_features": false,
+                "input_features": [],
+                "behavior": "DISABLED"
             }
-          },
-          "optimizeRendering": false,
-          "regression": {
-            "show": false,
-            "displayFormula": false,
-            "type": "LINEAR",
-            "labelPosition": "INSIDE_END",
-            "lineFormatting": {
-              "color": "#000",
-              "size": 1
-            },
-            "textFormatting": {
-              "fontSize": 11,
-              "fontColor": "#333",
-              "hasBackground": false,
-              "backgroundColor": "#D9D9D9BF"
-            }
-          },
-          "numberOfRecords": 1000000.0
-        },
-        "scatterMPOptions": {
-          "connectPoints": {
-            "enabled": false,
-            "splitBy": "COLOR",
-            "lineFormatting": {
-              "color": "#000",
-              "size": 1
-            }
-          },
-          "optimizeRendering": false,
-          "pairColorOptions": {
-            "singleColor": "#659a88",
-            "transparency": 0.75,
-            "colorPalette": "default",
-            "customPalette": {
-              "id": "__dku_custom__",
-              "name": "Custom Palette",
-              "colors": [],
-              "values": [],
-              "fixedValues": false
-            },
-            "customColors": {}
-          },
-          "numberOfRecords": 1000000.0
-        },
-        "mapOptions": {
-          "tilesLayer": "cartodb-positron",
-          "lockSquareGrid": false
-        },
-        "mapGridOptions": {
-          "gridLonDeg": 0.5,
-          "gridLatDeg": 0.5
-        },
-        "radarOptions": {
-          "filled": false,
-          "polygonsSource": "MEASURES",
-          "lineStyle": {
-            "width": 2.0,
-            "type": "SOLID"
-          }
-        },
-        "sankeyOptions": {
-          "curveness": 0.5,
-          "linkColorVariant": "GRADIENT",
-          "nodeLabelFormatting": {
-            "fontSize": 11,
-            "fontColor": "AUTO",
-            "hasBackground": false,
-            "backgroundColor": "#D9D9D9BF"
-          }
-        },
-        "gaugeOptions": {
-          "min": {
-            "sourceType": "Constant",
-            "percentile": 0.0,
-            "isCustomPercentile": false,
-            "constantValue": 0.0,
-            "constantDateValue": 0.0,
-            "defaultConstantValue": 0.0,
-            "ignoreExistingFilters": false
-          },
-          "max": {
-            "sourceType": "Constant",
-            "percentile": 0.0,
-            "isCustomPercentile": false,
-            "constantValue": 8.0,
-            "constantDateValue": 0.0,
-            "defaultConstantValue": 8.0,
-            "ignoreExistingFilters": false
-          },
-          "ranges": [],
-          "axis": {
-            "ticksConfig": {
-              "mode": "INTERVAL"
-            },
-            "axisValuesFormatting": {
-              "numberFormatting": {
-                "multiplier": "Auto",
-                "hideTrailingZeros": true,
-                "digitGrouping": "DEFAULT",
-                "useParenthesesForNegativeValues": false,
-                "shouldFormatInPercentage": false,
-                "prefix": "",
-                "suffix": ""
-              },
-              "axisTicksFormatting": {
-                "fontSize": 12,
-                "fontColor": "#333",
-                "hasBackground": false
-              }
-            },
-            "thickness": 30,
-            "customRanges": false
-          },
-          "displayPointer": false
-        },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAACgCAYAAAAy2+FlAAAAAXNSR0IArs4c6QAACElJREFUeF7tnT1y3EYQRgeMxAMwoBTwHHZiq+RyxMy+iWTLma1MUhVvYmfMJSXkAXwCBpYCHkCKCBeWu+RyubsAZnqA+XoeI5eJn8brfurGAMttAj8QgIAsgUY2cgKHAAQCAlMEEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJy89dBPXp9/v+1SLl69+PkghI+bvzs+Onz0/5ygqOoyEFgk3Q8EbcJ34SbcCtv9956fy1c/He/7fbOU+ya0n7rtOtmRW6QoFunnp0gCd8K24eUQUXddRJ/A+y6+De0bpC6yPO6CQuCC8rOQthO2p6uOCTlF4M3zrIR+dnT415gY2DYfAQTOx3bQkXNIu35iS4HXj4vMg9KbfSMEzo748QlySzuFwMg8Q+FsOSUCT5iHKcVdXVauDrwLW9eZGbGnKyoEzsx6IW13T7tajMp8vs3DTy3w6vyIPE2iETgT5zm67bZLmUtgRM5UWBuHReAMnE/+OH85V8ctpQNvW8FmtLYvNgQ2ZFpK1516EWsMQkbrMbT6t0Xgfka9W5Qo7lyLWL2wQgidxLzxNYRU/zYI3M9o7xYljcsl3gPvg0c3Tiw+XqWMB1hy1y15hN4kfvsudvuG96/japEOHMGtyK7bhsttl3Lx24t/D0Lzw/rv2hB+jLjsrLvQjePwIvBIbie/n/9j+a7yyNN3N5C3ojbhbLXv1bvTi9HHCSF8uf66EPlmKXQn+pxyI/H4LCLwQGazjcydsAfhohM3VtSBl3i3WSd2J/VcQjehfc5IPSxrCDyA0+QjcydtE86mErYPwX/XXxefPmpC82fftla/pxsPI4nAPZwmk7cwaXdhmVJmJO6XGIH3MJpEXhFxNzGtxuzcXRmJ90uMwDv4ZJdXVNxtuLqunFNkJN4tMQJvYZNV3u7e9u3p3Qpy/5Cks0VOkZF4ex0g8AaXbPI66rj7/knJOVoj8WPyCLzGJIu8lYi7WVq5ujESPySNwEseWeR1PC4PHexziIzE9/QROISQRd4Qfi3lOe5Q2XJth8S5yPJ3oe3lrXRkHlKiX66/fbB8VZM3tioXePnH0/8eUnyDtmFk7sVk3Y1rl7jqEdr0gwnI2yvvagNLibuPIx4fPXk++OTONqxWYNP7XuQdrYWlxDUvalUpsKm8LFaNlne1Q/fMuA3Nh+gDrO1Y6yhdp8Cvzz9bFE1A3mSMlhI/PXpSXT1Xd8GG3ZfHRMn63h7ASuIa74erEthMXu55jdS9P4yVxLXdD9clsMXojLzm8lqvTtc0SlcjsEn3Rd5s8lpKXNMoXYXAJi9sIG92eW0lruPvatUhsMF3FV29O306WQVzopD62mUtXdi9wCajM4+LJv8nxWJRq4Znw/4FTl24YnSeXF6rUbqGLuxa4OTui7yzyXv/tlbaJ5i8d2HfAid2X+57Z/c3+SUP713YrcB03/nls4og9YMPnrswAu+oMrqvlX42x0lZlfbchV0KTPe1kaako6SuSnvtwgi8WaUsXJXk7YNY6MKPU+NT4JTFKwQuWOC0zw97fEfancBJ4zPyFiuvxWMlj2O0P4FTvoAbgQUEju/CHhez/AmcMD6z8ly8v4sA0+6FfX3IwZXAjM8aAqZGmbIi7W2M9iVwwvhM903Vatr9P19/a2PO6G2M9iVw7PjMvW+MC7Puwxh9i9+NwIzPs/o0+ckZoxH4rugYnyf3z+SEjNGeOjDjs4kUSgeJHaM93Qf7GaERWMk9k1hTxmgvb2W5EDjl/pfx2cSl2Q4SP0b7eB5ct8BtuLx6f/rLbNXHiZMJ1D5G+xA49vkvj4+SBZr7AAg8dwYMzn/C/a8BRc1D1H4f7KMDRwrM/a+mtOtRI7B4DlO+dQGBxZO/DL/mhSz5Dhy9As0Clg97Ez6d5OGDDfUKzAJW9QJ7+CpSBHZTxvVeSOyfnfXwRpa+wDxCqtfc5ZXHLmQhcAGlcxIrMF9YVkD2bEJAYBuOsxwFgWfBXtRJEbiodIwLBoHH8fK4NQILZzX2LSyeAQsnfUvosc+C1T+VpL+IxVtYvkyMvBoEjgQ3926LFzkifq7enp5F7MYuhRLoHiXFhPbs6DBqv5hz5dhHvgPngMIxIaBCAIFVMkWcENhCAIEpCwgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFD4H9pLTLOTsYIrwAAAABJRU5ErkJggg\u003d\u003d",
-        "useLiveProcessingIfAvailable": true,
-        "legendPlacement": "OUTER_RIGHT",
-        "legendFormatting": {
-          "fontSize": 11,
-          "fontColor": "#333",
-          "hasBackground": false
-        },
-        "pivotTableOptions": {
-          "displayEmptyValues": false,
-          "showSidebar": true,
-          "measureDisplayMode": "ROWS",
-          "displayTotals": {
-            "subTotals": {
-              "rows": true,
-              "columns": true
-            },
-            "grandTotal": {
-              "row": true,
-              "column": true
-            }
-          },
-          "tableFormatting": {
-            "showRowHeaders": true,
-            "showRowMainHeaders": true,
-            "rowMainHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "rowSubheaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "freezeRowHeaders": false,
-            "showColumnHeaders": true,
-            "showColumnMainHeaders": true,
-            "columnMainHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "columnSubheaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "values": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "rowHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            },
-            "columnHeaders": {
-              "fontSize": 12,
-              "fontColor": "#333",
-              "hasBackground": false
-            }
-          },
-          "areRowsExpandedByDefault": true,
-          "areColumnExpandedByDefault": true,
-          "rowIdByCustomExpandedStatus": {},
-          "columnIdByCustomExpandedStatus": {},
-          "columnIdByCustomWidth": {}
-        },
-        "gridlinesOptions": {
-          "vertical": {
-            "show": false,
-            "lineFormatting": {
-              "type": "FILLED",
-              "color": "#d9d9d9",
-              "size": 1
-            }
-          },
-          "horizontal": {
-            "show": true,
-            "displayAxis": {
-              "type": "LEFT_Y_AXIS"
-            },
-            "lineFormatting": {
-              "type": "FILLED",
-              "color": "#d9d9d9",
-              "size": 1
-            }
-          }
         }
-      }
-    }
-  ],
-  "customMeasures": [],
-  "labels": []
+    },
+    "modeling": {
+        "db_scan_clustering": {
+            "epsilon": [
+                0.5
+            ],
+            "min_sample_ratio": 0.1,
+            "enabled": false
+        },
+        "hdb_scan_clustering": {
+            "min_cluster_size_ratio": [
+                0.01,
+                0.03,
+                0.1,
+                0.3
+            ],
+            "enabled": false
+        },
+        "spectral_clustering": {
+            "enabled": false,
+            "affinity_rbf": false,
+            "affinity_nearest_neighbors": false,
+            "affinity_sigmoid": false,
+            "affinity_polynomial": true,
+            "gamma": [
+                0.0
+            ],
+            "coef0": 0.0,
+            "seed": 1337,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "ward_clustering": {
+            "enabled": false,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "kmeans_clustering": {
+            "enabled": true,
+            "seed": 1337,
+            "n_jobs": 2,
+            "allow_sparse_matrices": false,
+            "n_init": 1,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "mini_batch_kmeans_clustering": {
+            "enabled": false,
+            "seed": 1337,
+            "allow_sparse_matrices": false,
+            "n_init": 1,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "gmm_clustering": {
+            "enabled": false,
+            "max_iterations": 100,
+            "seed": 1337,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "mllib_kmeans_clustering": {
+            "enabled": false,
+            "seed": 1337,
+            "max_iterations": 0,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "mllib_gaussian_mixture_clustering": {
+            "seed": 1337,
+            "enabled": false,
+            "max_iterations": 0,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "h2o_kmeans": {
+            "enabled": false,
+            "seed": 1337,
+            "max_iterations": 0,
+            "k": [
+                3,
+                5,
+                7
+            ],
+            "useClusterRange": false,
+            "range": {
+                "min": 3,
+                "max": 7,
+                "nbValues": 3
+            }
+        },
+        "two_step": {
+            "kmeans_k": 50,
+            "n_clusters": 5,
+            "seed": 1337,
+            "max_iterations": 30,
+            "enabled": false
+        },
+        "isolation_forest": {
+            "k": 2,
+            "enabled": false,
+            "n_estimators": 100,
+            "max_samples": 0.5,
+            "max_features": 1.0,
+            "contamination": 0.05,
+            "use_auto_contamination": false,
+            "bootstrap": true,
+            "max_anomalies": 100,
+            "n_samples": 256,
+            "max_depth": 15,
+            "seed": 1337,
+            "allow_sparse_matrices": false,
+            "n_jobs": 1
+        },
+        "vertica_kmeans_clustering": {
+            "enabled": false,
+            "k": [
+                5
+            ],
+            "epsilon": [
+                0.0001
+            ],
+            "max_iterations": 50
+        },
+        "metrics": {
+            "evaluationMetric": "SILHOUETTE"
+        },
+        "custom_python": [],
+        "custom_mllib": []
+    },
+    "sampling": {
+        "extractBeforePrepare": true,
+        "selection": {
+            "useMemTable": false,
+            "filter": {
+                "distinct": false,
+                "enabled": false
+            },
+            "partitionSelectionMethod": "ALL",
+            "latestPartitionsN": 1,
+            "ordering": {
+                "enabled": false,
+                "rules": []
+            },
+            "samplingMethod": "HEAD_SEQUENTIAL",
+            "maxRecords": 100000,
+            "targetRatio": 0.02,
+            "ascending": true,
+            "withinFirstN": -1,
+            "maxReadUncompressedBytes": -1,
+            "seed": 1337
+        },
+        "instanceIdRefresher": 0
+    },
+    "id": "64Xarffk",
+    "initiator": "boubacar.sissoko@dataiku.com",
+    "diagnosticsSettings": {
+        "enabled": true,
+        "settings": [
+            {
+                "type": "ML_DIAGNOSTICS_DATASET_SANITY_CHECKS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_MODELING_PARAMETERS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_RUNTIME",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_REPRODUCIBILITY",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_TRAINING_OVERFIT",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_LEAKAGE_DETECTION",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_MODEL_CHECK",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_ML_ASSERTIONS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_ABNORMAL_PREDICTIONS_DETECTION",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_SCORING_DATASET_SANITY_CHECKS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_EVALUATION_DATASET_SANITY_CHECKS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_TIMESERIES_RESAMPLING_CHECKS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_CAUSAL_TREATMENT_CHECKS",
+                "enabled": true
+            },
+            {
+                "type": "ML_DIAGNOSTICS_CAUSAL_PROPENSITY_CHECKS",
+                "enabled": true
+            },
+            {
+                "type": "LLM_EVALUATION_COMPUTATION_ERROR",
+                "enabled": true
+            }
+        ]
+    },
+    "name": "Cluster data",
+    "backendType": "PY_MEMORY",
+    "maxConcurrentModelTraining": 2,
+    "gpuConfig": {
+        "params": {
+            "useGpu": false,
+            "gpuList": [
+                0
+            ],
+            "perGPUMemoryFraction": 0.5,
+            "gpuAllowGrowth": false
+        },
+        "disabledCapabilities": []
+    },
+    "envSelection": {
+        "envMode": "USE_BUILTIN_MODE"
+    },
+    "containerSelection": {
+        "containerMode": "INHERIT"
+    },
+    "sparkParams": {
+        "sparkConf": {
+            "inheritConf": "default",
+            "conf": []
+        },
+        "sparkUseGlobalMetastore": false,
+        "sparkPreparedDFStorageLevel": "MEMORY_AND_DISK",
+        "sparkRepartitionNonHDFS": 1,
+        "pipelineAllowStart": true,
+        "pipelineAllowMerge": true,
+        "sparkExecutionEngine": "SPARK_SUBMIT"
+    },
+    "sparkCheckpoint": "NONE",
+    "predictionDisplayScript": {
+        "steps": [],
+        "maxProcessedMemTableBytes": -1,
+        "columnsSelection": {
+            "mode": "ALL"
+        },
+        "columnOrder": [],
+        "columnWidthsByName": {},
+        "columnUseScientificNotationByName": {},
+        "coloring": {
+            "scheme": "MEANING_AND_STATUS",
+            "individualColumns": [],
+            "individualColumnsRules": [],
+            "valueColoringMode": "HASH",
+            "coloringGroups": []
+        },
+        "sorting": [],
+        "analysisColumnData": {},
+        "explorationSampling": {
+            "selection": {
+                "maxRecordsForDisplay": -1,
+                "maxStoredBytes": -1,
+                "timeout": -1,
+                "filter": {
+                    "distinct": false,
+                    "enabled": false
+                },
+                "partitionSelectionMethod": "ALL",
+                "latestPartitionsN": 1,
+                "ordering": {
+                    "enabled": false,
+                    "rules": []
+                },
+                "samplingMethod": "HEAD_SEQUENTIAL",
+                "maxRecords": 10000,
+                "targetRatio": 0.02,
+                "ascending": true,
+                "withinFirstN": -1,
+                "maxReadUncompressedBytes": -1
+            },
+            "autoRefreshSample": false,
+            "_refreshTrigger": 0
+        },
+        "vizSampling": {
+            "selection": {
+                "useMemTable": false,
+                "filter": {
+                    "distinct": false,
+                    "enabled": false
+                },
+                "partitionSelectionMethod": "ALL",
+                "latestPartitionsN": 1,
+                "ordering": {
+                    "enabled": false,
+                    "rules": []
+                },
+                "samplingMethod": "FULL",
+                "maxRecords": -1,
+                "targetRatio": 0.02,
+                "ascending": true,
+                "withinFirstN": -1,
+                "maxReadUncompressedBytes": -1
+            },
+            "autoRefreshSample": false,
+            "_refreshTrigger": 0
+        },
+        "exploreUIParams": {},
+        "globalSearchQuery": "",
+        "explorationFilters": [],
+        "previewMode": "ALL_ROWS"
+    },
+    "predictionDisplayCharts": [
+        {
+            "def": {
+                "type": "gauge",
+                "variant": "normal",
+                "name": "Count distinct of cluster_labels",
+                "userEditedName": false,
+                "displayWithEChartsByDefault": true,
+                "genericDimension0": [],
+                "genericDimension1": [],
+                "facetDimension": [],
+                "animationDimension": [],
+                "genericMeasures": [
+                    {
+                        "column": "cluster_labels",
+                        "function": "COUNTD",
+                        "type": "ALPHANUM",
+                        "displayed": true,
+                        "isA": "measure",
+                        "displayAxis": "axis1",
+                        "displayType": "column",
+                        "computeMode": "NORMAL",
+                        "computeModeDim": 0,
+                        "multiplier": "Auto",
+                        "digitGrouping": "DEFAULT",
+                        "useParenthesesForNegativeValues": false,
+                        "shouldFormatInPercentage": false,
+                        "hideTrailingZeros": true,
+                        "prefix": "",
+                        "suffix": "",
+                        "showValue": true,
+                        "showDisplayLabel": true,
+                        "labelPosition": "BOTTOM",
+                        "labelFontSize": 16,
+                        "percentile": 50.0,
+                        "isCustomPercentile": false,
+                        "kpiTextAlign": "CENTER",
+                        "kpiValueFontSizeMode": "RESPONSIVE",
+                        "kpiValueFontSize": 32,
+                        "responsiveTextAreaFill": 100,
+                        "valueTextFormatting": {
+                            "fontSize": 11,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "labelTextFormatting": {
+                            "fontSize": 11,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "valuesInChartDisplayOptions": {
+                            "displayValues": true,
+                            "textFormatting": {
+                                "fontSize": 11,
+                                "fontColor": "AUTO",
+                                "hasBackground": false,
+                                "backgroundColor": "#D9D9D9BF"
+                            },
+                            "addDetails": false,
+                            "additionalMeasures": []
+                        },
+                        "colorRules": []
+                    }
+                ],
+                "xDimension": [],
+                "yDimension": [],
+                "uaXDimension": [],
+                "uaYDimension": [],
+                "uaDimensionPair": [],
+                "uaSize": [],
+                "uaColor": [],
+                "uaShape": [],
+                "uaTooltip": [],
+                "groupDimension": [],
+                "xMeasure": [],
+                "yMeasure": [],
+                "colorMeasure": [],
+                "sizeMeasure": [],
+                "geometry": [],
+                "geoLayers": [
+                    {
+                        "geometry": [],
+                        "colorOptions": {
+                            "ccScaleMode": "NORMAL",
+                            "paletteType": "CONTINUOUS",
+                            "quantizationMode": "NONE",
+                            "numQuantizeSteps": 5,
+                            "paletteMiddleValue": 0.0,
+                            "heatDensityMapIntensity": 0.5,
+                            "heatDensityMapRadius": 0.5,
+                            "singleColor": "#2678B1",
+                            "transparency": 0.9,
+                            "colorPalette": "ryg1",
+                            "customPalette": {
+                                "id": "__dku_custom__",
+                                "name": "Custom Palette",
+                                "colors": [],
+                                "values": [],
+                                "fixedValues": false
+                            },
+                            "customColors": {}
+                        },
+                        "uaColor": []
+                    }
+                ],
+                "tooltipMeasures": [],
+                "boxplotBreakdownDim": [],
+                "boxplotValue": [],
+                "filters": [],
+                "xAxisFormatting": {
+                    "displayAxis": true,
+                    "showAxisTitle": true,
+                    "axisTitleFormatting": {
+                        "fontSize": 15,
+                        "fontColor": "#333",
+                        "hasBackground": false
+                    },
+                    "axisValuesFormatting": {
+                        "numberFormatting": {
+                            "multiplier": "Auto",
+                            "hideTrailingZeros": true,
+                            "digitGrouping": "DEFAULT",
+                            "useParenthesesForNegativeValues": false,
+                            "shouldFormatInPercentage": false,
+                            "prefix": "",
+                            "suffix": ""
+                        },
+                        "axisTicksFormatting": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        }
+                    },
+                    "ticksConfig": {
+                        "mode": "INTERVAL"
+                    },
+                    "customExtent": {
+                        "editMode": "AUTO",
+                        "manualExtent": [
+                            null,
+                            null
+                        ]
+                    },
+                    "isLogScale": false,
+                    "includeZero": true
+                },
+                "yAxesFormatting": [
+                    {
+                        "id": "y_left_0",
+                        "displayAxis": true,
+                        "showAxisTitle": true,
+                        "axisTitleFormatting": {
+                            "fontSize": 15,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "axisValuesFormatting": {
+                            "numberFormatting": {
+                                "multiplier": "Auto",
+                                "hideTrailingZeros": true,
+                                "digitGrouping": "DEFAULT",
+                                "useParenthesesForNegativeValues": false,
+                                "shouldFormatInPercentage": false,
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "axisTicksFormatting": {
+                                "fontSize": 12,
+                                "fontColor": "#333",
+                                "hasBackground": false
+                            }
+                        },
+                        "ticksConfig": {
+                            "mode": "INTERVAL"
+                        },
+                        "customExtent": {
+                            "editMode": "AUTO",
+                            "manualExtent": [
+                                null,
+                                null
+                            ]
+                        },
+                        "isLogScale": false,
+                        "includeZero": true
+                    },
+                    {
+                        "id": "y_right_0",
+                        "displayAxis": true,
+                        "showAxisTitle": true,
+                        "axisTitleFormatting": {
+                            "fontSize": 15,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "axisValuesFormatting": {
+                            "numberFormatting": {
+                                "multiplier": "Auto",
+                                "hideTrailingZeros": true,
+                                "digitGrouping": "DEFAULT",
+                                "useParenthesesForNegativeValues": false,
+                                "shouldFormatInPercentage": false,
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "axisTicksFormatting": {
+                                "fontSize": 12,
+                                "fontColor": "#333",
+                                "hasBackground": false
+                            }
+                        },
+                        "ticksConfig": {
+                            "mode": "INTERVAL"
+                        },
+                        "customExtent": {
+                            "editMode": "AUTO",
+                            "manualExtent": [
+                                null,
+                                null
+                            ]
+                        },
+                        "isLogScale": false,
+                        "includeZero": true
+                    }
+                ],
+                "radialAxisFormatting": {
+                    "showAxisTitle": false,
+                    "axisTitleFormatting": {
+                        "fontSize": 15,
+                        "fontColor": "#333",
+                        "hasBackground": false
+                    },
+                    "ticksConfig": {
+                        "mode": "INTERVAL"
+                    },
+                    "customExtent": {},
+                    "isLogScale": false,
+                    "includeZero": true
+                },
+                "smoothing": true,
+                "showLegend": true,
+                "strokeWidth": 2,
+                "fillOpacity": 0.6,
+                "tooltipOptions": {
+                    "display": true
+                },
+                "hexbinRadius": 20,
+                "hexbinNumber": 20,
+                "hexbinRadiusMode": "NUM_HEXAGONS",
+                "valuesInChartDisplayOptions": {
+                    "displayValues": false,
+                    "displayPieLabelsOrValues": true,
+                    "displayMode": "LABELS",
+                    "overlappingStrategy": "AUTO",
+                    "placementMode": "AUTO",
+                    "textFormatting": {
+                        "fontSize": 11,
+                        "fontColor": "AUTO",
+                        "hasBackground": false,
+                        "backgroundColor": "#D9D9D9BF"
+                    }
+                },
+                "stackedColumnsOptions": {
+                    "totalsInChartDisplayOptions": {
+                        "textFormatting": {
+                            "fontSize": 11,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "addDetails": false,
+                        "additionalMeasures": []
+                    }
+                },
+                "chartHeight": 200,
+                "singleXAxis": true,
+                "multiTooltips": false,
+                "animationFrameDuration": 3000,
+                "animationRepeat": true,
+                "colorMode": "UNIQUE_SCALE",
+                "colorOptions": {
+                    "ccScaleMode": "NORMAL",
+                    "paletteType": "CONTINUOUS",
+                    "numQuantizeSteps": 5,
+                    "paletteMiddleValue": 0.0,
+                    "heatDensityMapIntensity": 0.5,
+                    "heatDensityMapRadius": 0.5,
+                    "singleColor": "#1f77b4",
+                    "transparency": 0.9,
+                    "colorPalette": "default",
+                    "customPalette": {
+                        "id": "__dku_custom__",
+                        "name": "Custom Palette",
+                        "colors": [],
+                        "values": [],
+                        "fixedValues": false
+                    },
+                    "customColors": {}
+                },
+                "colorGroups": [],
+                "bubblesOptions": {
+                    "defaultRadius": 5.0,
+                    "singleShape": "FILLED_CIRCLE"
+                },
+                "computeMode": "NORMAL",
+                "xAxisMode": "NORMAL",
+                "yAxisMode": "NORMAL",
+                "pieOptions": {
+                    "donutHoleSize": 54.0
+                },
+                "scatterZoomOptions": {
+                    "scale": [
+                        1.0,
+                        1.0
+                    ],
+                    "translate": [
+                        0.0,
+                        0.0
+                    ],
+                    "chartWidth": 0.0,
+                    "enabled": true,
+                    "persisted": true
+                },
+                "linesZoomOptions": {
+                    "displayBrush": true,
+                    "enabled": true,
+                    "persisted": true
+                },
+                "scatterOptions": {
+                    "equalScales": false,
+                    "identityLine": false,
+                    "connectPoints": {
+                        "enabled": false,
+                        "splitBy": "COLOR",
+                        "lineFormatting": {
+                            "color": "#000",
+                            "size": 1
+                        }
+                    },
+                    "optimizeRendering": false,
+                    "regression": {
+                        "show": false,
+                        "displayFormula": false,
+                        "type": "LINEAR",
+                        "labelPosition": "INSIDE_END",
+                        "lineFormatting": {
+                            "color": "#000",
+                            "size": 1
+                        },
+                        "textFormatting": {
+                            "fontSize": 11,
+                            "fontColor": "#333",
+                            "hasBackground": false,
+                            "backgroundColor": "#D9D9D9BF"
+                        }
+                    },
+                    "numberOfRecords": 1000000.0
+                },
+                "scatterMPOptions": {
+                    "connectPoints": {
+                        "enabled": false,
+                        "splitBy": "COLOR",
+                        "lineFormatting": {
+                            "color": "#000",
+                            "size": 1
+                        }
+                    },
+                    "optimizeRendering": false,
+                    "pairColorOptions": {
+                        "singleColor": "#659a88",
+                        "transparency": 0.75,
+                        "colorPalette": "default",
+                        "customPalette": {
+                            "id": "__dku_custom__",
+                            "name": "Custom Palette",
+                            "colors": [],
+                            "values": [],
+                            "fixedValues": false
+                        },
+                        "customColors": {}
+                    },
+                    "numberOfRecords": 1000000.0
+                },
+                "mapOptions": {
+                    "tilesLayer": "cartodb-positron",
+                    "lockSquareGrid": false
+                },
+                "mapGridOptions": {
+                    "gridLonDeg": 0.5,
+                    "gridLatDeg": 0.5
+                },
+                "radarOptions": {
+                    "filled": false,
+                    "polygonsSource": "MEASURES",
+                    "lineStyle": {
+                        "width": 2.0,
+                        "type": "SOLID"
+                    }
+                },
+                "sankeyOptions": {
+                    "curveness": 0.5,
+                    "linkColorVariant": "GRADIENT",
+                    "nodeLabelFormatting": {
+                        "fontSize": 11,
+                        "fontColor": "AUTO",
+                        "hasBackground": false,
+                        "backgroundColor": "#D9D9D9BF"
+                    }
+                },
+                "gaugeOptions": {
+                    "min": {
+                        "sourceType": "Constant",
+                        "percentile": 0.0,
+                        "isCustomPercentile": false,
+                        "constantValue": 0.0,
+                        "constantDateValue": 0.0,
+                        "defaultConstantValue": 0.0,
+                        "ignoreExistingFilters": false
+                    },
+                    "max": {
+                        "sourceType": "Constant",
+                        "percentile": 0.0,
+                        "isCustomPercentile": false,
+                        "constantValue": 8.0,
+                        "constantDateValue": 0.0,
+                        "defaultConstantValue": 8.0,
+                        "ignoreExistingFilters": false
+                    },
+                    "ranges": [],
+                    "axis": {
+                        "ticksConfig": {
+                            "mode": "INTERVAL"
+                        },
+                        "axisValuesFormatting": {
+                            "numberFormatting": {
+                                "multiplier": "Auto",
+                                "hideTrailingZeros": true,
+                                "digitGrouping": "DEFAULT",
+                                "useParenthesesForNegativeValues": false,
+                                "shouldFormatInPercentage": false,
+                                "prefix": "",
+                                "suffix": ""
+                            },
+                            "axisTicksFormatting": {
+                                "fontSize": 12,
+                                "fontColor": "#333",
+                                "hasBackground": false
+                            }
+                        },
+                        "thickness": 30,
+                        "customRanges": false
+                    },
+                    "displayPointer": false
+                },
+                "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAACgCAYAAAAy2+FlAAAAAXNSR0IArs4c6QAACElJREFUeF7tnT1y3EYQRgeMxAMwoBTwHHZiq+RyxMy+iWTLma1MUhVvYmfMJSXkAXwCBpYCHkCKCBeWu+RyubsAZnqA+XoeI5eJn8brfurGAMttAj8QgIAsgUY2cgKHAAQCAlMEEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJw8QocAAlMDEBAmgMDCySN0CCAwNQABYQIILJy89dBPXp9/v+1SLl69+PkghI+bvzs+Onz0/5ygqOoyEFgk3Q8EbcJ34SbcCtv9956fy1c/He/7fbOU+ya0n7rtOtmRW6QoFunnp0gCd8K24eUQUXddRJ/A+y6+De0bpC6yPO6CQuCC8rOQthO2p6uOCTlF4M3zrIR+dnT415gY2DYfAQTOx3bQkXNIu35iS4HXj4vMg9KbfSMEzo748QlySzuFwMg8Q+FsOSUCT5iHKcVdXVauDrwLW9eZGbGnKyoEzsx6IW13T7tajMp8vs3DTy3w6vyIPE2iETgT5zm67bZLmUtgRM5UWBuHReAMnE/+OH85V8ctpQNvW8FmtLYvNgQ2ZFpK1516EWsMQkbrMbT6t0Xgfka9W5Qo7lyLWL2wQgidxLzxNYRU/zYI3M9o7xYljcsl3gPvg0c3Tiw+XqWMB1hy1y15hN4kfvsudvuG96/japEOHMGtyK7bhsttl3Lx24t/D0Lzw/rv2hB+jLjsrLvQjePwIvBIbie/n/9j+a7yyNN3N5C3ojbhbLXv1bvTi9HHCSF8uf66EPlmKXQn+pxyI/H4LCLwQGazjcydsAfhohM3VtSBl3i3WSd2J/VcQjehfc5IPSxrCDyA0+QjcydtE86mErYPwX/XXxefPmpC82fftla/pxsPI4nAPZwmk7cwaXdhmVJmJO6XGIH3MJpEXhFxNzGtxuzcXRmJ90uMwDv4ZJdXVNxtuLqunFNkJN4tMQJvYZNV3u7e9u3p3Qpy/5Cks0VOkZF4ex0g8AaXbPI66rj7/knJOVoj8WPyCLzGJIu8lYi7WVq5ujESPySNwEseWeR1PC4PHexziIzE9/QROISQRd4Qfi3lOe5Q2XJth8S5yPJ3oe3lrXRkHlKiX66/fbB8VZM3tioXePnH0/8eUnyDtmFk7sVk3Y1rl7jqEdr0gwnI2yvvagNLibuPIx4fPXk++OTONqxWYNP7XuQdrYWlxDUvalUpsKm8LFaNlne1Q/fMuA3Nh+gDrO1Y6yhdp8Cvzz9bFE1A3mSMlhI/PXpSXT1Xd8GG3ZfHRMn63h7ASuIa74erEthMXu55jdS9P4yVxLXdD9clsMXojLzm8lqvTtc0SlcjsEn3Rd5s8lpKXNMoXYXAJi9sIG92eW0lruPvatUhsMF3FV29O306WQVzopD62mUtXdi9wCajM4+LJv8nxWJRq4Znw/4FTl24YnSeXF6rUbqGLuxa4OTui7yzyXv/tlbaJ5i8d2HfAid2X+57Z/c3+SUP713YrcB03/nls4og9YMPnrswAu+oMrqvlX42x0lZlfbchV0KTPe1kaako6SuSnvtwgi8WaUsXJXk7YNY6MKPU+NT4JTFKwQuWOC0zw97fEfancBJ4zPyFiuvxWMlj2O0P4FTvoAbgQUEju/CHhez/AmcMD6z8ly8v4sA0+6FfX3IwZXAjM8aAqZGmbIi7W2M9iVwwvhM903Vatr9P19/a2PO6G2M9iVw7PjMvW+MC7Puwxh9i9+NwIzPs/o0+ckZoxH4rugYnyf3z+SEjNGeOjDjs4kUSgeJHaM93Qf7GaERWMk9k1hTxmgvb2W5EDjl/pfx2cSl2Q4SP0b7eB5ct8BtuLx6f/rLbNXHiZMJ1D5G+xA49vkvj4+SBZr7AAg8dwYMzn/C/a8BRc1D1H4f7KMDRwrM/a+mtOtRI7B4DlO+dQGBxZO/DL/mhSz5Dhy9As0Clg97Ez6d5OGDDfUKzAJW9QJ7+CpSBHZTxvVeSOyfnfXwRpa+wDxCqtfc5ZXHLmQhcAGlcxIrMF9YVkD2bEJAYBuOsxwFgWfBXtRJEbiodIwLBoHH8fK4NQILZzX2LSyeAQsnfUvosc+C1T+VpL+IxVtYvkyMvBoEjgQ3926LFzkifq7enp5F7MYuhRLoHiXFhPbs6DBqv5hz5dhHvgPngMIxIaBCAIFVMkWcENhCAIEpCwgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFDAIGpAQgIE0Bg4eQROgQQmBqAgDABBBZOHqFD4H9pLTLOTsYIrwAAAABJRU5ErkJggg==",
+                "useLiveProcessingIfAvailable": true,
+                "legendPlacement": "OUTER_RIGHT",
+                "legendFormatting": {
+                    "fontSize": 11,
+                    "fontColor": "#333",
+                    "hasBackground": false
+                },
+                "pivotTableOptions": {
+                    "displayEmptyValues": false,
+                    "showSidebar": true,
+                    "measureDisplayMode": "ROWS",
+                    "displayTotals": {
+                        "subTotals": {
+                            "rows": true,
+                            "columns": true
+                        },
+                        "grandTotal": {
+                            "row": true,
+                            "column": true
+                        }
+                    },
+                    "tableFormatting": {
+                        "showRowHeaders": true,
+                        "showRowMainHeaders": true,
+                        "rowMainHeaders": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "rowSubheaders": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "freezeRowHeaders": false,
+                        "showColumnHeaders": true,
+                        "showColumnMainHeaders": true,
+                        "columnMainHeaders": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "columnSubheaders": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "values": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "rowHeaders": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        },
+                        "columnHeaders": {
+                            "fontSize": 12,
+                            "fontColor": "#333",
+                            "hasBackground": false
+                        }
+                    },
+                    "areRowsExpandedByDefault": true,
+                    "areColumnExpandedByDefault": true,
+                    "rowIdByCustomExpandedStatus": {},
+                    "columnIdByCustomExpandedStatus": {},
+                    "columnIdByCustomWidth": {}
+                },
+                "gridlinesOptions": {
+                    "vertical": {
+                        "show": false,
+                        "lineFormatting": {
+                            "type": "FILLED",
+                            "color": "#d9d9d9",
+                            "size": 1
+                        }
+                    },
+                    "horizontal": {
+                        "show": true,
+                        "displayAxis": {
+                            "type": "LEFT_Y_AXIS"
+                        },
+                        "lineFormatting": {
+                            "type": "FILLED",
+                            "color": "#d9d9d9",
+                            "size": 1
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "customMeasures": [],
+    "labels": []
 }

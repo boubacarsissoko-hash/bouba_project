@@ -1,41 +1,42 @@
 {
-  "name": "DuckduckgoMCP",
-  "type": "GenericStdioMCPClient",
-  "params": {
-    "codeEnvSelection": {
-      "envMode": "EXPLICIT_ENV",
-      "envName": "py-313-MCP"
+    "name": "DuckduckgoMCP",
+    "type": "GenericStdioMCPClient",
+    "params": {
+        "codeEnvSelection": {
+            "envMode": "EXPLICIT_ENV",
+            "envName": "py-313-MCP"
+        },
+        "containerExecSelection": {
+            "containerMode": "NONE",
+            "containerConf": "CPU-L-1-cpu-8Gb-Ram"
+        },
+        "command": "python",
+        "args": [
+            "duckduckgo-mcp-server-main/duckduckgo-mcp-server-main/src/duckduckgo_mcp_server/server.py"
+        ],
+        "env": [],
+        "subtoolsEnabledByDefault": true,
+        "subtoolsStateOverride": {},
+        "initTimeout": 300,
+        "requestTimeout": 3600
     },
-    "containerExecSelection": {
-      "containerMode": "NONE",
-      "containerConf": "CPU-L-1-cpu-8Gb-Ram"
+    "quickTestQuery": {
+        "input": {},
+        "context": {},
+        "subtoolName": "name of the subtool to use, must be enabled"
     },
-    "useCodeEnvPythonAsCommand": true,
-    "command": "uvx",
-    "args": [
-      "duckduckgo-mcp-server-main/duckduckgo-mcp-server-main/src/duckduckgo_mcp_server/server.py"
-    ],
-    "env": [],
-    "subtoolsEnabledByDefault": true,
-    "subtoolsStateOverride": {}
-  },
-  "quickTestQuery": {
-    "input": {},
-    "context": {},
-    "subtoolName": "name of the subtool to use, must be enabled"
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "find info or links on the internet",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "find info or links on the internet",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1761232925254
     },
-    "lastModifiedOn": 1761232925254
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    }
 }

@@ -1,47 +1,48 @@
 {
-  "name": "googlesearchmcp",
-  "type": "GenericStdioMCPClient",
-  "params": {
-    "codeEnvSelection": {
-      "envMode": "EXPLICIT_ENV",
-      "envName": "py-313-MCP"
+    "name": "googlesearchmcp",
+    "type": "GenericStdioMCPClient",
+    "params": {
+        "codeEnvSelection": {
+            "envMode": "EXPLICIT_ENV",
+            "envName": "py-313-MCP"
+        },
+        "containerExecSelection": {
+            "containerMode": "NONE",
+            "containerConf": "CPU-L-1-cpu-8Gb-Ram"
+        },
+        "command": "npx",
+        "args": [
+            "google-maps-mcp-server"
+        ],
+        "env": [
+            {
+                "name": "GOOGLE_MAPS_API_KEY",
+                "value": "AIzaSyA5NfI8UKUf98WjPIAhqJp3xagL8gJ9JXI",
+                "secret": false
+            }
+        ],
+        "subtoolsEnabledByDefault": true,
+        "subtoolsStateOverride": {},
+        "initTimeout": 300,
+        "requestTimeout": 3600
     },
-    "containerExecSelection": {
-      "containerMode": "NONE",
-      "containerConf": "CPU-L-1-cpu-8Gb-Ram"
+    "quickTestQuery": {
+        "input": {},
+        "context": {},
+        "subtoolName": "name of the subtool to use, must be enabled"
     },
-    "useCodeEnvPythonAsCommand": false,
-    "command": "npx",
-    "args": [
-      "google-maps-mcp-server"
-    ],
-    "env": [
-      {
-        "name": "GOOGLE_MAPS_API_KEY",
-        "value": "AIzaSyA5NfI8UKUf98WjPIAhqJp3xagL8gJ9JXI",
-        "secret": false
-      }
-    ],
-    "subtoolsEnabledByDefault": true,
-    "subtoolsStateOverride": {}
-  },
-  "quickTestQuery": {
-    "input": {},
-    "context": {},
-    "subtoolName": "name of the subtool to use, must be enabled"
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "A bike advisor specializing in purchasing quality bikes and planning cycling trips around Paris. Provides recommendations and trip ideas tailored to cyclists of all levels.",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "A bike advisor specializing in purchasing quality bikes and planning cycling trips around Paris. Provides recommendations and trip ideas tailored to cyclists of all levels.",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1761232050222
     },
-    "lastModifiedOn": 1761232050222
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    }
 }
