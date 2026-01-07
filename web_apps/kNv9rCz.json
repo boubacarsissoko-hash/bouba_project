@@ -12,6 +12,7 @@
     },
     "nbProcesses": 1,
     "backendAPIAccessEnabled": false,
+    "backendFramework": "FLASK",
     "libraries": [
       "jquery",
       "dataiku",
@@ -148,7 +149,7 @@
     "sql_retrieval_table_list": [
       "bike_trip_route_prepared_scored_clustered"
     ],
-    "llm_id": "openai:OpenAI:gpt-4.1",
+    "llm_id": "openai:OpenAI:gpt-5",
     "logging_dataset": "Conversation_History_Data",
     "user_profile_dataset": "user_profiles",
     "sql_retrieval_connection": "managed-snowflake",
@@ -172,7 +173,7 @@
     "pptx_as_image_resize_ratio": 0.1
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:U6WlLQnEXTZMqLSR1cJdJ+qFRGBKJh9M/XaBjbVMK42tgdJkXAE0WSJhH9KT+3s/Wy1lMf7jTZ+3tzPRT8MrVfpjuLCAaz224aHLZ1Jl8NtZU/AqLYg/",
+  "apiKey": "e:AES:X2:evfrqGgT5sfrwJHgpv6X8cVcbuFJG9sCVX3KDdVqoku/Vpp342c7ThDt7eB4xcTka6NXqS7UltUWsDhyQlhmekDYeDuoCzM1JO0g+wmz/QEYGm4DIxj8",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
