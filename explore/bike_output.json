@@ -190,20 +190,25 @@
       "copySelectionFromScript": true,
       "engineType": "LINO",
       "def": {
+        "id": "fb0c1cdd",
         "type": "grouped_columns",
         "variant": "normal",
-        "name": "Count by started_at_parsed and ended_at_parsed",
+        "name": "Count by started_at_parsed and started_at_parsed",
         "userEditedName": false,
         "displayWithEChartsByDefault": true,
         "genericDimension0": [
           {
-            "column": "started_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -211,45 +216,36 @@
             "oneTickPerBin": "AUTO",
             "filters": [],
             "isA": "dimension",
-            "possibleSorts": [
-              {
-                "type": "NATURAL",
-                "label": "Natural ordering",
-                "sortAscending": true
-              },
-              {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
-                "label": "Count of records, descending"
-              },
-              {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
-                "label": "Count of records, ascending",
-                "sortAscending": true
-              }
-            ],
             "sort": {
               "type": "NATURAL",
+              "sortId": "NATURAL",
               "label": "Natural ordering",
               "sortAscending": true
             },
+            "prefix": "",
+            "suffix": "",
             "multiplier": "Auto",
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "started_at_parsed",
+            "type": "DATE"
           }
         ],
         "genericDimension1": [
           {
-            "column": "ended_at_parsed",
-            "type": "DATE",
             "numParams": {
-              "emptyBinsMode": "AVERAGE"
+              "mode": "FIXED_NB",
+              "emptyBinsMode": "AVERAGE",
+              "binSize": 1.0,
+              "niceBounds": false,
+              "customBinValues": [],
+              "nbBins": 10
             },
             "dateParams": {
-              "mode": "AUTOMATIC"
+              "mode": "AUTOMATIC",
+              "maxBinNumberForAutomaticMode": 0
             },
             "maxValues": 0,
             "generateOthersCategory": true,
@@ -257,34 +253,21 @@
             "oneTickPerBin": "AUTO",
             "filters": [],
             "isA": "dimension",
-            "possibleSorts": [
-              {
-                "type": "NATURAL",
-                "label": "Natural ordering",
-                "sortAscending": true
-              },
-              {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
-                "label": "Count of records, descending"
-              },
-              {
-                "type": "AGGREGATION",
-                "measureIdx": 0,
-                "label": "Count of records, ascending",
-                "sortAscending": true
-              }
-            ],
             "sort": {
               "type": "NATURAL",
+              "sortId": "NATURAL",
               "label": "Natural ordering",
               "sortAscending": true
             },
+            "prefix": "",
+            "suffix": "",
             "multiplier": "Auto",
             "hideTrailingZeros": true,
             "digitGrouping": "DEFAULT",
             "useParenthesesForNegativeValues": false,
-            "shouldFormatInPercentage": false
+            "shouldFormatInPercentage": false,
+            "column": "ended_at_parsed",
+            "type": "DATE"
           }
         ],
         "facetDimension": [],
@@ -297,6 +280,8 @@
             "isA": "measure",
             "displayAxis": "axis1",
             "displayType": "column",
+            "isUnaggregated": false,
+            "uaComputeMode": "STACK",
             "computeMode": "NORMAL",
             "computeModeDim": 0,
             "multiplier": "Auto",
@@ -304,10 +289,11 @@
             "useParenthesesForNegativeValues": false,
             "shouldFormatInPercentage": false,
             "hideTrailingZeros": true,
+            "prefix": "",
+            "suffix": "",
             "showValue": true,
             "showDisplayLabel": true,
             "labelPosition": "BOTTOM",
-            "labelFontSize": 16,
             "percentile": 50.0,
             "isCustomPercentile": false,
             "kpiTextAlign": "CENTER",
@@ -320,7 +306,7 @@
               "hasBackground": false
             },
             "labelTextFormatting": {
-              "fontSize": 11,
+              "fontSize": 16,
               "fontColor": "#333",
               "hasBackground": false
             },
@@ -333,11 +319,18 @@
                 "backgroundColor": "#D9D9D9BF"
               },
               "addDetails": false,
-              "additionalMeasures": []
+              "additionalMeasures": [],
+              "placementMode": "AUTO",
+              "spacing": 2
             },
             "colorRules": []
           }
         ],
+        "genericHierarchyDimension": [],
+        "yHierarchyDimension": [],
+        "xHierarchyDimension": [],
+        "groupHierarchyDimension": [],
+        "boxplotBreakdownHierarchyDimension": [],
         "xDimension": [],
         "yDimension": [],
         "uaXDimension": [],
@@ -500,10 +493,12 @@
         ],
         "radialAxisFormatting": {
           "showAxisTitle": false,
-          "axisTitleFormatting": {
-            "fontSize": 15,
-            "fontColor": "#333",
-            "hasBackground": false
+          "axisValuesFormatting": {
+            "axisTicksFormatting": {
+              "fontSize": 15,
+              "fontColor": "#333",
+              "hasBackground": false
+            }
           },
           "ticksConfig": {
             "mode": "INTERVAL"
@@ -527,7 +522,6 @@
           "displayPieLabelsOrValues": true,
           "displayMode": "LABELS",
           "overlappingStrategy": "AUTO",
-          "spacing": 2,
           "placementMode": "AUTO",
           "textFormatting": {
             "fontSize": 11,
@@ -544,6 +538,7 @@
               "hasBackground": false
             },
             "addDetails": false,
+            "placementMode": "AUTO",
             "additionalMeasures": []
           }
         },
@@ -584,6 +579,9 @@
         "pieOptions": {
           "donutHoleSize": 54.0
         },
+        "drilldownOptions": {
+          "displayBreadcrumb": true
+        },
         "scatterZoomOptions": {
           "scale": [
             1.0,
@@ -596,6 +594,10 @@
           "chartWidth": 0.0,
           "enabled": true,
           "persisted": true
+        },
+        "waterfallOptions": {
+          "totalBarDisplayMode": "RIGHT",
+          "totalBarLabel": ""
         },
         "linesZoomOptions": {
           "displayBrush": true,
@@ -727,7 +729,7 @@
           },
           "displayPointer": false
         },
-        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAAzZJREFUeF7tmz1oU1EUx89trFW0OlihSyWIDoYQh3awOGWoYunQQRTculQREdxCcHhTHNwdOrROCoqioIJ2SDd16FL8QOwQUASdFBy0TXPlPfKCH03uy8tLaY+/zOee987/d/73vL7eZ4SfagWM6uooTgCsvAkADGDlCigvDwcDWLkCysvDwQBWroDy8nAwgJUroLw8HAxg5QooLw8HA1i5AsrLw8FdAmzni+fC1GasdKtLl3GmBbBTongBdr7wVES2izWvzYlrl+Jl6XzVfwnYensOifTkGg7zvt7vXMo/MwA4aUXbyGev7j4iqdSNYImR28b7NtPG8kihAG4h04PnX86u2dpRP8QaeXh6dPBlJFUjBgE4olDdCvMB16R2wc9fEykAOL7Sm3IGAzg+0L9XApgZnFw3Rc2Eg6Mq5Y7DwTjY3SVJR+Dg5BTFwVvUwbm53LGwDZamll40awkAb1HA2ZvZ6yIy4oMdqAyMLXgL1fUgAxjAyc2DqJmYwW6lcHALjTS8qgQwgOv/S3HvBhsewRbtlhwH4+D4Dh4qPsqG+n0oTbxy91t7ETjYrVdXHXyg8LhkrB31b8Ps3HWq4uV/uG8pegSA3VoBmC06/haNg90O6/aRHRyMg3FwXYEteegOB+NgHIyDm7iAhywestwKtIjg72C3fMxgZjAzmBnMDHbvlU0ieNHBDI7dPP5CZjAzmBnMDGYGx95GmcHM4NjNwwx2SMepSodAv7+qPHlwcHJyaG9womN8/PDPjtqyvnhD32T19t2V4xdng0v3f1ozIzOrSdQQbtGrNfs28+7elTDn8uXlRDTq6lN02ivv8G94n/T3TE9IQ5Dp4eGqMcZ2KtCT97bv88dK8NVFWtLVfN6s+1lG3OvYO5KSN9IbrN+f2SaZM40jRybvJXItW/YCjZ6tfE8VK+WV8F4Xzy8m0kDpuXSQ3/9VpipNj0xtyk9X4oJj3b8KAFh5VwAYwMoVUF4eDgawcgWUl4eDAaxcAeXl4WAAK1dAeXk4GMDKFVBeHg4GsHIFlJeHgwGsXAHl5eFgACtXQHl5OBjAyhVQXh4OBrByBZSXh4MBrFwB5eXhYOWAfwExxxWNqLhHnwAAAABJRU5ErkJggg\u003d\u003d",
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAADEElEQVR4AeyTMW9TMRSFrwMIiZ0BhrwiscAfQGJnQFVYmZhhZkgoLF3oUKniX/ADSNKlQszM7CA6ZGKlAiSe++KmihTZ0b19z7J934ly/RI/+/ie88kDwkd1AgCsGi8RAAOw8gSU28MNBmDlCSi3hxsMwMoTUG6vrzdYOda1PQBeZ6HyFwCrxLo2lQzwzmT+shrPPnLr3rt5tW4bv7gJJAPsGjR0h7jlNmCQJpAWsLTbAtYP38wPqsnshFtE1sS0VTzgajJ9Lan7e8e3Ywa60r7ePLnVLI33LR7wRTRmRMQt6tVHCeBeMROZ3QAs2qtq8XA8fyKpUswD8IqUMfTIGPuWW3f3p7dWW7N+AHDWeNo3B8DtM8xaAYCzxtO+OQBun2HWCgCcNZ72zQFw+wyzVgBgh0fvAMB62TpnAOxi0DsAsF62zhkAuxj0DgCsl61zBsAuBr0DAOtl65wBsItB77AdsF7fvXEGwMpRAzAAK09AuT3cYABWnoBye7jBAKw8AeX2cIN9gBXNAbAimD4rAOxLJYO5nfH0laRCLQNwKJnU8wN6YI15zit6FmoXgEPJKJkHYCUgQzYAOJSMknkAVgIyZAOAQ8komRcBVuK5VzbEgIfjTy+qyew9t4Z7xw97lWhmZsWAV/0/bp7capbimyqBqwJO1S/OFSYAwMLASlsOwKURE/YLwMLASlt+BcA3FtaaA25d+2d/+0KpLX3naizX/f1Te3WsHXxbvufW2c3/AR36ytVYrlvsj858vqimL8v33CIyljyfuh7MuBpNBh88Em5KDPj08Onn08PdE279ONr96U7aGLj7L9ctjka/NiTc38v33GcIzLb9vnfucM/gW7ttziPhprbt8b1zmzyDGLBHA1MZJwDAGcPpojUA7iLFjDUAOGM4XbQGwF2kmLEGAGcMp4vWALiLFDPWAOCM4XTRWhvAXZwPjcgJAHDkgFPLA3BqApHPB+DIAaeWB+DUBCKfD8CRA04tD8CpCUQ+H4AjB5xaHoDlBIraAcBF4ZI3C8DyzIraAcBF4ZI3ew4AAP//sos35gAAAAZJREFUAwCGJCe/wA9wzQAAAABJRU5ErkJggg\u003d\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
@@ -824,5 +826,7 @@
   "interactiveSearch": {
     "savedQueries": []
   },
-  "customMeasures": []
+  "customMeasures": [],
+  "reusableDimensions": [],
+  "hierarchies": []
 }
