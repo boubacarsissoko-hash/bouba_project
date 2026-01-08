@@ -50,7 +50,7 @@
   "config": {
     "LLMs": [
       {
-        "llm_id": "openai:OpenAI:gpt-5"
+        "llm_id": "openai:OpenAI:gpt-5-mini"
       }
     ],
     "number_of_documents_to_retrieve": 10,
@@ -130,7 +130,7 @@
     "graph_generation_llm_id": "openai:OpenAI:gpt-5"
   },
   "name": "agent hub bike",
-  "apiKey": "e:AES:X2:JPSdu+xqmBivSXEM8GLT4VtOx98pVgUxqx+FE1FOEywcBI85GX+eZai3EjNhhzFsVuLMkXUSjsFV+yV07Gtm4ZhbitmBV+RoyYBex5c8cSpACCcLUK7X",
+  "apiKey": "e:AES:X2:H3R+NvSVZzimRLDgPWDFTRGInWCBWTMMCbMCO3/g/O8GYdcfPJN4Xt/8IXZFtSJGqQSFnB8TUBrGDJ9pJ3O49muczhUY/FvfxBk8kR0czpZoLVGv0XGR",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
