@@ -1,50 +1,41 @@
 {
-  "name": "Dataset_unsampled_tool",
-  "type": "DatasetRowLookup",
-  "params": {
-    "retrievalMode": "SINGLE_RECORD",
-    "maxRecords": 5,
-    "datasetRef": "bike_trip_route",
-    "usableLookupColumns": [
-      "ride_id",
-      "Bike_type",
-      "started_at_parsed",
-      "Day_type",
-      "weekdays",
-      "Day_period",
-      "duration_time",
-      "Started_at_hour",
-      "ended_at_parsed",
-      "start_station_name",
-      "end_station_name",
-      "member_casual",
-      "Distance",
-      "time",
-      "itinerary"
-    ]
-  },
-  "quickTestQuery": {
-    "input": {
-      "filter": {
-        "column": "\u003cCOLUMN_NAME\u003e",
-        "operator": "EQUALS",
-        "value": "\u003cVALUE\u003e"
-      }
+    "name": "Dataset_unsampled_tool",
+    "type": "DatasetRowLookup",
+    "params": {
+        "retrievalMode": "SINGLE_RECORD",
+        "maxRecords": 5,
+        "datasetRef": "bike_trip_route",
+        "usableLookupColumns": [
+            "ride_id",
+            "Bike_type",
+            "started_at_parsed",
+            "Day_type",
+            "weekdays",
+            "Day_period",
+            "duration_time",
+            "Started_at_hour",
+            "ended_at_parsed",
+            "start_station_name",
+            "end_station_name",
+            "member_casual",
+            "Distance",
+            "time",
+            "itinerary"
+        ]
     },
-    "context": {}
-  },
-  "dkuProperties": [],
-  "additionalDescriptionForLLM": "Utilise ce tool pour rechercher une ou plusieurs lignes spécifiques dans un dataset, en appliquant des conditions sur une ou plusieurs colonnes. Ce tool est particulièrement utile lorsque la requête porte sur l’exploration de données volumineuses, telles que le **classement des usages** ou l’analyse des **habitudes des utilisateurs**.\n\nActive ce tool lorsque :\n- Tu dois **extraire des enregistrements précis** selon des critères définis (ex. : utilisateur le plus actif, stations les plus utilisées, trajets les plus fréquents).\n- L’utilisateur te demande des **analyses par tri, filtrage ou regroupement**, basées sur les données du dataset.\n- Tu dois **explorer, classer ou comparer** des comportements d’usage à grande échelle (fréquence, durée, type d’utilisateur, jour de la semaine, etc.).\n\nConsignes d\u0027utilisation :\n1. Applique les **filtres et conditions** correspondant exactement à la demande (ex. : utilisateur \u003d ‘abonné’, durée \u003e 15 min, date \u003e 2024-01-01).\n2. Si nécessaire, **trie les résultats** (par exemple : par nombre de trajets, durée totale, etc.).\n3. Retourne uniquement les **lignes ou extraits pertinents**, sans surcharger la réponse.\n4. Indique si les résultats ont été **partiels, tronqués ou résumés**, selon la taille des données.\n\nExemples de cas d’usage :\n- “Quels sont les 10 utilisateurs avec le plus de trajets enregistrés ?”\n- “Classe les stations selon leur fréquence d’utilisation.”\n- “Trouve tous les trajets effectués par un utilisateur spécifique un jour donné.”\n- “Liste les types de trajets les plus fréquents en semaine.”\n\nCe tool est particulièrement adapté pour répondre à des **requêtes exploratoires complexes** ou à des analyses basées sur **de grandes quantités de données structurées**.\n\nsi on te demande d\u0027utilser plusieurs tools en meme temps fait le",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
+    "dkuProperties": [],
+    "additionalDescriptionForLLM": "Utilise ce tool pour rechercher une ou plusieurs lignes sp\u00e9cifiques dans un dataset, en appliquant des conditions sur une ou plusieurs colonnes. Ce tool est particuli\u00e8rement utile lorsque la requ\u00eate porte sur l\u2019exploration de donn\u00e9es volumineuses, telles que le **classement des usages** ou l\u2019analyse des **habitudes des utilisateurs**.\n\nActive ce tool lorsque :\n- Tu dois **extraire des enregistrements pr\u00e9cis** selon des crit\u00e8res d\u00e9finis (ex. : utilisateur le plus actif, stations les plus utilis\u00e9es, trajets les plus fr\u00e9quents).\n- L\u2019utilisateur te demande des **analyses par tri, filtrage ou regroupement**, bas\u00e9es sur les donn\u00e9es du dataset.\n- Tu dois **explorer, classer ou comparer** des comportements d\u2019usage \u00e0 grande \u00e9chelle (fr\u00e9quence, dur\u00e9e, type d\u2019utilisateur, jour de la semaine, etc.).\n\nConsignes d'utilisation :\n1. Applique les **filtres et conditions** correspondant exactement \u00e0 la demande (ex. : utilisateur = \u2018abonn\u00e9\u2019, dur\u00e9e > 15 min, date > 2024-01-01).\n2. Si n\u00e9cessaire, **trie les r\u00e9sultats** (par exemple : par nombre de trajets, dur\u00e9e totale, etc.).\n3. Retourne uniquement les **lignes ou extraits pertinents**, sans surcharger la r\u00e9ponse.\n4. Indique si les r\u00e9sultats ont \u00e9t\u00e9 **partiels, tronqu\u00e9s ou r\u00e9sum\u00e9s**, selon la taille des donn\u00e9es.\n\nExemples de cas d\u2019usage :\n- \u201cQuels sont les 10 utilisateurs avec le plus de trajets enregistr\u00e9s ?\u201d\n- \u201cClasse les stations selon leur fr\u00e9quence d\u2019utilisation.\u201d\n- \u201cTrouve tous les trajets effectu\u00e9s par un utilisateur sp\u00e9cifique un jour donn\u00e9.\u201d\n- \u201cListe les types de trajets les plus fr\u00e9quents en semaine.\u201d\n\nCe tool est particuli\u00e8rement adapt\u00e9 pour r\u00e9pondre \u00e0 des **requ\u00eates exploratoires complexes** ou \u00e0 des analyses bas\u00e9es sur **de grandes quantit\u00e9s de donn\u00e9es structur\u00e9es**.\n\nsi on te demande d'utilser plusieurs tools en meme temps fait le",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1745013209792
     },
-    "lastModifiedOn": 1745013209792
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
+    },
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"filter\": {\n      \"column\": \"<COLUMN_NAME>\",\n      \"operator\": \"EQUALS\",\n      \"value\": \"<VALUE>\"\n    }\n  },\n  \"context\": {}\n}"
 }

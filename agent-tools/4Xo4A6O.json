@@ -20,11 +20,6 @@
         "initTimeout": 300,
         "requestTimeout": 3600
     },
-    "quickTestQuery": {
-        "input": {},
-        "context": {},
-        "subtoolName": "name of the subtool to use, must be enabled"
-    },
     "dkuProperties": [],
     "additionalDescriptionForLLM": "find info or links on the internet",
     "creationTag": {
@@ -38,5 +33,6 @@
     "customFields": {},
     "checklists": {
         "checklists": []
-    }
+    },
+    "quickTestQueryStr": "{\n  \"input\": {},\n  \"context\": {},\n  \"subtoolName\": \"name of the subtool to use, must be enabled\"\n}"
 }

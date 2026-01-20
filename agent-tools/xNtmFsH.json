@@ -1,42 +1,37 @@
 {
-  "name": "Search_tool",
-  "type": "Custom_agent_tool_google-search-tool_google-search-tool",
-  "params": {
-    "config": {
-      "google_search_api_connection": {
-        "mode": "PRESET",
-        "name": "Preset 1"
-      },
-      "cx": "8755fedff01ae4fab"
+    "name": "Search_tool",
+    "type": "Custom_agent_tool_google-search-tool_google-search-tool",
+    "params": {
+        "config": {
+            "google_search_api_connection": {
+                "mode": "PRESET",
+                "name": "Preset 1"
+            },
+            "cx": "8755fedff01ae4fab"
+        },
+        "containerExecSelection": {
+            "containerMode": "INHERIT"
+        }
     },
-    "containerExecSelection": {
-      "containerMode": "INHERIT"
-    }
-  },
-  "quickTestQuery": {
-    "input": {
-      "q": "What is AutoARIMA in time series forecasting?"
+    "dkuProperties": [
+        {
+            "name": "",
+            "value": "",
+            "secret": false
+        }
+    ],
+    "additionalDescriptionForLLM": "Utilise ce tool pour effectuer une recherche sur le web via Google lorsque l\u2019utilisateur te demande de trouver des informations en ligne **qui ne sont pas disponibles dans le projet ou le dataset actuel**.\n\n\nsi on te demande d'utilser plusieurs tools en meme temps fait le \n\nCe tool est con\u00e7u pour r\u00e9pondre \u00e0 des requ\u00eates n\u00e9cessitant :\n- Des donn\u00e9es \u00e0 jour (par exemple : actualit\u00e9s, m\u00e9t\u00e9o actuelle, \u00e9v\u00e9nements en cours, statistiques r\u00e9centes),\n- Des liens externes pertinents (par exemple : liens vers des pages officielles, articles, ressources de r\u00e9f\u00e9rence),\n- Des compl\u00e9ments d'information non couverts dans les jeux de donn\u00e9es du projet (ex. : description d\u2019une nouvelle API, r\u00e9glementation locale sur les pistes cyclables, documentation d\u2019un outil tiers).\n\nQuand tu utilises ce tool :\n1. Formule une **requ\u00eate Google claire et pr\u00e9cise**, en lien direct avec la demande de l\u2019utilisateur.\n2. Analyse rapidement les r\u00e9sultats pour fournir les **informations les plus pertinentes et fiables**.\n3. Si n\u00e9cessaire, **partage un ou plusieurs liens directs** vers des pages utiles.\n4. Indique que la r\u00e9ponse provient du web et non du dataset projet, pour que l\u2019utilisateur sache qu\u2019il s\u2019agit d\u2019une ressource externe.\n\nN\u2019utilise pas ce tool si la r\u00e9ponse peut \u00eatre enti\u00e8rement formul\u00e9e \u00e0 partir des donn\u00e9es d\u00e9j\u00e0 disponibles dans le projet. Privil\u00e9gie toujours les ressources internes sauf si une recherche externe est explicitement demand\u00e9e ou n\u00e9cessaire.\n\nExemples de cas d\u2019usage :\n- \u201cTrouve les derni\u00e8res statistiques sur l\u2019usage du v\u00e9lo \u00e0 New York en 2025.\u201d\n- \u201cDonne-moi un lien vers la carte interactive officielle des pistes cyclables de NYC.\u201d\n- \u201cQuels sont les effets de la nouvelle r\u00e9glementation sur les v\u00e9los \u00e9lectriques ?\u201d\n- \u201cTrouve la documentation Google Maps API pour int\u00e9grer une visualisation.\u201d\n\nCe tool est activ\u00e9 uniquement lorsque la demande concerne une recherche web ou une ressource externe introuvable dans le projet.",
+    "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+            "login": "boubacar.sissoko@dataiku.com"
+        },
+        "lastModifiedOn": 1744732361809
     },
-    "context": {}
-  },
-  "dkuProperties": [
-    {
-      "name": "",
-      "value": "",
-      "secret": false
-    }
-  ],
-  "additionalDescriptionForLLM": "Utilise ce tool pour effectuer une recherche sur le web via Google lorsque l’utilisateur te demande de trouver des informations en ligne **qui ne sont pas disponibles dans le projet ou le dataset actuel**.\n\n\nsi on te demande d\u0027utilser plusieurs tools en meme temps fait le \n\nCe tool est conçu pour répondre à des requêtes nécessitant :\n- Des données à jour (par exemple : actualités, météo actuelle, événements en cours, statistiques récentes),\n- Des liens externes pertinents (par exemple : liens vers des pages officielles, articles, ressources de référence),\n- Des compléments d\u0027information non couverts dans les jeux de données du projet (ex. : description d’une nouvelle API, réglementation locale sur les pistes cyclables, documentation d’un outil tiers).\n\nQuand tu utilises ce tool :\n1. Formule une **requête Google claire et précise**, en lien direct avec la demande de l’utilisateur.\n2. Analyse rapidement les résultats pour fournir les **informations les plus pertinentes et fiables**.\n3. Si nécessaire, **partage un ou plusieurs liens directs** vers des pages utiles.\n4. Indique que la réponse provient du web et non du dataset projet, pour que l’utilisateur sache qu’il s’agit d’une ressource externe.\n\nN’utilise pas ce tool si la réponse peut être entièrement formulée à partir des données déjà disponibles dans le projet. Privilégie toujours les ressources internes sauf si une recherche externe est explicitement demandée ou nécessaire.\n\nExemples de cas d’usage :\n- “Trouve les dernières statistiques sur l’usage du vélo à New York en 2025.”\n- “Donne-moi un lien vers la carte interactive officielle des pistes cyclables de NYC.”\n- “Quels sont les effets de la nouvelle réglementation sur les vélos électriques ?”\n- “Trouve la documentation Google Maps API pour intégrer une visualisation.”\n\nCe tool est activé uniquement lorsque la demande concerne une recherche web ou une ressource externe introuvable dans le projet.",
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
+    "tags": [],
+    "customFields": {},
+    "checklists": {
+        "checklists": []
     },
-    "lastModifiedOn": 1744732361809
-  },
-  "tags": [],
-  "customFields": {},
-  "checklists": {
-    "checklists": []
-  }
+    "quickTestQueryStr": "{\n  \"input\": {\n    \"q\": \"What is AutoARIMA in time series forecasting?\"\n  },\n  \"context\": {}\n}"
 }
