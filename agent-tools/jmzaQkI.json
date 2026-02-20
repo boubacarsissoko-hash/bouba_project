@@ -24,7 +24,8 @@
         "subtoolsEnabledByDefault": true,
         "subtoolsStateOverride": {},
         "initTimeout": 300,
-        "requestTimeout": 3600
+        "requestTimeout": 3600,
+        "imageHandlingMode": "ONLY_ADD_AS_ARTIFACT"
     },
     "dkuProperties": [],
     "additionalDescriptionForLLM": "A bike advisor specializing in purchasing quality bikes and planning cycling trips around Paris. Provides recommendations and trip ideas tailored to cyclists of all levels.",

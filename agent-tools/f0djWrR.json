@@ -18,7 +18,8 @@
         "subtoolsEnabledByDefault": true,
         "subtoolsStateOverride": {},
         "initTimeout": 300,
-        "requestTimeout": 3600
+        "requestTimeout": 3600,
+        "imageHandlingMode": "ONLY_ADD_AS_ARTIFACT"
     },
     "dkuProperties": [],
     "creationTag": {
