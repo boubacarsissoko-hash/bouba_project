@@ -1241,10 +1241,10 @@
         "mode": "SQL",
         "id": "ikyrHQoEnHIS",
         "runOn": 1772570640200,
-        "runIn": 2053,
+        "runIn": 450,
         "runBy": "boubacar.sissoko@dataiku.com",
         "connection": "managed-snowflake",
-        "state": "RUNNING",
+        "state": "DONE",
         "futureId": "kaE5aJNa",
         "hash": "10b6c4536ecc13510a344c29f49e1838",
         "querySettings": {
