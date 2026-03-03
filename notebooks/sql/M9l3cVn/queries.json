@@ -994,6 +994,28 @@
         },
         "sql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 1000",
         "expandedSql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 1000"
+      },
+      {
+        "mode": "SQL",
+        "id": "i8LbaI4EKXZs",
+        "runOn": 1772570262085,
+        "runIn": 2177,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "sIUg92UH",
+        "hash": "457c263ab10fd1623412fac8929b16af",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 500",
+        "expandedSql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 500"
       }
     ]
   }
