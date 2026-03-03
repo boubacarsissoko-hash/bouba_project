@@ -23,7 +23,7 @@
       "id": "sPOIufjj1okd",
       "type": "QUERY",
       "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 19:06:46 GMT",
-      "code": "SELECT \"ride_id\", \n       \"start_lat\", \n       \"start_lng\", \n       \"end_lat\", \n       \"end_lng\", \n       6371 * 2 * ASIN(SQRT(POWER(SIN(RADIANS((\"end_lat\" - \"start_lat\") / 2)), 2) + COS(RADIANS(\"start_lat\")) * COS(RADIANS(\"end_lat\")) * POWER(SIN(RADIANS((\"end_lng\" - \"start_lng\") / 2)), 2))) AS \"calculated_distance_km\",\n       \"Time_in_min\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nORDER BY \"ride_id\";\"Distance_in_km\"\"Distance_in_km\"",
+      "code": "SELECT \"ride_id\", \"Distance_in_km\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nORDER BY \"Distance_in_km\" DESC\nLIMIT 3;",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
