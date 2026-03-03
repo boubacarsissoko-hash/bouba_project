@@ -1,0 +1,19 @@
+{
+  "name": "Studio",
+  "libName": "Studio",
+  "templateId": "studio",
+  "params": {},
+  "owner": "boubacar.sissoko@dataiku.com",
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1772572177757
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
