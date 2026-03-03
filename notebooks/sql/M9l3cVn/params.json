@@ -33,20 +33,6 @@
         "statementsParseMode": "SPLIT",
         "statementsExecutionMode": "PREPARED"
       }
-    },
-    {
-      "id": "91kdbf56f1q",
-      "type": "QUERY",
-      "code": "SELECT \"Bike_type\", AVG(\"Time_in_min\") AS \"Average_Time_in_min\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_JOINED\"\nGROUP BY \"Bike_type\"\nORDER BY \"Bike_type\";",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
     }
   ],
   "automationLocal": false,
