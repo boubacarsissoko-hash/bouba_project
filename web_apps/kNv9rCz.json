@@ -75,7 +75,6 @@
     "show_kb_advanced_settings": false,
     "knowledge_bank_system_prompt": "Given the following specific context, please give a short answer to the question at the end, If you don\u0027t know the answer, just say that you don\u0027t know, don\u0027t try to make up an answer.",
     "knowledge_retrieval_k": 3,
-    "knowledge_retrieval_search_type": "similarity",
     "knowledge_retrieval_mmr_k": 20,
     "knowledge_retrieval_mmr_diversity": 0.25,
     "knowledge_retrieval_score_threshold": 0.5,
@@ -158,10 +157,11 @@
     "undefined": "",
     "default_user_language": "French",
     "pdf_as_image_resize_ratio": 0.1,
-    "pptx_as_image_resize_ratio": 0.1
+    "pptx_as_image_resize_ratio": 0.1,
+    "dss_knowledge_retrieval_score_threshold": 0
   },
   "name": "agent_search",
-  "apiKey": "e:AES:X2:vYoZaclFAqn2XExwVEyuOGmslqXZ4fuLjs43IxoIGQgawX8t+2h6GiRyuRHJ+5VeKo8MsZ/tmS1HmzIUCmfGGFrxxANGRT5swIYy13Pe7IcjB6y5Q5iz",
+  "apiKey": "e:AES:X2:mSs4YF89aZ9oeXsYYUVhoHy3d7mjmInyRK49dXvUE8Y5efuE+JDE6jmlqJKUk1sTV25is6Edwj/YW+Q5A41rtvlTkizMeRVOYXCPD3kMjHtBe6Ma+KAA",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
