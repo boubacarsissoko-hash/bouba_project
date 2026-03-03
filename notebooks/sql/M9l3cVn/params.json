@@ -23,7 +23,7 @@
       "id": "sPOIufjj1okd",
       "type": "QUERY",
       "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 19:06:46 GMT",
-      "code": "SELECT AVG(\"Speed\") AS \"average_speed\" FROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\";",
+      "code": "SELECT \"bike_type\", AVG(\"Speed\") AS \"average_speed\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
