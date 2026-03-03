@@ -23,7 +23,7 @@
       "id": "IcVoEuMKgkUG",
       "type": "QUERY",
       "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 14:26:52 GMT",
-      "code": "",
+      "code": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"cluster_models\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
