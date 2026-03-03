@@ -5,6 +5,19 @@
   "recipeId": "compute_sql_test",
   "cells": [
     {
+      "id": "tbi0ycso8rb",
+      "type": "MARKDOWN",
+      "querySettings": {
+        "addLimitToStatement": true,
+        "statementsOutOfTransaction": false,
+        "inheritConf": "default",
+        "extraConf": [],
+        "addDkuUdf": false,
+        "statementsParseMode": "SPLIT",
+        "statementsExecutionMode": "PREPARED"
+      }
+    },
+    {
       "id": "9sLzsrkvXGHv",
       "type": "QUERY",
       "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 13:26:40 GMT",
