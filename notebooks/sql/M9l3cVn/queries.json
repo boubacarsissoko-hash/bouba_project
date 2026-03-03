@@ -22,6 +22,28 @@
         },
         "sql": "SELECT \"cluster\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster\"\nORDER BY \"count\" DESC",
         "expandedSql": "SELECT \"cluster\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster\"\nORDER BY \"count\" DESC"
+      },
+      {
+        "mode": "SQL",
+        "id": "mznELztyx1S4",
+        "runOn": 1772544563454,
+        "runIn": 581,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "vsTUFhND",
+        "hash": "00f480a67722df87194c4aae0ff959a3",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"Distance\", RANK() OVER (ORDER BY \"Distance\" ASC) AS \"rank\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nORDER BY \"Distance\" ASC",
+        "expandedSql": "SELECT \"Distance\", RANK() OVER (ORDER BY \"Distance\" ASC) AS \"rank\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nORDER BY \"Distance\" ASC"
       }
     ]
   }
