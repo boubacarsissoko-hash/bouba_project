@@ -1,7 +1,6 @@
 {
   "typeBadges": {
     "LLM": [
-      "RECIPE:compute_bike_trip_route_prepared_joined_v2_generated",
       "RECIPE:evaluate_Conversation_History_Data",
       "WEB_APP:kNv9rCz"
     ],
