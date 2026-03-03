@@ -22,7 +22,7 @@
     {
       "id": "ud8tcgsk1st",
       "type": "QUERY",
-      "code": "SELECT \"weekdays\", \"Speed\" \nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nORDER BY \"weekdays\"",
+      "code": "SELECT \"Season\", \"Speed\" \nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nORDER BY \"Season\"",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
