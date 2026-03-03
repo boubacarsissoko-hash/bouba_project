@@ -36,7 +36,7 @@
     {
       "id": "6yutp663lhw",
       "type": "QUERY",
-      "code": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 100",
+      "code": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 1000",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
