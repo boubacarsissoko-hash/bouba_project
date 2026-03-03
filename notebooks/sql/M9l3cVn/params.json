@@ -8,7 +8,7 @@
       "id": "9sLzsrkvXGHv",
       "type": "QUERY",
       "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 13:26:40 GMT",
-      "code": "SELECT \"Distance\", RANK() OVER (ORDER BY \"Distance\" ASC) AS \"rank\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nORDER BY \"Distance\" ASC",
+      "code": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
