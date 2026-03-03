@@ -506,6 +506,28 @@
         },
         "sql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
         "expandedSql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC"
+      },
+      {
+        "mode": "SQL",
+        "id": "QRolEcJbrWXR",
+        "runOn": 1772569009492,
+        "runIn": 531,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "S6DY8UPW",
+        "hash": "9b848465eda9679575c4a39a239b179d",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
+        "expandedSql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC"
       }
     ],
     "sPOIufjj1okd": [
@@ -794,6 +816,28 @@
         },
         "sql": "SELECT \"bike_type\", COUNT(*) AS \"occurrences\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";",
         "expandedSql": "SELECT \"bike_type\", COUNT(*) AS \"occurrences\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";"
+      },
+      {
+        "mode": "SQL",
+        "id": "Qdy04JuvXWKo",
+        "runOn": 1772569009508,
+        "runIn": 510,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "pIMaLa5K",
+        "hash": "c745ac39f93fcc7da08fe3672afa2e88",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"ride_id\", \n       \"start_lat\", \n       \"start_lng\", \n       \"end_lat\", \n       \"end_lng\", \n       6371 * 2 * ASIN(SQRT(POWER(SIN(RADIANS((\"end_lat\" - \"start_lat\") / 2)), 2) + COS(RADIANS(\"start_lat\")) * COS(RADIANS(\"end_lat\")) * POWER(SIN(RADIANS((\"end_lng\" - \"start_lng\") / 2)), 2))) AS \"calculated_distance_km\",\n       \"Time_in_min\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nORDER BY \"ride_id\";",
+        "expandedSql": "SELECT \"ride_id\", \n       \"start_lat\", \n       \"start_lng\", \n       \"end_lat\", \n       \"end_lng\", \n       6371 * 2 * ASIN(SQRT(POWER(SIN(RADIANS((\"end_lat\" - \"start_lat\") / 2)), 2) + COS(RADIANS(\"start_lat\")) * COS(RADIANS(\"end_lat\")) * POWER(SIN(RADIANS((\"end_lng\" - \"start_lng\") / 2)), 2))) AS \"calculated_distance_km\",\n       \"Time_in_min\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nORDER BY \"ride_id\";"
       }
     ],
     "wEym8kH8PqXG": [
@@ -894,6 +938,28 @@
         "connection": "managed-snowflake",
         "state": "DONE",
         "futureId": "fZDz8zB6",
+        "hash": "cd9219f7f78ce03a2cc8dc3c260f37ab",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"bike_type\", SUM(DATEDIFF(\u0027minute\u0027, \"started_at_parsed\", \"ended_at_parsed\")) AS \"total_time_minutes\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nWHERE \"bike_type\" IN (\u0027electric_bike\u0027, \u0027classic_bike\u0027)\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";",
+        "expandedSql": "SELECT \"bike_type\", SUM(DATEDIFF(\u0027minute\u0027, \"started_at_parsed\", \"ended_at_parsed\")) AS \"total_time_minutes\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nWHERE \"bike_type\" IN (\u0027electric_bike\u0027, \u0027classic_bike\u0027)\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";"
+      },
+      {
+        "mode": "SQL",
+        "id": "vRMz65gOvROK",
+        "runOn": 1772569009521,
+        "runIn": 515,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "48apIl6u",
         "hash": "cd9219f7f78ce03a2cc8dc3c260f37ab",
         "querySettings": {
           "addLimitToStatement": true,
