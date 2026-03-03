@@ -1104,6 +1104,28 @@
         },
         "sql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\",\n  MIN(\"start_lat\") AS \"start_lat\",\n  MIN(\"start_lng\") AS \"start_lng\",\n  MIN(\"end_lat\") AS \"end_lat\",\n  MIN(\"end_lng\") AS \"end_lng\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 10",
         "expandedSql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\",\n  MIN(\"start_lat\") AS \"start_lat\",\n  MIN(\"start_lng\") AS \"start_lng\",\n  MIN(\"end_lat\") AS \"end_lat\",\n  MIN(\"end_lng\") AS \"end_lng\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 10"
+      },
+      {
+        "mode": "SQL",
+        "id": "e1y7bKXRLuBG",
+        "runOn": 1772570499010,
+        "runIn": 3475,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "i9xA7XhE",
+        "hash": "56c327244823a8e7ffe6e28151285573",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\",\n  MIN(\"start_lat\") AS \"start_lat\",\n  MIN(\"start_lng\") AS \"start_lng\",\n  MIN(\"end_lat\") AS \"end_lat\",\n  MIN(\"end_lng\") AS \"end_lng\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 250",
+        "expandedSql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\",\n  MIN(\"start_lat\") AS \"start_lat\",\n  MIN(\"start_lng\") AS \"start_lng\",\n  MIN(\"end_lat\") AS \"end_lat\",\n  MIN(\"end_lng\") AS \"end_lng\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 250"
       }
     ]
   }
