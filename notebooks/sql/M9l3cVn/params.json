@@ -22,6 +22,7 @@
     {
       "id": "ud8tcgsk1st",
       "type": "QUERY",
+      "code": "SELECT * FROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
