@@ -37,6 +37,7 @@
     {
       "id": "91kdbf56f1q",
       "type": "QUERY",
+      "code": "\"Bike_type\"",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
