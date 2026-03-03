@@ -603,10 +603,10 @@
         "mode": "SQL",
         "id": "PQF75roXQnL0",
         "runOn": 1772568572867,
-        "runIn": -1,
+        "runIn": 603,
         "runBy": "boubacar.sissoko@dataiku.com",
         "connection": "managed-snowflake",
-        "state": "RUNNING",
+        "state": "FAILED",
         "futureId": "CnRakQav",
         "hash": "c49deba324fc9c3c6c7bf71a8e214c28",
         "querySettings": {
