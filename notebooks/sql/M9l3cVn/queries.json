@@ -770,6 +770,28 @@
         },
         "sql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
         "expandedSql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC"
+      },
+      {
+        "mode": "SQL",
+        "id": "UxAGuHW5FdBx",
+        "runOn": 1772570887906,
+        "runIn": 436,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "GKBp5LJx",
+        "hash": "9b848465eda9679575c4a39a239b179d",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
+        "expandedSql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC"
       }
     ],
     "ud8tcgsk1st": [
@@ -992,6 +1014,28 @@
         },
         "sql": "SELECT \"weekdays\", AVG(\"Distance_in_km\") AS \"Average_Distance_in_km\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"weekdays\"\nORDER BY \"weekdays\"",
         "expandedSql": "SELECT \"weekdays\", AVG(\"Distance_in_km\") AS \"Average_Distance_in_km\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"weekdays\"\nORDER BY \"weekdays\""
+      },
+      {
+        "mode": "SQL",
+        "id": "BC4xKI4lUHpm",
+        "runOn": 1772570887921,
+        "runIn": 1079,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "CSxuHWsN",
+        "hash": "bd55d199f2b00ab575d5efcba7520f4d",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"weekdays\", COUNT(\"ride_id\") AS \"Total_Uses\", AVG(COUNT(\"ride_id\")) OVER () AS \"Average_Uses\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"weekdays\"\nORDER BY \"weekdays\"",
+        "expandedSql": "SELECT \"weekdays\", COUNT(\"ride_id\") AS \"Total_Uses\", AVG(COUNT(\"ride_id\")) OVER () AS \"Average_Uses\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"weekdays\"\nORDER BY \"weekdays\""
       }
     ],
     "6yutp663lhw": [
@@ -1312,6 +1356,28 @@
         "connection": "managed-snowflake",
         "state": "DONE",
         "futureId": "HVzcV98w",
+        "hash": "10b6c4536ecc13510a344c29f49e1838",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\",\n  MIN(\"start_lat\") AS \"start_lat\",\n  MIN(\"start_lng\") AS \"start_lng\",\n  MIN(\"end_lat\") AS \"end_lat\",\n  MIN(\"end_lng\") AS \"end_lng\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 100",
+        "expandedSql": "SELECT\n  \"itinerary\",\n  COUNT(*) AS \"usage_count\",\n  MIN(\"start_lat\") AS \"start_lat\",\n  MIN(\"start_lng\") AS \"start_lng\",\n  MIN(\"end_lat\") AS \"end_lat\",\n  MIN(\"end_lng\") AS \"end_lng\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nGROUP BY \"itinerary\"\nORDER BY \"usage_count\" DESC\nLIMIT 100"
+      },
+      {
+        "mode": "SQL",
+        "id": "nAdKruJyUyUX",
+        "runOn": 1772570887934,
+        "runIn": 445,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "fL6VDWtO",
         "hash": "10b6c4536ecc13510a344c29f49e1838",
         "querySettings": {
           "addLimitToStatement": true,
