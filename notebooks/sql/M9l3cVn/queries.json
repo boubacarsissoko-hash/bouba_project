@@ -511,10 +511,10 @@
         "mode": "SQL",
         "id": "QRolEcJbrWXR",
         "runOn": 1772569009492,
-        "runIn": 531,
+        "runIn": 476,
         "runBy": "boubacar.sissoko@dataiku.com",
         "connection": "managed-snowflake",
-        "state": "RUNNING",
+        "state": "DONE",
         "futureId": "S6DY8UPW",
         "hash": "9b848465eda9679575c4a39a239b179d",
         "querySettings": {
