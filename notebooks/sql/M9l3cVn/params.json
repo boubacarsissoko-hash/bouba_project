@@ -36,7 +36,7 @@
     {
       "id": "6yutp663lhw",
       "type": "QUERY",
-      "code": "SELECT DISTINCT\n  \"start_station_name\" AS \"station_name\",\n  \"start_lat\" AS \"latitude\",\n  \"start_lng\" AS \"longitude\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nUNION\nSELECT DISTINCT\n  \"end_station_name\" AS \"station_name\",\n  \"end_lat\" AS \"latitude\",\n  \"end_lng\" AS \"longitude\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nORDER BY \"station_name\"",
+      "code": "SELECT DISTINCT\n  \"start_station_name\" AS \"station_name\",\n  \"start_geopoint\" AS \"geopoint\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nUNION\nSELECT DISTINCT\n  \"end_station_name\" AS \"station_name\",\n  \"end_geopoint\" AS \"geopoint\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED_CLUSTERED\"\nORDER BY \"station_name\"",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
