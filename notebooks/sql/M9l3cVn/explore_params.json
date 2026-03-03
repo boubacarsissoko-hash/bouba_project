@@ -1219,6 +1219,7 @@
                 "defaultRadius": 5.0,
                 "singleShape": "FILLED_CIRCLE"
               },
+              "computeMode": "NORMAL",
               "xAxisMode": "NORMAL",
               "yAxisMode": "NORMAL",
               "pieOptions": {
@@ -1642,6 +1643,107 @@
             "hierarchies": []
           }
         ]
+      }
+    },
+    "ud8tcgsk1st": {
+      "script": {
+        "steps": [],
+        "maxProcessedMemTableBytes": -1,
+        "columnsSelection": {
+          "mode": "ALL",
+          "list": [
+            {
+              "name": "weekdays",
+              "d": true
+            },
+            {
+              "name": "Total_Uses",
+              "d": true
+            },
+            {
+              "name": "Average_Uses",
+              "d": true
+            }
+          ]
+        },
+        "columnOrder": [],
+        "columnWidthsByName": {
+          "weekdays": 106,
+          "Total_Uses": 120,
+          "Average_Uses": 134
+        },
+        "columnUseScientificNotationByName": {},
+        "coloring": {
+          "scheme": "COLORING_GROUPS",
+          "individualColumns": [],
+          "individualColumnsRules": [],
+          "valueColoringMode": "HASH",
+          "coloringGroups": []
+        },
+        "sorting": [
+          {
+            "column": "Total_Uses",
+            "ascending": true
+          }
+        ],
+        "analysisColumnData": {},
+        "explorationSampling": {
+          "selection": {
+            "maxRecordsForDisplay": -1,
+            "maxStoredBytes": -1,
+            "timeout": -1,
+            "filter": {
+              "distinct": false,
+              "enabled": false
+            },
+            "partitionSelectionMethod": "ALL",
+            "latestPartitionsN": 1,
+            "ordering": {
+              "enabled": false,
+              "rules": []
+            },
+            "samplingMethod": "HEAD_SEQUENTIAL",
+            "maxRecords": 10000,
+            "targetRatio": 0.02,
+            "ascending": true,
+            "withinFirstN": -1,
+            "maxReadUncompressedBytes": -1
+          },
+          "autoRefreshSample": false,
+          "_refreshTrigger": 0
+        },
+        "vizSampling": {
+          "selection": {
+            "useMemTable": false,
+            "filter": {
+              "distinct": false,
+              "enabled": false
+            },
+            "partitionSelectionMethod": "ALL",
+            "latestPartitionsN": 1,
+            "ordering": {
+              "enabled": false,
+              "rules": []
+            },
+            "samplingMethod": "FULL",
+            "maxRecords": -1,
+            "targetRatio": 0.02,
+            "ascending": true,
+            "withinFirstN": -1,
+            "maxReadUncompressedBytes": -1
+          },
+          "autoRefreshSample": false,
+          "_refreshTrigger": 0
+        },
+        "exploreUIParams": {
+          "autoRefresh": true
+        },
+        "globalSearchQuery": "",
+        "explorationFilters": [],
+        "previewMode": "ALL_ROWS"
+      },
+      "chartParams": {
+        "charts": []
       }
     }
   }
