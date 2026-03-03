@@ -142,5 +142,41 @@
     "key": "sha256:lKXaMpg9:0ccf0cd7dbd122e656840be5eed883ccc449337f07e645c6aa14f010948d5de9",
     "label": "Key for Web app agent hub bike(tbAgiKW)",
     "createdOn": 1761231527340
+  },
+  {
+    "execSQLLike": false,
+    "localDatasets": [
+      {
+        "datasets": [],
+        "privileges": [
+          "READ_DATA",
+          "READ_METADATA",
+          "READ_SCHEMA"
+        ]
+      }
+    ],
+    "projectPrivileges": {
+      "admin": false,
+      "editPermissions": false,
+      "readProjectContent": true,
+      "writeProjectContent": false,
+      "exportDatasetsData": false,
+      "readDashboards": false,
+      "writeDashboards": false,
+      "moderateDashboards": false,
+      "publishToDataCollections": false,
+      "shareToWorkspaces": false,
+      "runScenarios": false,
+      "manageDashboardAuthorizations": false,
+      "manageExposedElements": false,
+      "manageAdditionalDashboardUsers": false,
+      "executeApp": false
+    },
+    "onBehalf": "CoMiJca",
+    "expiresOn": 0,
+    "id": "YIDQUl2llfqpKA15",
+    "key": "sha256:UtofnCWr:1f7db5d4c2e29ef225a78fb9184be9596716a1100039f23133029fbe089ad268",
+    "label": "Key for Web app Plugin skin(CoMiJca)",
+    "createdOn": 1772572677389
   }
 ]
