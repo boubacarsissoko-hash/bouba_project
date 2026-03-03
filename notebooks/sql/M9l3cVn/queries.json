@@ -220,6 +220,28 @@
         },
         "sql": "SELECT \"cluster\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster\"\nORDER BY \"count\" DESC",
         "expandedSql": "SELECT \"cluster\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster\"\nORDER BY \"count\" DESC"
+      },
+      {
+        "mode": "SQL",
+        "id": "r5DO7s56ZurN",
+        "runOn": 1772565465686,
+        "runIn": 557,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "QygnMI6O",
+        "hash": "9b848465eda9679575c4a39a239b179d",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
+        "expandedSql": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC"
       }
     ],
     "sPOIufjj1okd": [
@@ -244,6 +266,28 @@
         },
         "sql": "SELECT *\n  FROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"",
         "expandedSql": "SELECT *\n  FROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\""
+      },
+      {
+        "mode": "SQL",
+        "id": "YdNAYfF2f0e7",
+        "runOn": 1772565465699,
+        "runIn": 1776,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "Z5yLRfbP",
+        "hash": "c49deba324fc9c3c6c7bf71a8e214c28",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT \"bike_type\", SUM(DATEDIFF(\u0027minute\u0027, \"start_time\", \"end_time\")) AS \"total_time_minutes\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nWHERE \"bike_type\" IN (\u0027electric_bike\u0027, \u0027classic_bike\u0027)\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";",
+        "expandedSql": "SELECT \"bike_type\", SUM(DATEDIFF(\u0027minute\u0027, \"start_time\", \"end_time\")) AS \"total_time_minutes\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nWHERE \"bike_type\" IN (\u0027electric_bike\u0027, \u0027classic_bike\u0027)\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";"
       }
     ]
   }
