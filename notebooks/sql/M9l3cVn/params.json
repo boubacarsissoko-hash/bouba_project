@@ -1,0 +1,38 @@
+{
+  "analyzedDataset": "BIKE.bike_trip_route_prepared_joined_weather_scored",
+  "connection": "managed-snowflake",
+  "name": "notebook editor for compute_sql_test",
+  "recipeId": "compute_sql_test",
+  "cells": [
+    {
+      "id": "9sLzsrkvXGHv",
+      "type": "QUERY",
+      "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 13:26:40 GMT",
+      "code": "SELECT *\n  FROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"",
+      "querySettings": {
+        "addLimitToStatement": true,
+        "statementsOutOfTransaction": false,
+        "inheritConf": "default",
+        "extraConf": [],
+        "addDkuUdf": false,
+        "statementsParseMode": "SPLIT",
+        "statementsExecutionMode": "PREPARED"
+      }
+    }
+  ],
+  "automationLocal": false,
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "boubacar.sissoko@dataiku.com"
+    },
+    "lastModifiedOn": 1772544400435
+  },
+  "tags": [
+    "recipe-editor"
+  ],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
