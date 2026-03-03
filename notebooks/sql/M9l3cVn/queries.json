@@ -882,6 +882,28 @@
         },
         "sql": "SELECT \"ride_id\", \"Distance_in_km\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nORDER BY \"Distance_in_km\" DESC\nLIMIT 3;",
         "expandedSql": "SELECT \"ride_id\", \"Distance_in_km\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nORDER BY \"Distance_in_km\" DESC\nLIMIT 3;"
+      },
+      {
+        "mode": "SQL",
+        "id": "NSLEp2CiAexk",
+        "runOn": 1772569265217,
+        "runIn": 733,
+        "runBy": "boubacar.sissoko@dataiku.com",
+        "connection": "managed-snowflake",
+        "state": "RUNNING",
+        "futureId": "qJD3vkYf",
+        "hash": "db6588e56dce3d132bef039875a10694",
+        "querySettings": {
+          "addLimitToStatement": true,
+          "statementsOutOfTransaction": false,
+          "inheritConf": "default",
+          "extraConf": [],
+          "addDkuUdf": false,
+          "statementsParseMode": "SPLIT",
+          "statementsExecutionMode": "PREPARED"
+        },
+        "sql": "SELECT * FROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED\"\nORDER BY \"Distance_in_km\" DESC\nLIMIT 3;",
+        "expandedSql": "SELECT * FROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED\"\nORDER BY \"Distance_in_km\" DESC\nLIMIT 3;"
       }
     ],
     "wEym8kH8PqXG": [
