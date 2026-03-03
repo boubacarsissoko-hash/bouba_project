@@ -924,7 +924,7 @@
         "charts": [
           {
             "def": {
-              "id": "7a9a8d21",
+              "id": "8600b3dd",
               "type": "geom_map",
               "variant": "normal",
               "name": "New chart",
@@ -961,12 +961,12 @@
                     {
                       "treatAsAlphanum": false,
                       "isA": "ua",
-                      "adminLevel": 2,
+                      "adminLevel": 0,
                       "multiplier": "Auto",
                       "useParenthesesForNegativeValues": false,
                       "shouldFormatInPercentage": false,
-                      "column": "geopoint",
-                      "type": "GEOPOINT"
+                      "column": "itinerary",
+                      "type": "GEOMETRY"
                     }
                   ],
                   "colorOptions": {
@@ -987,12 +987,7 @@
                       "values": [],
                       "fixedValues": false
                     },
-                    "customColors": {
-                      "m_increase_undefined_1": "#8ABA00",
-                      "m_decrease_undefined_1": "#FF3545",
-                      "m_others_undefined_1": "#F4D717",
-                      "m_total_undefined_1": "#00C2DE"
-                    }
+                    "customColors": {}
                   },
                   "uaColor": []
                 },
@@ -1016,12 +1011,7 @@
                       "values": [],
                       "fixedValues": false
                     },
-                    "customColors": {
-                      "m_increase_undefined_1": "#8ABA00",
-                      "m_decrease_undefined_1": "#FF3545",
-                      "m_others_undefined_1": "#F4D717",
-                      "m_total_undefined_1": "#00C2DE"
-                    }
+                    "customColors": {}
                   },
                   "uaColor": []
                 }
@@ -1222,12 +1212,7 @@
                   "values": [],
                   "fixedValues": false
                 },
-                "customColors": {
-                  "m_increase_undefined_1": "#8ABA00",
-                  "m_decrease_undefined_1": "#FF3545",
-                  "m_others_undefined_1": "#F4D717",
-                  "m_total_undefined_1": "#00C2DE"
-                }
+                "customColors": {}
               },
               "colorGroups": [],
               "bubblesOptions": {
