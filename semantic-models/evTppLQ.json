@@ -1,6 +1,27 @@
 {
   "name": "Semantic",
-  "versions": [],
+  "versions": [
+    {
+      "id": "v1",
+      "description": "",
+      "created": {
+        "on": "2026-03-03T21:17:59.931477+00:00",
+        "by": "boubacar.sissoko@dataiku.com"
+      },
+      "entities": [],
+      "relationships": [],
+      "goldenQueries": [],
+      "glossaryTerms": [],
+      "glossaryBindings": [],
+      "indexingSettings": {
+        "maxDistinctValuesPerAttribute": 1000,
+        "maxScannedRowsForSQLDatasets": -1,
+        "maxScannedRowsForNonSQLDatasets": 1000000
+      },
+      "privateEditorData": {},
+      "sqlGenerationConfig": {}
+    }
+  ],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
