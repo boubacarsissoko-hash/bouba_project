@@ -709,10 +709,10 @@
         "mode": "SQL",
         "id": "kyd3TTadsmin",
         "runOn": 1772570382234,
-        "runIn": 491,
+        "runIn": 494,
         "runBy": "boubacar.sissoko@dataiku.com",
         "connection": "managed-snowflake",
-        "state": "RUNNING",
+        "state": "DONE",
         "futureId": "ZmithUpw",
         "hash": "9b848465eda9679575c4a39a239b179d",
         "querySettings": {
