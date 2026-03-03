@@ -823,10 +823,10 @@
         "mode": "SQL",
         "id": "ZCCkGYK9iCkz",
         "runOn": 1772568782393,
-        "runIn": 466,
+        "runIn": 491,
         "runBy": "boubacar.sissoko@dataiku.com",
         "connection": "managed-snowflake",
-        "state": "RUNNING",
+        "state": "DONE",
         "futureId": "rI3znP2O",
         "hash": "cd9219f7f78ce03a2cc8dc3c260f37ab",
         "querySettings": {
