@@ -20,25 +20,8 @@
       }
     },
     {
-      "id": "sPOIufjj1okd",
+      "id": "ud8tcgsk1st",
       "type": "QUERY",
-      "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 19:06:46 GMT",
-      "code": "SELECT * FROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_SCORED\"\nORDER BY \"Distance_in_km\" DESC\nLIMIT 3;",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
-      "id": "wEym8kH8PqXG",
-      "type": "QUERY",
-      "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 20:09:24 GMT",
-      "code": "SELECT \"bike_type\", SUM(DATEDIFF(\u0027minute\u0027, \"started_at_parsed\", \"ended_at_parsed\")) AS \"total_time_minutes\"\nFROM \"ONLINE_2DFD924F_INT2\".\"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED\"\nWHERE \"bike_type\" IN (\u0027electric_bike\u0027, \u0027classic_bike\u0027)\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
