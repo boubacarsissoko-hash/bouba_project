@@ -5,94 +5,10 @@
   "recipeId": "compute_sql_test",
   "cells": [
     {
-      "id": "tbi0ycso8rb",
-      "type": "MARKDOWN",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
       "id": "9sLzsrkvXGHv",
       "type": "QUERY",
       "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 13:26:40 GMT",
       "code": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
-      "id": "IcVoEuMKgkUG",
-      "type": "QUERY",
-      "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 14:26:52 GMT",
-      "code": "SELECT \"cluster_labels\", COUNT(*) AS \"count\"\nFROM \"PUBLIC\".\"cluster_models\"\nGROUP BY \"cluster_labels\"\nORDER BY \"count\" DESC",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
-      "id": "lL4HEE2NpWgn",
-      "type": "QUERY",
-      "name": "Created from \u0027compute_sql_test\u0027 recipe on Tue, 3 Mar 2026 14:32:30 GMT",
-      "code": "",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
-      "id": "svd875gjo39",
-      "type": "QUERY",
-      "code": "",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
-      "id": "zzrjlosus2",
-      "type": "QUERY",
-      "code": "",
-      "querySettings": {
-        "addLimitToStatement": true,
-        "statementsOutOfTransaction": false,
-        "inheritConf": "default",
-        "extraConf": [],
-        "addDkuUdf": false,
-        "statementsParseMode": "SPLIT",
-        "statementsExecutionMode": "PREPARED"
-      }
-    },
-    {
-      "id": "6d48ce411ss",
-      "type": "QUERY",
       "querySettings": {
         "addLimitToStatement": true,
         "statementsOutOfTransaction": false,
