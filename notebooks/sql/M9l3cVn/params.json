@@ -46,6 +46,21 @@
         "statementsParseMode": "SPLIT",
         "statementsExecutionMode": "PREPARED"
       }
+    },
+    {
+      "id": "HWp2qDTsQKxY",
+      "type": "QUERY",
+      "name": "Created from \u0027compute_sql_test\u0027 recipe on Wed, 4 Mar 2026 08:39:49 GMT",
+      "code": "SELECT \"bike_type\", SUM(DATEDIFF(\u0027minute\u0027, \"start_time\", \"end_time\")) AS \"total_time_minutes\"\nFROM \"PUBLIC\".\"node-af1d51e2_BIKE_BIKE_TRIP_ROUTE_PREPARED_JOINED_WEATHER_SCORED\"\nWHERE \"bike_type\" IN (\u0027electric_bike\u0027, \u0027classic_bike\u0027)\nGROUP BY \"bike_type\"\nORDER BY \"bike_type\";",
+      "querySettings": {
+        "addLimitToStatement": true,
+        "statementsOutOfTransaction": false,
+        "inheritConf": "default",
+        "extraConf": [],
+        "addDkuUdf": false,
+        "statementsParseMode": "SPLIT",
+        "statementsExecutionMode": "PREPARED"
+      }
     }
   ],
   "automationLocal": false,
