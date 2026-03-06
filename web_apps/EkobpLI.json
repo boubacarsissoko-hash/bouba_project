@@ -12,6 +12,7 @@
     },
     "nbProcesses": 0,
     "backendAPIAccessEnabled": false,
+    "backendFramework": "FLASK",
     "libraries": [
       "jquery",
       "dataiku",
@@ -33,10 +34,16 @@
         "progressDeadlineSeconds": 600,
         "hpa": false,
         "hpaTargetCPUPercent": 0,
+        "hpaTargetMemoryPercent": 0,
         "hpaMetrics": [],
         "hpaMinPods": 0,
         "hpaMaxPods": 0,
         "hpaAnnotations": []
+      },
+      "podDisruptionBudget": {
+        "enable": false,
+        "isMaxUnavailable": false,
+        "minAvailable": "50%"
       },
       "deploymentModifier": {
         "config": {}

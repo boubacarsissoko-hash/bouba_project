@@ -48,6 +48,8 @@
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": true,
+    "writeDatasetDescriptionAsSQLComment": "INHERIT",
+    "writeColumnDescriptionsAsSQLComment": "INHERIT",
     "noDropOnSchemaMismatch": true,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "datetimenotzReadMode": "AS_IS",

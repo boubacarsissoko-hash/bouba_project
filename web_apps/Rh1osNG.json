@@ -18,6 +18,7 @@
       "dataiku",
       "font_awesome"
     ],
+    "runAs": "boubacar.sissoko@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"

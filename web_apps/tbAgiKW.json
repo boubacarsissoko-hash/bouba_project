@@ -16,6 +16,7 @@
     "libraries": [
       "dataiku"
     ],
+    "runAs": "boubacar.sissoko@dataiku.com",
     "infra": {
       "containerSelection": {
         "containerMode": "NONE"

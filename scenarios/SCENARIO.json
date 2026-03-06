@@ -2,13 +2,7 @@
   "type": "step_based",
   "name": "scenario",
   "active": false,
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "boubacar.sissoko@dataiku.com"
-    },
-    "lastModifiedOn": 1756905293783
-  },
+  "runAsUser": "boubacar.sissoko@dataiku.com",
   "checklists": {
     "checklists": []
   },
@@ -25,5 +19,6 @@
   },
   "automationLocal": false,
   "customFields": {},
-  "markedAsTest": false
+  "markedAsTest": false,
+  "__dku_object_version__": 1
 }

@@ -50,6 +50,8 @@
     "tableCreationMode": "auto",
     "writeInsertBatchSize": 10000,
     "writeDescriptionsAsSQLComment": false,
+    "writeDatasetDescriptionAsSQLComment": "DISABLED",
+    "writeColumnDescriptionsAsSQLComment": "DISABLED",
     "noDropOnSchemaMismatch": true,
     "writeJDBCBadDataBehavior": "DISCARD_ROW",
     "datetimenotzReadMode": "AS_STRING",
